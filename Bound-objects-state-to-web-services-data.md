@@ -12,9 +12,14 @@ this way the onRun() method is executed in a dedicated thread every 2 seconds. T
 
 
 ## Step 2: Send a freedomotic event ##
-Onces you scraped the data from the website/web service you probably want to change a freedomotic object state accordingly, for example set the readed temperature value. To do it read http://freedomotic.com/wiki/play-hello-world-source-code#Change_objects_state_programmatically
 
-Instead if you want just to notify an event which is not related to object states you can do this way:
+### 1) Specify the target object new state in the notified event
+
+TODO
+
+### 2) Create an Event to be listened by Triggers
+
+Instead if you want just to notify an event which is not directly related to object states you can do this way:
 Events are published by plugins on messaging channels. A series of useful events is predefined in Freedomotic but you can create your own or simply use the GenericEvent class. 
 
 Every action in the real environment and every interaction with freedomotic (eg: a click on the GUI) is mapped to an event. Events can be intercepted by triggers, and to a trigger you can assign one or more commands, changing at runtime the behavior of the system.
@@ -57,11 +62,11 @@ and then you can create automations like:
 
 Beside the all purpose GenericEvent, some useful events are predefined in freedomotic. Take a look at this list http://freedomotic.com/javadoc/it/freedomotic/events/package-frame.html
 
-**NOTE:** If you plugin main purpose is to change the state of objects on the map (eg: set thermometer object value to the value readed from google weather) then you should take in consideration to use the ProtocolRead event which simplifies the logic "when this value is readed from a data source then this object should change it's state accordingly".
+**NOTE:** If you plugin main purpose is to change the state of objects on the map (eg: set thermometer object value to the value readed from google weather) then you should follow the option 1.
 
-## Step 3: define one or more Triggers ##
+### More info about triggers
 
-A trigger can listen on an events channel and filter the event content. If your event notifies the outdoor temperature you can have an trigger called "Outside is cold" which fires if "temperature is less than 10°C". You should provide this trigger along with your plugin in its _data/trg_ folder. To know more about tiggers definition take a look at this page [/content/triggers](/content/triggers).
+A trigger can listen on an events channel and filter the event content. If your event notifies the outdoor temperature you can have an trigger called "Outside is cold" which fires if "temperature is less than 10°C". You should provide this trigger along with your plugin in its _data/trg_ folder. To know more about triggers definition take a look at this page [/content/triggers](/content/triggers).
 
 ## An example: Get weather underground temperature data ##
 TODO
