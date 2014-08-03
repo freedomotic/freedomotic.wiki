@@ -17,6 +17,7 @@ IN PROGRESS
 * [Plugin manifest and configuration](https://github.com/freedomotic/freedomotic/wiki/Plugin-manifest-and-configuration)
 * [Create new objects types (eg: RGB Light, Fridge, ...)](https://github.com/freedomotic/freedomotic/wiki/Create-new-object-types)
 * [Security: Autherntication and Authorization](https://github.com/freedomotic/freedomotic/wiki/Security:-Autherntication-and-Authorization)
+* [Internationalization: Translate your plugin](https://github.com/freedomotic/freedomotic/wiki/Internationalization)
 
 ### Marketplace
 * Publish your plugin on freedomotic marketplace
