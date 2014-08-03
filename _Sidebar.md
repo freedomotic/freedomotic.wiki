@@ -28,6 +28,7 @@ IN PROGRESS
 * Trigger
 * Command
 * Automation
+
 ### Marketplace
 * Publish your plugin on freedomotic marketplace
 * Create your own marketplace
