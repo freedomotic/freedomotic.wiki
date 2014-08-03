@@ -33,7 +33,7 @@ IN PROGRESS
 * Publish your plugin on freedomotic marketplace
 * Create your own marketplace
 
-### Misc
+### Get support
 * FAQ & Troubleshooting
 * Sources, docs, mailinglist, issue tracker...
 * Wishlist
