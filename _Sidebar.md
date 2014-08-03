@@ -1,8 +1,8 @@
 IN PROGRESS
 
 ### Getting started
+* [Maven: Build from sources](https://github.com/freedomotic/freedomotic/wiki/Maven-reference-sheet)
 * [Freedomotic 'Hello World!'](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
-* [Build from sources: Maven](https://github.com/freedomotic/freedomotic/wiki/Maven-reference-sheet)
 * [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
 
 ### Architecture
