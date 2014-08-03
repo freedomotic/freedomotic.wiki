@@ -4,7 +4,7 @@ To integrate new building automation protocols (eg: zwave, zigbee, knx, ...) you
 
 Your plugin will read data from the protocol and translate them into Freedomotic events to be notified to the framework. The event you want to notify usually is a [ProtocolRead](/javadoc/it/freedomotic/events/ProtocolRead.html) event; take a look at [how to listen and notify events](/content/make-your-plugin-send-and-listen-events) tutorial.
 
-After an event is sent you probably want to bind it to a change of the status of a specific object on the Freedomotic environment map. To do this you have two choices:
+To bind an event to a change of the status of a specific object on the Freedomotic environment map you have two choices:
 
 ### 1) Specify the target object new state in the notified event ###
 High level communication protocols usually know if the readed value is a temperature, a binary state (true/false) or another kind of value. In this case you can specify the object state directly in the notified event, this way:
