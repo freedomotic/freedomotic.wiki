@@ -85,29 +85,11 @@ This piece of code iterates over all loaded objects and moves objects of type Pe
 ```
 
 ## Change objects state programmatically## 
-This is the case you want an object to change behavior if something happens in the real environment. For example a light turns on in your livingroom and you want Freedomotic frontend to reflect this change visually displaying a bulb on icon.
-To do this you have to:
 
-* Make your plugin read a state change from hardware or other webservice
-* Notify this change to Freedomotic using a ProtocolRead event
-* Define a Trigger in XML in the /data/trg folder of your plugin to filter the event conditions (eg: if temperature < 20). An example https://github.com/freedomotic/freedomotic/blob/master/plugins/devices/phwswethv2/src/main/resources/data/trg/read-status-change.xtrg
-* Link this trigger to an object. To do this you can use the Java Frontend plugin for example (right click on an object and change the values in the "Trigger mapping" tab). Doing so you make the object aware that its status is related to the hardware status defined in the trigger which is notified by the event above.
-
-An example
-
-You can create a ProtocolRead event this way. Use this import to make the ProtocolRead event available
-
-```java
- import it.freedomotic.events.ProtocolRead;
-
- ProtocolRead event = new ProtocolRead(this, "X10", "A01");
- event.addProperty("x10.function", "ON");
- event.addProperty("object.class", "Light");
- event.addProperty("object.name", "My X10 Light");
- notifyEvent(event);
-```
-
-Remember that protocol and address must be EXACTLY (read match the case) the same as the onces defined in the target object. The protocol is a string you can freely define to identify your plugin. This will be used in objects to bound it to your plugins, so you are saying "this object is driven by this plugin".
+If you want to change the object state accodring to a value readed from a web service, like a weather forecast service:
+https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data
+If you want to change the object state according to a value readed from an hardware device, like an Arduino relay board:
+https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-hardware-data
 
 ##Interact with users using a dialog box with multiple answers## 
 You can take full advantages of other installed modules from your plugin. For example you can use a third party text to speech plugin to make it say something programmatically from your plugin.
