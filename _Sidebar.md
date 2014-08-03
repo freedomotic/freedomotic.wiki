@@ -17,4 +17,6 @@ IN PROGRESS
 
 [Create new objects types (eg: RGB Light, Fridge, ...)](https://github.com/freedomotic/freedomotic/wiki/Create-new-object-types)
 
-### Publish your plugins
+### Marketplace
+* Publish your plugin on freedomotic marketplace
+* Create your own marketplace
