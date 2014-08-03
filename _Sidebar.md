@@ -2,6 +2,7 @@ Getting started
 
 Development workflow
 
-Plugins development
+Development
+[https://github.com/freedomotic/freedomotic/wiki/Plugins-development](Plugins development)
 
 Publish your plugins
