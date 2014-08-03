@@ -4,6 +4,8 @@
 4. Failing to do the previous, will probably ends with a pull request rejected.
 5. As a recommendation, use meaningful branches names, they are going to be public
 
+Here is a diagram which explains the standard GIT workflow that should be followed:
+
 ![Git Worklflow](http://freedomotic.com/sites/default/files/easy_gallery/medium_Freedomotic_Workflow.png)
 
 ##Reference##
