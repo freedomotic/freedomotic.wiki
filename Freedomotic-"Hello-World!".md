@@ -87,9 +87,10 @@ This piece of code iterates over all loaded objects and moves objects of type Pe
 ## Change objects state programmatically## 
 
 If you want to change the object state accodring to a value readed from a web service, like a weather forecast service:
-https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data
+* https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data
+
 If you want to change the object state according to a value readed from an hardware device, like an Arduino relay board:
-https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-hardware-data
+* https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-hardware-data
 
 ##Interact with users using a dialog box with multiple answers## 
 You can take full advantages of other installed modules from your plugin. For example you can use a third party text to speech plugin to make it say something programmatically from your plugin.
