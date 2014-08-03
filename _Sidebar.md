@@ -1,21 +1,21 @@
 IN PROGRESS
 
-Getting started
-[Freedomotic 'Hello World!'](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
-[Build from sources: Maven](https://github.com/freedomotic/freedomotic/wiki/Maven-reference-sheet)
-[Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
+### Getting started
+* [Freedomotic 'Hello World!'](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
+* [Build from sources: Maven](https://github.com/freedomotic/freedomotic/wiki/Maven-reference-sheet)
+* [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
 
-Architecture
-[Freedomotic components interaction](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
+### Architecture
+* [Freedomotic components interaction](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
 
-Development workflow
-[Git and contribution workflow](https://github.com/freedomotic/freedomotic/wiki/Git-and-Contribution-workflow)
+### Development workflow
+* [Git and contribution workflow](https://github.com/freedomotic/freedomotic/wiki/Git-and-Contribution-workflow)
 
-Development
+### Development
   * [Plugins development](https://github.com/freedomotic/freedomotic/wiki/Plugins-development)
   * [Bound objects state to hardware data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-hardware-data)
   * [Bound objects state to web services data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data)
 
 [Create new objects types (eg: RGB Light, Fridge, ...)](https://github.com/freedomotic/freedomotic/wiki/Create-new-object-types)
 
-Publish your plugins
+### Publish your plugins
