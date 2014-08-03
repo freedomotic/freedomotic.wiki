@@ -26,8 +26,9 @@ IN PROGRESS
 * Create new objects templates
 
 ### Services
-  * Serial ports communication
-  * HTTP Service
+* Serial ports Service
+* HTTP Service
+* Socket Service
 
 ### If This Than That Rules
 * Events
