@@ -17,7 +17,9 @@ Developers Quick Start
 * Fork freedomotic following this link: <https://github.com/freedomotic/freedomotic/fork>
 * Create the local clone of your online fork with this command:
 
-    git clone https://github.com/YOUR-GITHUB-USERNAME/freedomotic.git
+```
+git clone https://github.com/YOUR-GITHUB-USERNAME/freedomotic.git
+```
 
 Now the repository is ready to work with.
 
