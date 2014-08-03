@@ -32,3 +32,8 @@ IN PROGRESS
 ### Marketplace
 * Publish your plugin on freedomotic marketplace
 * Create your own marketplace
+
+### Misc
+* FAQ & Troubleshooting
+* Sources, docs, mailinglist, issue tracker...
+* Wishlist
