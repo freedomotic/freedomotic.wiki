@@ -7,7 +7,6 @@ Freedomotic exposes xml/json Rest API documented with [Swagger](https://hellorev
 This APIs are implemented by this plugin, refer to [http://freedomotic.com/content/plugins/restapi-v3](http://freedomotic.com/content/plugins/restapi-v3) for further information.
 
 # Stomp
-![StompLogo](http://stomp.github.io/images/project-logo.png)
 
 STOMP (Streaming Text Oriented Messaging Protocol): Download from here the STOMP client for your preferred language http://stomp.github.com//implementations.html. Freedomotic has a STOMP endpoint active on IP: 0.0.0.0 PORT:61666
 
