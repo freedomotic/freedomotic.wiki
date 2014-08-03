@@ -1,11 +1,14 @@
+# The 'Hello World!' Plugin
 Here you'll learn how to add features starting from the "hello-world" plugin. This plugin is made of some boilerplate java code that you can use as foundation to create your own plugin.   
 
 Open the "freedomotic" maven project with your favourite IDE and compile it if not already done. This will build a set of modules; remember the "freedomotic-core" module is the freedomotic runtime, start it from your IDE to have freedomotic running.    
   
 Now open the "hello-world" module in your IDE: when you compile it, it will be automatically installed into the freedomotic-core runtime, so any code change you do can be tested just restarting "freedomotic-core" from your IDE.    
-    
+
+# Get a free IntelliJ IDEA Ultimate license
 JetBrains, the devevelopers of the great IntelliJ IDEA, has kindly provided us with a license for the ULTIMATE edition of their amazing IDE. Freedomotic contributors can get one of this licenses for free, instead of paying 179$+VAT. If you are interested write to info@freedomotic.com.     
-    
+
+# Get familiar with Freedomotic
 Here are some example changes you can do at the "hello-world" plugin to get used to freedomotic.     
 
 ##Write a message to the GUI using a Freedomotic event##
