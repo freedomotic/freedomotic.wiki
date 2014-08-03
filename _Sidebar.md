@@ -9,7 +9,7 @@ IN PROGRESS
 ### Architecture
 * [Freedomotic components interaction](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
 
-### Development
+### Plugins Development
 * [Freedomotic 'Hello World!'](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
 * [Plugins development](https://github.com/freedomotic/freedomotic/wiki/Plugins-development)
 * [Bound objects state to hardware data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-hardware-data)
