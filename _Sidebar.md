@@ -10,8 +10,8 @@ IN PROGRESS
 * [Freedomotic components interaction](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
 
 ### Plugins Development
+* [Plugins Getting Started](https://github.com/freedomotic/freedomotic/wiki/Plugins-Getting-Started)
 * [Freedomotic 'Hello World!'](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
-* [Plugins development](https://github.com/freedomotic/freedomotic/wiki/Plugins-development)
 * [Bound objects state to hardware data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-hardware-data)
 * [Bound objects state to web services data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data)
 
