@@ -15,9 +15,13 @@ IN PROGRESS
 * [Bound objects state to hardware data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-hardware-data)
 * [Bound objects state to web services data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data)
 * [Plugin manifest and configuration](https://github.com/freedomotic/freedomotic/wiki/Plugin-manifest-and-configuration)
-* [Create new objects types (eg: RGB Light, Fridge, ...)](https://github.com/freedomotic/freedomotic/wiki/Create-new-object-types)
+* Plugin resources: Triggers, Commands, Automations
 * [Security: Authentication and Authorization](https://github.com/freedomotic/freedomotic/wiki/Security:-Autherntication-and-Authorization)
 * [Internationalization: Translate your plugin](https://github.com/freedomotic/freedomotic/wiki/Internationalization)
+
+### Objects Development
+* [Create new objects types (eg: RGB Light, Fridge, ...)](https://github.com/freedomotic/freedomotic/wiki/Create-new-object-types)
+* Create new objects templates
 
 ### Services
   * Serial ports communication
