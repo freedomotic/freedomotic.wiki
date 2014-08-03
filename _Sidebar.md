@@ -23,6 +23,11 @@ IN PROGRESS
 * Serial ports communication
 * HTTP Service
 
+### If This Than That Rules
+* Events
+* Trigger
+* Command
+* Automation
 ### Marketplace
 * Publish your plugin on freedomotic marketplace
 * Create your own marketplace
