@@ -17,6 +17,7 @@ IN PROGRESS
 * Send a command to another plugin
 * [Plugin manifest and configuration](https://github.com/freedomotic/freedomotic/wiki/Plugin-manifest-and-configuration)
 * Plugin resources: Triggers, Commands, Automations
+* Autodiscover and autoconfigure objects 
 * [Security: Authentication and Authorization](https://github.com/freedomotic/freedomotic/wiki/Security:-Autherntication-and-Authorization)
 * [Internationalization: Translate your plugin](https://github.com/freedomotic/freedomotic/wiki/Internationalization)
 
