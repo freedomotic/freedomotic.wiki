@@ -16,12 +16,12 @@ IN PROGRESS
 * [Bound objects state to web services data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data)
 * [Plugin manifest and configuration](https://github.com/freedomotic/freedomotic/wiki/Plugin-manifest-and-configuration)
 * [Create new objects types (eg: RGB Light, Fridge, ...)](https://github.com/freedomotic/freedomotic/wiki/Create-new-object-types)
-* [Security: Autherntication and Authorization](https://github.com/freedomotic/freedomotic/wiki/Security:-Autherntication-and-Authorization)
+* [Security: Authentication and Authorization](https://github.com/freedomotic/freedomotic/wiki/Security:-Autherntication-and-Authorization)
 * [Internationalization: Translate your plugin](https://github.com/freedomotic/freedomotic/wiki/Internationalization)
 
 ### Services
-* Serial ports communication
-* HTTP Service
+  * Serial ports communication
+  * HTTP Service
 
 ### If This Than That Rules
 * Events
