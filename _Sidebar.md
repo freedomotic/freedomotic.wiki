@@ -4,9 +4,9 @@ IN PROGRESS
 * [Developers Quick Start](https://github.com/freedomotic/freedomotic/wiki/Developers-Quick-Start)
 * [Maven: Build from sources](https://github.com/freedomotic/freedomotic/wiki/Maven-reference-sheet)
 * [Git and contribution workflow](https://github.com/freedomotic/freedomotic/wiki/Git-and-Contribution-workflow)
-* [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
 
 ### Architecture
+* [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
 * [Freedomotic components interaction](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
 * [What is a Plugin](https://github.com/freedomotic/freedomotic/wiki/Plugins-Getting-Started)
 
