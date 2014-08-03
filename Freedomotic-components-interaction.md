@@ -21,7 +21,7 @@ You can also develop "object plugins" which are pieces of software which models 
 
 ![Plugins Messaging](http://freedomotic.com/images/wiki/objects.png)
 
-## Interaction between components (how messaging works from a pragmatic perspective) ##
+## Interaction between Plugins and Automations ##
 
 Here is a diagram which explains the interaction between plugins, events+triggers+commands, and freedomotic APIs
 
