@@ -1,0 +1,67 @@
+To integrate new building automation protocols (eg: zwave, zigbee, knx, ...) you can create a dedicated plugin. This plugin acts as a "translator" from Freedomotic generic commands to protocol specific commands and viceversa. 
+
+## Read data from hardware ##
+
+Your plugin will read data from the protocol and translate them into Freedomotic events to be notified to the framework. The event you want to notify usually is a [ProtocolRead](/javadoc/it/freedomotic/events/ProtocolRead.html) event; take a look at [how to listen and notify events](/content/make-your-plugin-send-and-listen-events) tutorial.
+
+After an event is sent you probably want to bind it to a change of the status of a specific object on the Freedomotic environment map. To do this you have two choices:
+
+### 1) Specify the target object new state in the notified event ###
+High level communication protocols usually know if the readed value is a temperature, a binary state (true/false) or another kind of value. In this case you can specify the object state directly in the notified event, this way:
+
+```java
+//protocol name= zwave, id= 3
+ProtocolRead event = new ProtocolRead(this, "zwave", "3");
+//specify a freedomotic object type and name for the autodiscovery feature
+event.addProperty("object.class", "Light");
+event.addProperty("object.name", "A Light");
+//set the new object state to powered=true
+event.addProperty("behavior.name", "powered");
+event.addProperty("behaviorValue", "true");
+//send the event to freedomotic
+notifyEvent(event);
+```
+
+The drawback is that you plugin is now bound to this specific object implementation, so it will work only with objects that have a behavior called "powered" which accepts true/false values (BooleanBehavior). To avoid bounding you plugin to a specific object implementation you can just notify the raw readed hardware value and convert it into a valid behavior value using an hardware trigger (data source); see option 2 to know more about this.
+
+### 2) Create an hardware trigger to be configured as the "Data sources" in the object settings ###
+
+You would choice this option if your communication protocol doesen't have the knowledge of object types. For example a relay board knows just if a relay is on or off but not if the wired object is a lamp of a coffee machine, it simply notifies an hardware read value. 
+
+The interpretation of the raw read value is done at configuration time (by the user when freedomotic is running). This simply meanto to bound an object state (eg: powered=true) to a specific trigger that YOU (as developer) have to privide along with your plugin. 
+
+For example if you are developing an Arduino based plugin you can define a data source trigger called **Arduino Relay Board: readed value 1 in first relay line**. The mapping between the object state and your plugin trigger, will make the object to become "powered" when the first relay of the Arduino board is on. As a note the object settings can be changed from frontend with a right click on an object on the map
+
+
+
+## Write data to hardware ##
+
+Freedomotic can request something like this to your plugin **"turn on relay 1 on board at 192.168.1.100"**. Assuming the board communication protocol is HTTP based, the plugin should translate this into a proper HTTP request to the IP the hardware board is listening.
+
+Your plugin will receive this generic command in the **onCommand()** method of your plugin, here you should parse the command parameters with
+```java
+c.getProperties().getIntProperty("propertyName", defaultValue)
+```
+and create the corresponding protocol specific request.
+
+To know which variables are available to you plugin to perform it's tasks take a look at the section [Properties received by a driver plugin](/content/commands#Properties_received_by_a_driver_plugin)
+
+##Plugin Samples##
+
+Take a look at the source code of this plugins to get inspiration
+
+###SNMP Communication###
+
+A plugin communicating with SNMP - Simple Network Management Protocol (http://it.wikipedia.org/wiki/Simple_Network_Management_Protocol) enabled devices
+
+https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/hwg-ste
+
+###FTDI Communication ###
+https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/usb4relaybrd
+
+###UDP Communication###
+Sending UDP packages to Open Picus devices
+https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/openpicus-grove-system
+
+###I2C Communication###
+https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/i2c
