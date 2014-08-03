@@ -99,7 +99,7 @@ If you want to change the object state according to a value readed from an hardw
 You can take full advantages of other installed modules from your plugin. For example you can use a third party text to speech plugin to make it say something programmatically from your plugin.
 You haven't to worry about how the external plugins works, you simply send to it a generic command. The example below uses java frontend plugin to prompt a dialog with three choices.
 
-```
+```java
  public void askSomething() {
      final Command c = new Command();
      c.setName("Ask something silly to user");
