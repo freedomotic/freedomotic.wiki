@@ -30,7 +30,11 @@ You would choice this option if your communication protocol doesen't have the kn
 
 The interpretation of the raw read value is done at configuration time. This simply means to to bound an object state (eg: powered=true) to a specific trigger that YOU (as developer) have to proivide along with your plugin. 
 
-For example if you are developing an Arduino based plugin you can define a data source trigger called **Arduino Relay Board: readed value 1 in first relay line**. The mapping between the object state and your plugin trigger, will make the object to become "powered" when the first relay of the Arduino board is on. As a note the object settings can be changed from frontend with a right click on an object on the map
+For example if you are developing an Arduino based plugin you can define a data source trigger called **Arduino Relay Board: readed value 1 in first relay line**. The mapping between the object state and your plugin trigger, will make the object to become "powered" when the first relay of the Arduino board is on. 
+
+As a note the object settings can be changed from frontend with a right click on an object on the map (Data source tab), like in the image below:
+
+![Configure data sources](http://freedomotic.com/sites/default/files/wilsonkong888/lt111%20screen2.jpg?1406998130)
 
 ## Write data to hardware ##
 
