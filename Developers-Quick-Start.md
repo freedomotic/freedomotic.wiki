@@ -53,4 +53,4 @@ To develop your own plugin you can start from the "hello-world" example project 
 Support
 =======
 
-Please write on the forum http://freedomotic.com/content/forum or reach us by mail at info@freedomotic.com
+Please write on the forum http://freedomotic.com/content/forum
