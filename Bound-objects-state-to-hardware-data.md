@@ -28,7 +28,7 @@ The drawback is that you plugin is now bound to this specific object implementat
 
 You would choice this option if your communication protocol doesen't have the knowledge of object types. For example a relay board knows just if a relay is on or off but not if the wired object is a lamp of a coffee machine, it simply notifies an hardware read value. 
 
-The interpretation of the raw read value is done at configuration time. This simply means to to bound an object state (eg: powered=true) to a specific trigger that YOU (as developer) have to proivide along with your plugin. 
+The interpretation of the raw read value is done at configuration time, because the configurator knows what is really connected to the relay board. This simply means to to bound an object state (eg: powered=true) to a specific trigger that YOU (as developer) have to proivide along with your plugin. 
 
 For example if you are developing an Arduino based plugin you can define a data source trigger called **Arduino Relay Board: readed value 1 in first relay line**. The mapping between the object state and your plugin trigger, will make the object to become "powered" when the first relay of the Arduino board is on. 
 
