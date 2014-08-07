@@ -2,7 +2,7 @@ IN PROGRESS
 
 ### Getting started
 * [Developers Quick Start](https://github.com/freedomotic/freedomotic/wiki/Developers-Quick-Start)
-* [Maven: Build from sources](https://github.com/freedomotic/freedomotic/wiki/Maven-reference-sheet)
+* [Maven Quick Reference Sheet](https://github.com/freedomotic/freedomotic/wiki/Maven-reference-sheet)
 * [Git and contribution workflow](https://github.com/freedomotic/freedomotic/wiki/Git-and-Contribution-workflow)
 
 ### Architecture
