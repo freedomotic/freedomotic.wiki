@@ -42,7 +42,7 @@ Now a trigger can listen to "app.event.sensor.deepthought" this way
 ```java
 <it.freedomotic.reactions.Trigger>
     <name>You know the right answer to Life</name>
-    <channel>app.event.person.zone</channel>
+    <channel>app.event.sensor.deepthought</channel>
     <payload>
         <payload>
             <it.freedomotic.reactions.Statement>
