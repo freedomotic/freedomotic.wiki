@@ -9,7 +9,7 @@ Now open the "hello-world" module in your IDE: when you compile it, it will be a
 JetBrains, the devevelopers of the great IntelliJ IDEA, has kindly provided us with a license for the ULTIMATE edition of their amazing IDE. Freedomotic contributors can get one of this licenses for free, instead of paying 179$+VAT. If you are interested write to info@freedomotic.com.     
 
 # Get familiar with Freedomotic
-Here are some example changes you can do at the "hello-world" plugin to get used to freedomotic.     
+Here are some example changes you can do at the "[hello-world](https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/hello-world)" plugin to get used to freedomotic.     
 
 ##Write a message to the GUI using a Freedomotic event##
    
