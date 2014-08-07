@@ -13,9 +13,27 @@ this way the onRun() method is executed in a dedicated thread every 2 seconds. T
 
 ## Step 2: Send a freedomotic event ##
 
-### 1) Specify the target object new state in the notified event
+Example: you read temperature value for London using Weather Underground APIs.
 
-TODO
+This event changes the temperature value of an object on the map configured with protocol "weather-underground" and with address "london". The temparature value is stored in java variable "londonTemperature".
+
+### 1) Specify the target object new state in the notified event
+```java
+
+//This value should be read from weather underground APIs in a real use case
+int londonTemperature=21;
+
+//Change the 'London Thermometer' object value
+ProtocolRead event = new ProtocolRead(this, "weather-underground", "london");
+//specify a freedomotic object type and name for the autodiscovery feature
+event.addProperty("object.class", "Thermometer");
+event.addProperty("object.name", "London Thermometer");
+//set the new object state to powered=true
+event.addProperty("behavior.name", "temperature");
+event.addProperty("behaviorValue", londonTemperature);
+//send the event to freedomotic
+notifyEvent(event);
+```
 
 ### 2) Create an Event to be listened by Triggers
 
