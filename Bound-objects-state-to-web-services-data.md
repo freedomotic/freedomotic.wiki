@@ -1,8 +1,8 @@
-## Step 1: read data from webservice ##
+## Step 1: Parse data from the Webservice ##
 
 Here you probably need to request a specific URL content using a GET request. Then parse the received result which is probably in JSON or XML. Take a look at http://stackoverflow.com/questions/4216455/get-page-content-from-url
 
-All this will be implemented in the **onRun()** method of your plugin. **This method is already threaded** so there is no need to create additional execution threads. It can be executed just one time or in a loop with some delay between the calls. To do so just call this method in your plugin constructor:
+All this will be implemented in the **onRun()** method of your plugin. **This method is already threaded** so there is no need to create additional execution threads. It can be executed just one time or in a loop with some delay between the calls. To do it just call this method in your plugin constructor:
 
 `setPollingWait(2000);`
 
