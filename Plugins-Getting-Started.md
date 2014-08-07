@@ -5,7 +5,7 @@ The communication between the plugin and Freedomotic is automatically managed vi
 
 ![Freedomotic architeture layers](http://freedomotic.com/images/wiki/architecture-layers.png)
 
-## Getting started ##
+## Create a new plugin from template ##
 
 1. **Copy and paste the hello-world example you can find in GIT_ROOT/plugins/devices/hello-world**. Open this project along with freedomotic-core in your favourite IDE and start to do the changes. Any time you compile, the plugin will be installed into freedomotic-core, so you can simply start freedomotic-core to see your plugin running.
 1. Implement the HelloWorld.java class methods and rename the class and the [path to manifest](/content/plugins-manifest) in the class Constructor according to the new name of your plugin. Soon this step will be substituted with a Maven Archetype.
