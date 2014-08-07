@@ -53,4 +53,4 @@ frontend-java/
 
 ##How to make a non-Java application communicate with Freedomotic##
 
-Till now we talked about how to extend Freedomotic with Java plugins. However is possible to make non-Java application communicate with Freedomotic (http://freedomotic.com/wiki/freedomotic-api-external-softwares). Freedomotic uses ActiveMQ for messaging. So it's possibile to make other software written in an ActiveMQ supported language ( (for instance PHP, C, C++, AJAX, Python, ...)  communicate with Freedomotic. You can have an idea visiting this link http://activemq.apache.org/connectivity.html
+Till now we talked about how to extend Freedomotic with Java plugins. However is possible to make non-Java application communicate with Freedomotic. Take a look at <https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs>
