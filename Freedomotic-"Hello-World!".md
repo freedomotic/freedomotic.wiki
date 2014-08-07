@@ -11,7 +11,7 @@ JetBrains, the devevelopers of the great IntelliJ IDEA, has kindly provided us w
 # Get familiar with Freedomotic
 Here are some example changes you can do at the "[hello-world](https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/hello-world)" plugin to get used to freedomotic.     
 
-##Write a message to the GUI using a Freedomotic event##
+##Write a message to the GUI using a Freedomotic event
    
 in onRun() method of your plugin write:
 
@@ -29,7 +29,7 @@ in onRun() method of your plugin write:
 then build your plugin, start Freedomotic, start your plugin, you will see a blue bubble with the current date and time in the upper left side of the environment map.
 IMPORTANT: MessageEvent was introduced in current development version (v5.5 Bender) which is available only on GIT repository, it's not yet released
 
-##Make your plugin send emails##
+##Make your plugin send emails
 
 in onRun() method of your plugin write:
 
@@ -44,7 +44,7 @@ in onRun() method of your plugin write:
 
 **this requires the [Mailer plugin](/content/plugins/mailer) to be installed and properly configured.**
 
-##Print the list of objects in the environment##
+##Print the list of objects in the environment
 
 in onRun() method of your plugin write:
 
@@ -65,10 +65,7 @@ in onRun() method of your plugin write:
 
 then build your plugin, start Freedomotic, start your plugin, with a right click on "Log Viewer" plugin you will see the list of objects printed. NOTE: change logging level to "INFO" using the combobox of log viewer plugin to filter the less important log records.
 
-## Print the list of zones of the environment ##
-TODO
-
-## Change an object location on the map ## 
+## Change an object location on the map
 This piece of code iterates over all loaded objects and moves objects of type Person to a random location. The randomLocation() function should be implemented and must return an [code]it.freedomotic.model.geometry.FreedomPoint[/code] type (remember to add freedomotic-model.jar to your classpath)
 
 ```java
@@ -87,7 +84,7 @@ This piece of code iterates over all loaded objects and moves objects of type Pe
     }
 ```
 
-## Change objects state programmatically## 
+## Change objects state programmatically
 
 If you want to change the object state accodring to a value readed from a web service, like a weather forecast service:
 * https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data
@@ -126,7 +123,7 @@ You haven't to worry about how the external plugins works, you simply send to it
         }
 ```
 
-## Add a GUI to the plugin ##
+## Add a GUI to the plugin
 To add a graphical interface you must create a Jframe and link it to the plugin in onStart() with the following code
 ```java
     gui = new PluginJFrame();
