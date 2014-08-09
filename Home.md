@@ -1,7 +1,7 @@
 Requirements check
 ==================
-- **Java Open JDK** version 6 or 7 or oracle jdk (to install on ubuntu: sudo apt-get install openjdk-7-jdk)
-- **Maven** version 2 or 3 (to install on ubuntu: sudo apt-get install maven)
+- **Java JDK:** version 6 or 7 of openjdk/oraclejdk (to install on ubuntu: sudo apt-get install openjdk-7-jdk)
+- **Maven:** version 2 or 3 (to install on ubuntu: sudo apt-get install maven)
 - **Any OS** with java support (Linux, Windows, Mac, Solaris ...)
 
 Development status:
