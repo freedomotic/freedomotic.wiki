@@ -1,1 +1,1 @@
-<http://freedomotic.com> - Smart Spaces Framework
+<http://freedomotic.com> | info@freedomotic.com | [Support Forum](http://freedomotic.com/content/forum) | [Marketplace](http://freedomotic.com/plugins)
