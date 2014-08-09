@@ -4,6 +4,7 @@ IN PROGRESS
 * [Developers Quick Start](https://github.com/freedomotic/freedomotic/wiki/)
 * [Maven Quick Reference Sheet](https://github.com/freedomotic/freedomotic/wiki/Maven-reference-sheet)
 * [Git and contribution workflow](https://github.com/freedomotic/freedomotic/wiki/Git-and-Contribution-workflow)
+* [Who is using Freedomotic](https://github.com/freedomotic/freedomotic/wiki/Who-is-using-Freedomotic)
 
 ### Architecture
 * [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
