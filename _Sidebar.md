@@ -31,10 +31,10 @@ IN PROGRESS
 * Socket Service
 
 ### If This Than That Rules
-* Events
-* Trigger
-* Command
-* Automation
+* [Events](https://github.com/freedomotic/freedomotic/wiki/Events)
+* [Triggers](https://github.com/freedomotic/freedomotic/wiki/Triggers)
+* [Commands](https://github.com/freedomotic/freedomotic/wiki/Commands)
+* [Automations](https://github.com/freedomotic/freedomotic/wiki/Automations)
 
 ### Marketplace
 * Publish your plugin on freedomotic marketplace
