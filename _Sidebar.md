@@ -37,7 +37,7 @@ IN PROGRESS
 * [Automations](https://github.com/freedomotic/freedomotic/wiki/Automations)
 
 ### Marketplace
-* Publish your plugin on freedomotic marketplace
+* [Publish your plugin on Freedomotic marketplace](https://github.com/freedomotic/freedomotic/wiki/Publish-your-plugin)
 * Create your own marketplace
 
 ### Get support
