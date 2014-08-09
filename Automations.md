@@ -14,8 +14,8 @@ When is monday evening and the TV turns ON the lights in the livingroom are swit
 
 XML Representation
 Reaction are deployed on FREEDOMOTIC_ROOT/data/rea folder. This is the XML describing the previous scenary.
-[code]
-<it.freedomotic.reactions.Reaction>
+```xml
+<com.freedomotic.reactions.Reaction>
   <trigger>TV turns ON</trigger>
   <sequences>
     <sequence>
@@ -26,8 +26,8 @@ Reaction are deployed on FREEDOMOTIC_ROOT/data/rea folder. This is the XML descr
       <command>Close Livingroom blinds</command>
     </sequence>
   </reaction>
-</it.freedomotic.reactions.Reaction>
-[/code]
+</com.freedomotic.reactions.Reaction>
+```
 
 ## Composing triggers in automations (extra-conditions)##
 This means is possible to create automations like IF [it's morning] AND [livingroom light is on] THEN [do something]
@@ -36,32 +36,32 @@ The "extra conditions" feature is in the "AND [livingroom light is on]" which al
 
 Here an example "WHEN a door is clicked AND livingroom light is on OR kitchen light is on THEN switch the open state of the clicked door":
 
-[code]
-    <it.freedomotic.reactions.Reaction>
+```xml
+    <com.freedomotic.reactions.Reaction>
       <trigger>When a door is clicked</trigger>
       <conditions>
         <condition>
             <target>Livingroom Light</target>
-            <it.freedomotic.reactions.Statement>
+            <com.freedomotic.reactions.Statement>
                 <logical>AND</logical>
                 <attribute>powered</attribute>
                 <operand>EQUALS</operand>
                 <value>true</value>
-            </it.freedomotic.reactions.Statement>
+            </com.freedomotic.reactions.Statement>
         </condition>
         <condition>
             <target>Kitchen Light</target>
-            <it.freedomotic.reactions.Statement>
+            <com.freedomotic.reactions.Statement>
                 <logical>OR</logical>
                 <attribute>powered</attribute>
                 <operand>EQUALS</operand>
                 <value>true</value>
-            </it.freedomotic.reactions.Statement>
+            </com.freedomotic.reactions.Statement>
         </condition>
       </conditions>
       <sequence>
         <command>Switch its open state</command>
         <command>test</command>
       </sequence>
-    </it.freedomotic.reactions.Reaction>
-[/code]
+    </com.freedomotic.reactions.Reaction>
+```
