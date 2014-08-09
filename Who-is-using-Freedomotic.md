@@ -17,6 +17,8 @@ Freedomotic team is proud its open source software is considered as part of such
 
 ## Nanyang Technological University, Singapore
 
+A Freedomotic based project presented at SinBerBEST Annual Symposium 2014. A freedomotic peers network composed of one smartphone, two RaspBerry Pi a desktop PC and a laptop was used as RTU (Remote Terminal Unit) to collecting data and signal control.
+
 ## Politecnico di Milano, Italy
 
 ## Camerino University, Italy
