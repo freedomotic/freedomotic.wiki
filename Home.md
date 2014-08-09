@@ -14,7 +14,7 @@ Developers Quick Start
 **1) Fork freedomotic on GitHub**
 
 * Create an account on https://github.com if you don't have one.
-* Fork freedomotic following this link: <https://github.com/freedomotic/freedomotic/fork>
+* Fork freedomotic following this link: <https://github.com/freedomotic/freedomotic/fork>. [(Tell me more...)](https://help.github.com/articles/fork-a-repo)
 * Create the local clone of your online fork with this command:
 
 ```
