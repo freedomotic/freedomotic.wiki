@@ -13,6 +13,8 @@ Freedomotic team is proud its open source software is considered as part of such
 
 ## SED Ltd
 
+TODO
+
 # Universities using Freedomotic
 
 ## Nanyang Technological University, Singapore
@@ -21,7 +23,11 @@ A Freedomotic based project presented at SinBerBEST Annual Symposium 2014. A fre
 
 ## Politecnico di Milano, Italy
 
+TODO
+
 ## Camerino University, Italy
+
+TODO
 
 # Individuals using Freedomotic
 
