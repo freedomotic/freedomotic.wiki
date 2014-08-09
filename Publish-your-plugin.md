@@ -7,10 +7,9 @@ Go in yout pom.xml file propertied section and write this number as the value of
 
 Then to upload just do (from command line)
 
-[code]
-cd FREEDOMOTIC_ROOT/plugins/devices/YOUR_PLUGIN_NAME
-mvn clean deploy -P market -D username="YOUR_FREEDOMOTIC.COM_USERNAME" -D password="YOUR_FREEDOMOTIC.COM_PASSWORD"
-[/code]
+    cd FREEDOMOTIC_ROOT/plugins/devices/YOUR_PLUGIN_NAME
+    mvn clean deploy -P market -D username="YOUR_FREEDOMOTIC.COM_USERNAME" -D password="YOUR_FREEDOMOTIC.COM_PASSWORD"
+
 
 Redo it any time you want to update the downloadable binaries on the marketplace page
 
