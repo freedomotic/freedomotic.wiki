@@ -1,0 +1,67 @@
+Reactions are based on the concept of Channel, be sure to have understood this concept before continue reading.
+
+Introduction
+The reaction consists of a trigger and one or more lists of commands. The commands in a list are executed sequentially. The lists of a reaction run in parallel with a dedicated thread for each one of them. The triggers and commands are defined in files independent from reaction, which constitutes only a link. So it is possible to reuse commands and triggers in different reaction.
+
+Example:
+
+*  Reaction Name: entertainment scenario
+*  Trigger: TV turns ON
+*  Command Sequence 1: Turn OFF Livingroom lights
+*  Command Sequence 2: Close Windows -> Close Blinds
+
+When is monday evening and the TV turns ON the lights in the livingroom are switched off. At the same time the windows start to close, when all the windows are completely closed the system begins the lowering the blinds.
+
+XML Representation
+Reaction are deployed on FREEDOMOTIC_ROOT/data/rea folder. This is the XML describing the previous scenary.
+[code]
+<it.freedomotic.reactions.Reaction>
+  <trigger>TV turns ON</trigger>
+  <sequences>
+    <sequence>
+      <command>Turn OFF Livingroom lights</command>
+    </sequence>
+    <sequence>
+      <command>Close Livingroom windows</command>
+      <command>Close Livingroom blinds</command>
+    </sequence>
+  </reaction>
+</it.freedomotic.reactions.Reaction>
+[/code]
+
+## Composing triggers in automations (extra-conditions)##
+This means is possible to create automations like IF [it's morning] AND [livingroom light is on] THEN [do something]
+
+The "extra conditions" feature is in the "AND [livingroom light is on]" which allows you to lookup for the current value of any object on the map to create additional conditions which are evaluated before your automation is executed. There is still no frontend support for this feature, you should define it in XML editing the XML file in the data/rea folder (is the folder which contains the automations, AKA reactions).
+
+Here an example "WHEN a door is clicked AND livingroom light is on OR kitchen light is on THEN switch the open state of the clicked door":
+
+[code]
+    <it.freedomotic.reactions.Reaction>
+      <trigger>When a door is clicked</trigger>
+      <conditions>
+        <condition>
+            <target>Livingroom Light</target>
+            <it.freedomotic.reactions.Statement>
+                <logical>AND</logical>
+                <attribute>powered</attribute>
+                <operand>EQUALS</operand>
+                <value>true</value>
+            </it.freedomotic.reactions.Statement>
+        </condition>
+        <condition>
+            <target>Kitchen Light</target>
+            <it.freedomotic.reactions.Statement>
+                <logical>OR</logical>
+                <attribute>powered</attribute>
+                <operand>EQUALS</operand>
+                <value>true</value>
+            </it.freedomotic.reactions.Statement>
+        </condition>
+      </conditions>
+      <sequence>
+        <command>Switch its open state</command>
+        <command>test</command>
+      </sequence>
+    </it.freedomotic.reactions.Reaction>
+[/code]
