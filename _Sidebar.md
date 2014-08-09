@@ -1,5 +1,3 @@
-IN PROGRESS
-
 ### Getting started
 * [Developers Quick Start](https://github.com/freedomotic/freedomotic/wiki/)
 * [Maven Quick Reference Sheet](https://github.com/freedomotic/freedomotic/wiki/Maven-reference-sheet)
