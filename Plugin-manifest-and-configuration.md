@@ -78,6 +78,6 @@ This data are automatically available to you plugin. You can use free custom str
 The following are optional properties used to manage special use cases. They are not needed in standard plugins development so add them only if you know what you are doing.
 
 Property | Values | Description
--------------|------------|-----------------
+---------|--------|------------
 threaded-commands-execution | true / false | An Actuator plugin can choose to execute every received command in a separate thread or to execute them in sequence reading from a queue. Default value is true.
 automatic-reply-to-commands | true / false | An Actuator plugin can choose if the system has to send automatically a command execution reply or is the developer who call it using command.reply() method. This is useful for example if you have to wait results from threaded executors.
