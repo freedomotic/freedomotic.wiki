@@ -10,15 +10,15 @@ The static function to use, in place of your 'unlocalized' string is:
 `i18n.msg(_STRING_KEY_)`
 
 ###A quick example###
-`// old code (non localized)
-Freedomotic.logger.info("Hello");`
-
-`// new code
-Freedomotic.logger.info(i18n.msg("greeting"));`
+     // old code (non localized)
+     Freedomotic.logger.info("Hello");
+     // new code
+     Freedomotic.logger.info(i18n.msg("greeting"));
 
 ###Behind the scenes - what happens when calling i18n.msg() ?###
 Freedomotic reads some system config to automatically guess user locale
 it searches proper localization string inside `/i18n/<Freedomotic locale>.properties`
+
 if the current locale is not defined (translation doesn't exist) en_UK is used and Freedomotic.properties is loaded
 
 ##Advanced usages##
