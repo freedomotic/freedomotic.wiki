@@ -57,9 +57,9 @@ the setBrightness method will look like this
 Here is a list of ready to use behaviors to instantiate as object properties:
 
 Behavior Name  | Listenable values changes | Example of use
------------------ | ---------------------- |
+---------------|---------------------------|---------------
 RangedIntBehavior | onLowerBoundValue; onUpperBoundValue; onMiddleValue | Can be used to model a property like volume of a TV object
-BooleanBehavior	 |onTrue; onFalse	 |Can be used to model the muted behavior of a TV object
+BooleanBehavior	| onTrue; onFalse | Can be used to model the muted behavior of a TV object
 
 ###Load the object as a plugin###
 As for any plugin the code must be compiled and it's jar file must be deployed in the FREEDOMOTIC_ROOT/plugins/objects/OBJECT_NAME_FOLDER.
@@ -78,11 +78,12 @@ TODO: explain how to create an xobj object
 ## How to create the XML object ##
 TODO: add a general description
 ###Common properties section###
-Field|Values|	Description|Required
------------------ | ---------------------- |-------------------|
+
+Field | Values | Description | Required
+------|--------|-------------|---------|
 name|String|The name of the object|YES
 description|String|A brief description of your object (up to 100 char)|YES
-actAs||		NOT YET IMPLEMENTED|	NO
+actAs| | NOT YET IMPLEMENTED|	NO
 type	|EnvObject.ElectricDevice.Light	| Dot notation of the object hierarchy in Freedomotic. It is a free form string you can use to identify  | YES
 protocol|	String|Depends on the controller protocol eg: X10, Modbus,... Refer to the controller guide. Can be changed from the frontend at runtime.|YES
 phisycalAddress|String|Depends on the controller protocol eg: X10, Modbus,... Refer to the controller guide. Can be changed from the frontend at runtime.|YES
@@ -94,19 +95,21 @@ In this section, the objects behaviors are configured. Each behavior name must m
 ###Boolean Behavior###
 
 It is used to describe a property of the object that can have only two values: true or false, for example the property "powered" of an electric device such Light.
-Field|Values|	Description|Required
---------|--------|----------------|------------
+
+Field | Values | Description | Required
+------|--------|-------------|---------|
 name|eg: powered, muted, ...|the bane of the boolean behavior|YES
 description|	String|	A string to describe the behavior purpose|	NO
 value|	Boolean|	The startup value of the behavior|	YES
 active|	Boolean	|This behavior is valid on startup? If in doubt use "true"|	YES
-priority|		|NOT YET IMPLEMENTED|	NO
+priority| |NOT YET IMPLEMENTED|	NO
 
 ###Ranged Int Behavior###
 
 A behavior used to model a property that can assume a ranged set of integer values for example from zero to hundred. Is the case of the volume property of a TV object.
-Field|	Values|	Description|	Required
---------|-----------|------------------|---------------
+
+Field | Values | Description | Required
+------|--------|-------------|---------|
 name|	eg: powered, muted, ...|	The bane of the boolean behavior|	YES
 description|	String|	A string to describe the behavior purpose|	NO
 value|	Boolean	|The startup value of the behavior|	YES
@@ -119,8 +122,9 @@ priority|	|	NOT YET IMPLEMENTED	|NO
 ###Exclusive Multivalue Behavior###
 
 This behavior represents an object feature that only takes values from a predefined list. For example, the input property of a TV object could only take values like INPUT1, INPUT2, SATELLITE, etc...
-Field|Values|	Description|Required
---------|--------|----------------|------------
+
+Field | Values | Description | Required
+------|--------|-------------|---------|
 name|	eg: powered, muted, ...|	The bane of the boolean behavior|	YES
 description|	String|	A string to describe the behavior purpose|	NO
 active|	Boolean	|This behavior is valid on startup? If in doubt use "true"|	YES
@@ -131,8 +135,9 @@ list | List | The list of items. Each of them has the format <string>item_value<
 ###Views section###
 
 Each view correspond to a visual representation of the object that could be shown using the object code. The position of the view on the list correspond to the same number that is used in the code.
-Field|	Values|	Description
--------|-------------|------------------
+
+Field | Values | Description |
+------|--------|-------------|
 tangible|	Boolean|	The object is a physical object or not
 intersecable	|Boolean|	A person shape can intersecate this object
 width|	Integer|	the with of the object
@@ -160,7 +165,8 @@ icon	|String	|the name of the icon in the resource folder (path can be omitted)
 ###Actions section###
 
 Although the objects have behaviors that normally represents it current status, the action represent the actions that could be performed in the object. This actions must be associated with the hardware command that have to be executed when the action is launched. As with the Behavior, the name of each action must match the ones used in the object code. Also the command value should match the name of a existing command (normally a hardware command created by the hardware plugin developer).
-Field|	Values|	Description
--------|--------------|-----------------
+
+Field | Values | Description |
+------|--------|-------------|
 name|	String|	The name of the action already defined in the object code
 value|	String|	The name of the command
