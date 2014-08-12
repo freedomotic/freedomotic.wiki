@@ -9,8 +9,10 @@ Contains the Java code documentation. Here some useful section:
 * freedomotic-model
 
 ## Listenable Events ##
+
 ## Mailing list ##
-## Website ##
+We suggest to subscribe [our developers mailing list](https://groups.google.com/forum/#!forum/freedom-domotics), which is full of kind people ready to help you. 
+
 ## How to report bugs using Youtrack ##
 Freedomotic uses Youtrack by Jetbrains for issue tracking:
 
