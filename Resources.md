@@ -19,6 +19,9 @@ Freedomotic uses Youtrack by Jetbrains for issue tracking:
 * [Project Issue Tracker](http://freedomotic.myjetbrains.com/youtrack/rest/agile/Join+development-0/sprint/Release5.6)
 * [How to use the issue tracker](http://confluence.jetbrains.com/display/YTHB/YouTrack+InCloud;jsessionid=DDDCB2E50ED55B4A6CE4C24591F7A0A8)
 
+## Translations ##
+[Join our translation team](https://www.transifex.com/projects/p/freedomotic-open-source-buildi/)
+
 ## How to debug using log messages ##
 Freedomotic logger is mainly useful for developers. We are currently in beta testing so it is enabled by default.
 Scroll this page till the end to read the latest log records. Information records have green background, warnings and exceptions are highlighted with red background.
