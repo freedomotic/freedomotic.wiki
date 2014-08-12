@@ -5,9 +5,8 @@ Contains the Java code documentation. Here some useful section:
 * Freedomotic Objects tree
 * Implemented behaviors for Objects
 * Freedomotic Events list
-
-* freedomotic-core http://lnx.virtualcalcio.com/javadoc/freedomotic-core/index.html
-* freedomotic-model http://lnx.virtualcalcio.com/javadoc/freedomotic-model/index.html
+* freedomotic-core 
+* freedomotic-model
 
 ## Listenable Events ##
 ## Mailing list ##
