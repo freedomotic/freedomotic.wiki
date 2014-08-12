@@ -1,0 +1,25 @@
+## Javadoc ##
+Contains the Java code documentation. Here some useful section:
+
+* Package overview
+* Freedomotic Objects tree
+* Implemented behaviors for Objects
+* Freedomotic Events list
+
+* freedomotic-core http://lnx.virtualcalcio.com/javadoc/freedomotic-core/index.html
+* freedomotic-model http://lnx.virtualcalcio.com/javadoc/freedomotic-model/index.html
+
+## Listenable Events ##
+## Mailing list ##
+## Website ##
+## How to report bugs using Youtrack ##
+## How to debug using log messages ##
+Freedomotic logger is mainly useful for developers. We are currently in beta testing so it is enabled by default.
+Scroll this page till the end to read the latest log records. Information records have green background, warnings and exceptions are highlighted with red background.
+
+If the pop-up of this logger annoys you you can disable setting the parameter 'KEY_LOGGER_POPUP = false' in FREEDOMOTIC_ROOT_FOLDER/config/config.xml
+This file can still be opened from FREEDOMOTIC_ROOT_FOLDER/log/freedomoticlog.html
+To disable recording set the parameter 'KEY_SAVE_LOG_TO_FILE = false'
+
+== TODO ==
+For developers mini tutorial for adding new log records from source code
