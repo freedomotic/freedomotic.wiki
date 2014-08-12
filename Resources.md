@@ -14,7 +14,7 @@ Contains the Java code documentation. Here some useful section:
 ## How to report bugs using Youtrack ##
 Freedomotic uses Youtrack by Jetbrains for issue tracking:
 
-* [Project Issue Tracker](http://freedomotic.myjetbrains.com/youtrack/rest/agile/Core/sprint/Release5.6)
+* [Project Issue Tracker](http://freedomotic.myjetbrains.com/youtrack/rest/agile/Join+development-0/sprint/Release5.6)
 * [How to use the issue tracker](http://confluence.jetbrains.com/display/YTHB/YouTrack+InCloud;jsessionid=DDDCB2E50ED55B4A6CE4C24591F7A0A8)
 
 ## How to debug using log messages ##
