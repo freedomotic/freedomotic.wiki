@@ -41,7 +41,7 @@
 
 ### Get support
 * FAQ & Troubleshooting
-* Sources, docs, mailinglist, issue tracker...
+* [Sources, docs, mailing list, issue tracker...] (https://github.com/freedomotic/freedomotic/wiki/Resources)
 * Wishlist
 
 ### Follow us on
