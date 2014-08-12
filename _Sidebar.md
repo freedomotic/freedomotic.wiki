@@ -40,7 +40,7 @@
 * Create your own marketplace
 
 ### Get support
-* FAQ & Troubleshooting
+* [FAQ & Troubleshooting](https://github.com/freedomotic/freedomotic/wiki/Faq-&-Troubleshooting)
 * [Sources, docs, mailing list, issue tracker...] (https://github.com/freedomotic/freedomotic/wiki/Resources)
 * Wishlist
 
