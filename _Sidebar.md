@@ -50,3 +50,6 @@
 * [YouTube](https://www.youtube.com/user/freedomotic)
 * [Linkedin](https://www.linkedin.com/groups/Freedomotic-Open-Building-Automation-5099925)
 * [Google+](https://plus.google.com/114129527474157980141/posts)
+
+### Releases
+#### Stable
