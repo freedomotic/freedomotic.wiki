@@ -67,3 +67,10 @@ https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/openpicus
 
 ###I2C Communication###
 https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/i2c
+
+###MQTT Communication###
+Add a MQTT broker to Freedomotic
+https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/mqtt-broker
+
+Add a MQTT client
+https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/mqtt-client
