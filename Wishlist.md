@@ -106,3 +106,15 @@ Description: mochad is a TCP gateway for CM15A and CM19A X10 gateways. We want t
 * Useful resources:
   1. [Freedomotic forum topic](http://www.freedomotic.com/forum/12/173)
 * Contacts: ?
+
+### Google Nest ###
+https://developer.nest.com/
+
+### Philips Hue ###
+http://developers.meethue.com/
+https://github.com/PhilipsHue/PhilipsHueSDK-Java-MultiPlatform-Android
+
+### AllJoyn ###
+https://www.alljoyn.org/
+https://developer.qualcomm.com/mobile-development/create-connected-experiences/peer-peer-alljoyn
+
