@@ -113,13 +113,14 @@ public class myTestClass implements SerialDataConsumer {
 ```
 
 ###Default Settings###
+Unless otherwise specified every serial port is set as
 
 * Baudrate = 19200
 * Data bits = 8
 * Stop Bits = 1
 * Parity = NONE
 
-they can be changed using this methods
+Previous values can be changed using the following methods
 
 * setBaudrate(value)
 * setDatabits(value)
