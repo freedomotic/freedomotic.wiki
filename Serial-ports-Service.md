@@ -2,7 +2,7 @@
 
 One of the recurring problems of Java is communication with devices by serial port. The most common problems concern communication with devices connected via USB port reading and writing ASCII characters.
 
-In Java, the Java Communications API are also known as *javax.comm*. These APIs, in order to maintain compatibility between different architectures, involve serious complications for the developers intend to perform a simple reading/writing ASCII characters system.
+In Java, the Java Communications API are also known as *javax.comm*. These APIs, in order to maintain compatibility between different architectures, involve serious complications for the developers who want to perform a simple reading/writing ASCII characters system.
 
 The RXTX project is an excellent (and most used) implementation of the Java Communications API.
 
@@ -22,7 +22,8 @@ Our wrapper solves these problems:
 * is open source (GLP2 license): the source code is freely available and modifiable under the terms of this license
 * is being actively used in a university project including professionals, educators and students. This will be improved and enhanced over time based on their feedbacks
 * events style coding: any data read from the device is automatically forwarded to the method _OnDataAvailable (String data)_.
-NOTE: This wrapper is used for reading/writing ASCII characters to/from serial port (most common case of USB ports). For other situations, refer to the implementation RXTX.
+
+*NOTE: This wrapper is used for reading/writing ASCII characters to/from serial port (most common case of USB ports). For other situations, refer to RXTX implementation.*
 
 ##How to use the serial framework##
 The following examples relate to the communication with the controller for X10 home automation product called PMix35 XanuraHome. The framework (for now) has been tested only with this device. If you have information to be trained on how to use the serial connection framework, contact us [here](http://www.freedomotic.com/content/forum).
