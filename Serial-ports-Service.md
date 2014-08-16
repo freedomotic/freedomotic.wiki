@@ -21,11 +21,11 @@ Our wrapper solves these problems:
 * simplifies the use of these APIs for common operations
 * is open source (GLP2 license): the source code is freely available and modifiable under the terms of this license
 * is being actively used in a university project including professionals, educators and students. This will be improved and enhanced over time based on their feedbacks
-* events style coding: any data read from the device is automatically forwarded to the method OnDataAvailable (String date).
+* events style coding: any data read from the device is automatically forwarded to the method _OnDataAvailable (String data)_.
 NOTE: This wrapper is used for reading/writing ASCII characters to/from serial port (most common case of USB ports). For other situations, refer to the implementation RXTX.
 
 ##How to use the serial framework##
-The following examples relate to the communication with the controller for X10 home automation product called PMix35 XanuraHome. The framework (for now) has been tested only with this device. If you have information to be trained on how to use the serial connection framework, contact us here.
+The following examples relate to the communication with the controller for X10 home automation product called PMix35 XanuraHome. The framework (for now) has been tested only with this device. If you have information to be trained on how to use the serial connection framework, contact us [here](http://www.freedomotic.com/content/forum).
 ```java
 public class myTestClass implements SerialDataConsumer {
  public myTestClass() {
