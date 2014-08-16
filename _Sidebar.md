@@ -37,7 +37,7 @@
 
 ### Marketplace
 * [Publish your plugin on Freedomotic marketplace](https://github.com/freedomotic/freedomotic/wiki/Publish-your-plugin)
-* Create your own marketplace
+* [Create your own marketplace](https://github.com/freedomotic/freedomotic/wiki/Create-your-own-marketplace)
 
 ### Get support
 * [FAQ & Troubleshooting](https://github.com/freedomotic/freedomotic/wiki/Faq-&-Troubleshooting)
