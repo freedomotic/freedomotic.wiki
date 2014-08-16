@@ -12,7 +12,7 @@ One of the recurring problems of Java is communication with devices by serial po
 
 In Java, the Java Communications API are also known as javax.comm. These APIs, in order to maintain compatibility between different architectures, involve serious complications for the developers intend to perform a simple reading/writing ASCII characters system.
 
-The RXTX project is an excellent (and most used) implementation of the Java Communications API. RXTX is extremely comprehensive, allowing communication of parallel and serial ports, and is actively maintained open source (GPL3 license).
+The [RXTX](https://github.com/rxtx/rxtx) project is an excellent (and most used) implementation of the Java Communications API. RXTX is extremely comprehensive, allowing communication of parallel and serial ports, and is actively maintained open source (GPL3 license).
 
 Unfortunately RXTX has dependencies from files javax.comm.properties, librxtxSerial.so and rxtxSerial.dll (in Windows) that must be installed separately on each operating system on which you will use to communicate with serial/parallel port.
 
@@ -138,4 +138,4 @@ Solaris	 all|	 |not yet supported
 
 ###Example with an Arduino Board###
 
-You can see the Serial Connection Framework in action in this example http://code.google.com/p/freedomotic/source/browse/plugins/devices/arduinousb/src/it/freedomotic/arduinousb/ArduinoUSB.java
+You can see the Serial Connection Framework in action in this example: [Arduino Usb Plugin](https://github.com/freedomotic/freedomotic/blob/master/plugins/devices/arduinousb/src/main/java/com/freedomotic/plugins/devices/arduinousb/ArduinoUSB.java)
