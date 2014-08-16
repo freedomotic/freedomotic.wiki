@@ -37,6 +37,7 @@ Description: Use XBMC as a freedomotic frontend to control your home
 * OS: Linux
 * Technologies involved: Python, RaspberryPi, Raspbmc, Raspbian
 * Status: waiting for applications
+* Source code: there is a development branch https://github.com/SteveHobbs/freedomotic-xbmc
 * Estimated time: 40 hours
 * Estimated effort: low
 * Useful resources:
