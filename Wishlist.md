@@ -1,7 +1,7 @@
 Here is a list of "wished" projects discussed on the forum by the community seeking developers.
 To applicate for a project write on the [forum](http://www.freedomotic.com/content/forum) or send a mail to info@freedomotic.com
 
-###Razberry Z-Way API###
+### Razberry Z-Way API ###
 
 Description: integrate this API for controlling zwave devices with raspberry pi
 * OS: Windows / Linux / Mac
@@ -16,9 +16,9 @@ Description: integrate this API for controlling zwave devices with raspberry pi
 * Note: we need testers for other zwave devices
 * Contacts: mauro@freedomotic.com
 
-###KNX/EIB### 
+### KNX/EIB ### 
 
-Description: Integrate Knx/EIB tecnology
+Description: integrate Knx/EIB tecnology
 * OS: Windows / Linux / Mac
 * Technologies involved: Java, Calimero Library
 * Status: proof of concept
