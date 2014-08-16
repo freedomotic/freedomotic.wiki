@@ -42,7 +42,7 @@
 ### Get support
 * [FAQ & Troubleshooting](https://github.com/freedomotic/freedomotic/wiki/Faq-&-Troubleshooting)
 * [Sources, docs, mailing list, issue tracker...] (https://github.com/freedomotic/freedomotic/wiki/Resources)
-* Wishlist
+* [Wishlist](https://github.com/freedomotic/freedomotic/wiki/Wishlist)
 
 ### Follow us on
 * [Facebook](https://www.facebook.com/pages/Freedomotic-Open-Source-Building-Automation/189816744396642)
