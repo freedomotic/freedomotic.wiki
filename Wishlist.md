@@ -7,7 +7,7 @@ Description: integrate this API for controlling zwave devices with raspberry pi
 * OS: Windows / Linux / Mac
 * Technologies involved: Java
 * Status: beta testing
-* Source code: on the official repository https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/zway 
+* Source code: on official repository https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/zway 
 * Estimated time: ?
 * Estimated effort: medium
 * Useful resources:
@@ -34,120 +34,74 @@ Contacts: mauro@freedomotic.com
 ###XBMC Media center frontend###
 
 Description: Use XBMC as a freedomotic frontend to control your home
-
-OS: Linux
-
-Technologies involved: Python, RaspberryPi, Raspbmc, Raspbian
-
-Status: waiting for applications
-
-Estimated time: 40 hours
-
-Estimated effort: low
-
-Useful resources:
-
-    XBMC Website http://xbmc.org/
-
-Contacts: info@freedomotic.com
+* OS: Linux
+* Technologies involved: Python, RaspberryPi, Raspbmc, Raspbian
+* Status: waiting for applications
+* Estimated time: 40 hours
+* Estimated effort: low
+* Useful resources:
+  1. [XBMC Website](http://xbmc.org/)
+* Contacts: info@freedomotic.com
 
 ###BS-500 Wireless Temperature Logger###
 
 Description: BS-500 is a system to recollect data from several temperature / humidity sensors, we want to make a Freedom Sensor plugin to collect this data.
-
-OS: windows / Linux
-
-Technologies involved: Linux, Java, maybe python or C. Usb protocols
-
-Estimated time: ?
-
-Estimated effort: low
-
-Useful resources:
-
-    Freedomotic forum topic http://www.freedomotic.com/forum/2/434
-
-Contacts: ?
+* OS: windows / Linux
+* Technologies involved: Linux, Java, maybe python or C. Usb protocols
+* Estimated time: ?
+* Estimated effort: low
+* Useful resources:
+  1. [Freedomotic forum topic](http://www.freedomotic.com/forum/2/434)
+* Contacts: ?
 
 ###Souliss domotic framework###
 
 Description: integrate this domotic framework
-
-OS: Windows / Linux / Mac
-
-Technologies involved: Java
-
-Status: first prototype
-
-Estimated time: ?
-
-Estimated effort: high
-
-Useful resources:
-
-    Freedomotic forum topic http://www.freedomotic.com/forum/6/811
-    Souliss official site http://www.souliss.net
-    Marketplace plugin http://freedomotic.com/content/plugins/souliss
-    Source code http://code.google.com/p/freedomotic/source/browse/#
-
-Contacts: mauro@freedomotic.com
+* OS: Windows / Linux / Mac
+* Technologies involved: Java
+* Status: first prototype
+* Source code: on official repo https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/souliss
+* Estimated time: ?
+* Estimated effort: high
+* Useful resources:
+  1.[Freedomotic forum topic](http://www.freedomotic.com/forum/6/811)
+  2.[Souliss official site](http://www.souliss.net)
+* Contacts: mauro@freedomotic.com
 
 ###Isy99i Insteon###
 
 Description: integration of this domotic gateway
-
-OS: Windows / Linux / Mac
-
-Technologies involved: Java
-
-Estimated time: ?
-
-Estimated effort: medium
-
-Useful resources:
-
-    Freedomotic forum topic http://www.freedomotic.com/forum/6/855
-    Universal Devices official site http://www.universal-devices.com/
-
-Contacts: mauro@freedomotic.com
+* OS: Windows / Linux / Mac
+* Technologies involved: Java
+* Estimated time: ?
+* Estimated effort: medium
+* Useful resources:
+  1.[Freedomotic forum topic](http://www.freedomotic.com/forum/6/855)
+  2.[Universal Devices official site](http://www.universal-devices.com/)
+* Contacts: mauro@freedomotic.com
 
 ###Flyport Openpicus / Grove System###
 
-Description: integrate this board
+Description: integration of this board
 
-OS: Windows / Linux / Mac
-
-Technologies involved: Java
-
-Status: first prototype
-
-Estimated time: ?
-
-Estimated effort: medium
-
-Useful resources:
-
-    Freedomotic forum topic http://www.freedomotic.com/forum/6/795
-    Openpicus official site http://www.openpicus.com/
-    Marketplace plugin http://freedomotic.com/content/plugins/openpicus-flyport
-    Source code http://code.google.com/p/freedomotic/source/browse/#
-
-Contacts: mauro@freedomotic.com
+* OS: Windows / Linux / Mac
+* Technologies involved: Java
+* Status: first prototype
+* Source code: on official repo https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/flyport / https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/openpicus-grove-system
+* Estimated time: ?
+* Estimated effort: medium
+* Useful resources:
+  1.[Freedomotic forum topic](http://www.freedomotic.com/forum/6/795)
+  2.[Openpicus official site](http://www.openpicus.com/)
+* Contacts: mauro@freedomotic.com
 
 ###Mochad integration###
 
 Description: mochad is a TCP gateway for CM15A and CM19A X10 gateways. We want to make a sensor/actuator plugin to use it.
-
-OS: Linux
-
-Technologies involved: Linux, Java, X10, mochad
-
-Estimated time: ?
-
-Estimated effort: low
-
-Useful resources:
-
-    Freedomotic forum topic http://www.freedomotic.com/forum/12/173
-
-Contacts: ?
+* OS: Linux
+* Technologies involved: Linux, Java, X10, mochad
+* Estimated time: ?
+* Estimated effort: low
+* Useful resources:
+  1.[Freedomotic forum topic](http://www.freedomotic.com/forum/12/173)
+* Contacts: ?
