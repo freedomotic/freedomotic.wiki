@@ -76,8 +76,8 @@ Description: integration of this domotic gateway
 * Estimated time: ?
 * Estimated effort: medium
 * Useful resources:
-  1.[Freedomotic forum topic](http://www.freedomotic.com/forum/6/855)
-  2.[Universal Devices official site](http://www.universal-devices.com/)
+  1. [Freedomotic forum topic](http://www.freedomotic.com/forum/6/855)
+  2. [Universal Devices official site](http://www.universal-devices.com/)
 * Contacts: mauro@freedomotic.com
 
 ###Flyport Openpicus / Grove System###
@@ -91,8 +91,8 @@ Description: integration of this board
 * Estimated time: ?
 * Estimated effort: medium
 * Useful resources:
-  1.[Freedomotic forum topic](http://www.freedomotic.com/forum/6/795)
-  2.[Openpicus official site](http://www.openpicus.com/)
+  1. [Freedomotic forum topic](http://www.freedomotic.com/forum/6/795)
+  2. [Openpicus official site](http://www.openpicus.com/)
 * Contacts: mauro@freedomotic.com
 
 ###Mochad integration###
@@ -103,5 +103,5 @@ Description: mochad is a TCP gateway for CM15A and CM19A X10 gateways. We want t
 * Estimated time: ?
 * Estimated effort: low
 * Useful resources:
-  1.[Freedomotic forum topic](http://www.freedomotic.com/forum/12/173)
+  1. [Freedomotic forum topic](http://www.freedomotic.com/forum/12/173)
 * Contacts: ?
