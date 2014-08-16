@@ -70,10 +70,10 @@ Now Freedomotic knows how this type of object behaviors on particular inputs. Th
 This is done through xobj definition. 
 TODO: explain how to create an xobj object
 
-* Here is an example of definition of a java light object  http://code.google.com/p/freedomotic/source/browse/plugins/objects/base-objects/src/it/freedomotic/objects/impl/Light.java
-* and here it's an xobj instance http://code.google.com/p/freedomotic/source/browse/plugins/objects/base-objects/com.freedomotic.baseobj/data/examples/light/light.xobj
-* for a more challenging object take a look at TV http://code.google.com/p/freedomotic/source/browse/plugins/objects/tv/src/it/freedomotic/objects/impl/TV.java
-* and it's *xobj* instance http://code.google.com/p/freedomotic/source/browse/plugins/objects/tv/es.gpulido.tv/data/examples/tv/tv.xobj
+* Here is an example of definition of a java light object  https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/base-objects/src/main/java/com/freedomotic/objects/impl/Light.java
+* and here it's an xobj instance https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/base-objects/src/main/resources/data/templates/light.xobj
+* for a more challenging object take a look at TV https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/tv/src/main/java/com/freedomotic/objects/impl/TV.java
+* and it's *xobj* instance https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/tv/src/main/resources/data/templates/Tv.xobj
 
 ## How to create the XML object ##
 TODO: add a general description
