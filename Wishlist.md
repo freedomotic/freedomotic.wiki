@@ -4,24 +4,15 @@ To applicate for a project write on the [forum](http://www.freedomotic.com/conte
 ###Razberry Z-Way API###
 
 Description: integrate this API for controlling zwave devices with raspberry pi
-
-OS: Windows / Linux / Mac
-
-Technologies involved: Java
-
-Status: proof of concept
-
-Estimated time: ?
-
-Estimated effort: medium
-
-Useful resources:
-
-    Razberry official site http://razberry.zwave.me/
-    Z-Way API http://razberry.z-wave.me/docs/Z-WayAPI.pdf
-    
-
-Contacts: mauro@freedomotic.com
+* OS: Windows / Linux / Mac
+* Technologies involved: Java
+* Status: prototype
+* Estimated time: ?
+* Estimated effort: medium
+* Useful resources:
+  1. [Razberry official site](http://razberry.zwave.me/)
+  2. [Z-Way API](http://razberry.z-wave.me/docs/Z-WayAPI.pdf)
+* Contacts: mauro@freedomotic.com
 
 ###KNX/EIB### 
 
