@@ -6,32 +6,29 @@ To applicate for a project write on the [forum](http://www.freedomotic.com/conte
 Description: integrate this API for controlling zwave devices with raspberry pi
 * OS: Windows / Linux / Mac
 * Technologies involved: Java
-* Status: prototype
+* Status: beta testing
+* Source code: on the official repository https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/zway 
 * Estimated time: ?
 * Estimated effort: medium
 * Useful resources:
   1. [Razberry official site](http://razberry.zwave.me/)
   2. [Z-Way API](http://razberry.z-wave.me/docs/Z-WayAPI.pdf)
+* Note: we need testers for other zwave devices
 * Contacts: mauro@freedomotic.com
 
 ###KNX/EIB### 
 
 Description: Integrate Knx/EIB tecnology
-
-OS: Windows / Linux / Mac
-
-Technologies involved: Java, Calimero Library
-
-Status: proof of concept
-
-Estimated time: ?
-
-Estimated effort: ?
-
-Useful resources:
-
-    Calimero Library http://sourceforge.net/p/calimero/wiki/Home/
-
+* OS: Windows / Linux / Mac
+* Technologies involved: Java, Calimero Library
+* Status: proof of concept
+* Source code: on development branch https://github.com/mcicolella/freedomotic/tree/knx/plugins/devices/knx4fd
+* Estimated time: ?
+* Estimated effort: ?
+* Useful resources:
+  1. [Calimero Library](http://sourceforge.net/p/calimero/wiki/Home/)
+  2. [Calimero GitHub Repo](https://github.com/calimero-project/calimero)
+* Note: we need developers and users who can make available a knx system to complete the development
 Contacts: mauro@freedomotic.com
 
 ###XBMC Media center frontend###
