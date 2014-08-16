@@ -139,3 +139,6 @@ Solaris	 all|	 |not yet supported
 ###Example with an Arduino Board###
 
 You can see the Serial Connection Framework in action in this example: [Arduino Usb Plugin](https://github.com/freedomotic/freedomotic/blob/master/plugins/devices/arduinousb/src/main/java/com/freedomotic/plugins/devices/arduinousb/ArduinoUSB.java)
+
+### Source code ###
+Available [here](https://github.com/freedomotic/freedomotic/tree/master/framework/freedomotic-core/src/main/java/com/freedomotic/serial). If you improved it please submit a pull request.
