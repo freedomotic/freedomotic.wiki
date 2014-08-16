@@ -25,7 +25,7 @@
 * Create new objects templates
 
 ### Services
-* Serial ports Service
+* [Serial ports Service](https://github.com/freedomotic/freedomotic/wiki/Serial-ports-Service)
 * HTTP Service
 * Socket Service
 
