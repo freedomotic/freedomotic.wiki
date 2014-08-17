@@ -130,7 +130,12 @@ https://developer.nest.com/
   2. [Github SDK Repo](https://github.com/PhilipsHue/PhilipsHueSDK-Java-MultiPlatform-Android)
   3. [Philips Hue Emulator](http://steveyo.github.io/Hue-Emulator/)
 
+### Philips jointSPACE ###
+* Useful links:
+  1. http://jointspace.sourceforge.net/download.html
+
 ### AllJoyn ###
-https://www.alljoyn.org/
-https://developer.qualcomm.com/mobile-development/create-connected-experiences/peer-peer-alljoyn
+* Useful links:
+  1. https://www.alljoyn.org/
+  2. https://developer.qualcomm.com/mobile-development/create-connected-experiences/peer-peer-alljoyn
 
