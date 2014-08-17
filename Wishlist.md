@@ -125,8 +125,10 @@ Description: mochad is a TCP gateway for CM15A and CM19A X10 gateways. We want t
 https://developer.nest.com/
 
 ### Philips Hue ###
-http://developers.meethue.com/
-https://github.com/PhilipsHue/PhilipsHueSDK-Java-MultiPlatform-Android
+* Useful links:
+  1. [Developers Site](http://developers.meethue.com/)
+  2. [Github SDK Repo](https://github.com/PhilipsHue/PhilipsHueSDK-Java-MultiPlatform-Android)
+  3. [Philips Hue Emulator](http://steveyo.github.io/Hue-Emulator/)
 
 ### AllJoyn ###
 https://www.alljoyn.org/
