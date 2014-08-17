@@ -44,7 +44,7 @@ Description: Use XBMC as a freedomotic frontend to control your home
   1. [XBMC Website](http://xbmc.org/)
 * Contacts: info@freedomotic.com
 
-### ENOCEAN ### 
+### Enocean ### 
 
 Description: integrate Enocean technology
 * OS: Windows / Linux / Mac
@@ -57,6 +57,7 @@ Description: integrate Enocean technology
   1. [Openocean Library](https://github.com/thomasletsch/opencean)
 * Note: we need developers and users who can make available enocenan devices to complete the development
 Contacts: mauro@freedomotic.com
+
 ###BS-500 Wireless Temperature Logger###
 
 Description: BS-500 is a system to recollect data from several temperature / humidity sensors, we want to make a Freedom Sensor plugin to collect this data.
