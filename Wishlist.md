@@ -31,6 +31,19 @@ Description: integrate Knx/EIB tecnology
 * Note: we need developers and users who can make available a knx system to complete the development
 Contacts: mauro@freedomotic.com
 
+### coAP ### 
+
+Description: integrate CoAP protocol
+* OS: Windows / Linux / Mac
+* Technologies involved: Java, Californium framework
+* Status: proof of concept
+* Source code: on development branch https://github.com/mcicolella/freedomotic/tree/coap-client/plugins/devices/coap-client
+* Estimated time: ?
+* Estimated effort: ?
+* Useful resources:
+  1. [Californium Github](https://github.com/mkovatsc/Californium)
+Contacts: mauro@freedomotic.com
+
 ###XBMC Media center frontend###
 
 Description: Use XBMC as a freedomotic frontend to control your home
