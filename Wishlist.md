@@ -125,6 +125,7 @@ Description: mochad is a TCP gateway for CM15A and CM19A X10 gateways. We want t
 https://developer.nest.com/
 
 ### Philips Hue ###
+Source code: on development branch https://github.com/mcicolella/freedomotic/tree/philips-hue/plugins/devices/philips-hue
 * Useful links:
   1. [Developers Site](http://developers.meethue.com/)
   2. [Github SDK Repo](https://github.com/PhilipsHue/PhilipsHueSDK-Java-MultiPlatform-Android)
