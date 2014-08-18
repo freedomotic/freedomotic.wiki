@@ -1,7 +1,7 @@
 Requirements check
 ==================
-- **Java JDK:** version 6 or 7 of openjdk/oraclejdk (to install on ubuntu: sudo apt-get install openjdk-7-jdk)
-- **Maven:** version 2 or 3 (to install on ubuntu: sudo apt-get install maven)
+- **Java JDK:** version 6 or 7 of openjdk/oraclejdk (to install on ubuntu: _sudo apt-get install openjdk-7-jdk_)
+- **Maven:** version 2 or 3 (to install on ubuntu: _sudo apt-get install maven_)
 - **Any OS** with java support (Linux, Windows, Mac, Solaris ...)
 
 Development status:
@@ -35,7 +35,7 @@ Now the repository is ready to work with.
 
     cp -r data-example/ framework/freedomotic-core/data
     
-**5) Run freedomotic**
+**5) Run Freedomotic**
 
     java -jar framework/freedomotic-core/target/freedomotic-core/freedomotic.jar
 
@@ -43,10 +43,10 @@ As an alternative you can start **freedomotic-core** project from your favourite
     
 If you experience compile or startup errors please refer to http://freedomotic.com/content/faq-troubleshooting#Developers
 
-Git reporitory is an SDK
+Git repository is an SDK
 ========================
 
-The GIT repository is a complete SDK with all you need to code and test your freedomotic plugins. Once compiled for the first time open the freedomotic-core project with your favourite IDE and start it to try freedomotic.
+The GIT repository is a complete SDK with all you need to code and test your Freedomotic plugins. Once compiled for the first time open the freedomotic-core project with your favourite IDE and start it to try Freedomotic.
 
 To develop your own plugin you can start from the "hello-world" example project included in GIT_ROOT/plugins/devices/hello-world. Open it in your IDE, make some changes and compile. It will be automatically installed into the freedomotic runtime (freedomotic-core project). Just start freedomotic-core to try your latest changes.
 
