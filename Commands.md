@@ -1,8 +1,8 @@
-##Introduction##
 When you create a new command you can choose two different ways, the first is the creation of an xml file deployed in the FREEDOMOTIC_ROOT/data/cmd folder, the second option is to use the AutomationEditor plugin. The first choice is the better for developers because it guarantees full control of the values.
 
-A Freedomotic command is a container of customizable parameters in the form of [code]parameter = value[/code].<div>[toc hidden:1]</div><!--break-->[toc]
-##Introduction##
+A Freedomotic command is a container of customizable parameters in the form of [code]parameter = value[/code].
+
+##Introduction
 When you create a new command you can choose two different ways, the first is the creation of an xml file deployed in the FREEDOMOTIC_ROOT/data/cmd folder, the second option is to use the EventEditor plugin. The first choice is the better for developers because it guarantees full control of the values because the EventEditor is still under development.
 
 A Freedomotic command is a container of customizable parameters in the form of [code]parameter = value[/code]. Standard parameters are name, description and receiver to guarantee the correct routing of the message to the actuator that can execute the task.
