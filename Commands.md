@@ -112,7 +112,7 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
 ####Switch power of all Light type objects in room named 'Kitchen'####
 ```xml
 <com.freedomotic.reactions.Command>
-  <name>switch power for all lights</name>
+  <name>switch power for all kitchen lights</name>
   <receiver>app.events.sensors.behavior.request.objects</receiver>
   <description>switch power for all lights</description>
   <editable>true</editable>
