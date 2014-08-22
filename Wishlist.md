@@ -29,7 +29,7 @@ Description: integrate Knx/EIB tecnology
   1. [Calimero Library](http://sourceforge.net/p/calimero/wiki/Home/)
   2. [Calimero GitHub Repo](https://github.com/calimero-project/calimero)
 * Note: we need developers and users who can make available a knx system to complete the development
-Contacts: mauro@freedomotic.com
+* Contacts: mauro@freedomotic.com
 
 ### coAP ### 
 
@@ -42,7 +42,7 @@ Description: integrate CoAP protocol
 * Estimated effort: ?
 * Useful resources:
   1. [Californium Github](https://github.com/mkovatsc/Californium)
-Contacts: mauro@freedomotic.com
+* Contacts: mauro@freedomotic.com
 
 ###XBMC Media center frontend###
 
@@ -69,7 +69,7 @@ Description: integrate Enocean technology
 * Useful resources:
   1. [Openocean Library](https://github.com/thomasletsch/opencean)
 * Note: we need developers and users who can make available enocenan devices to complete the development
-Contacts: mauro@freedomotic.com
+* Contacts: mauro@freedomotic.com
 
 ###BS-500 Wireless Temperature Logger###
 
