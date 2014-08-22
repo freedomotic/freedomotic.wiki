@@ -84,14 +84,14 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
     <properties>
       <property name="behavior" value="powered"/>
       <property name="value" value="true"/>
-      <property name="object" value="Livingroom light"/>
+      <property name="object.name" value="Livingroom light"/>
     </properties>
     <tuples/>
   </properties>
 </com.freedomotic.reactions.Command>
 ```
 
-####Switch power of all Light type objects in the environment####
+####Switch power of all Light type objects in all environments####
 ```xml
 <com.freedomotic.reactions.Command>
   <name>switch power for all lights</name>
@@ -108,6 +108,26 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
   </properties>
 </com.freedomotic.reactions.Command>
 ```
+
+####Switch power of all Light type objects in room named 'Kitchen'####
+```xml
+<com.freedomotic.reactions.Command>
+  <name>switch power for all lights</name>
+  <receiver>app.events.sensors.behavior.request.objects</receiver>
+  <description>switch power for all lights</description>
+  <editable>true</editable>
+  <properties>
+    <properties>
+      <property name="behavior" value="powered"/>
+      <property name="value" value="opposite"/>
+      <property name="object.class" value="EnvObject.ElectricDevice.Light"/>
+      <property name="object.room" value="Kitchen"/>
+    </properties>
+    <tuples/>
+  </properties>
+</com.freedomotic.reactions.Command>
+```
+
 
 ####Increase brightness (one step) of all Light type objects in the environment####
 ```xml
