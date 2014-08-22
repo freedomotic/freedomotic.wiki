@@ -73,9 +73,9 @@ properties | A set of properties in form "key = value". Read the section below t
 This commands can be used to change objects state in "if this then that" automations, like "if it's dark then turn on garden lights".
 Here some example of commands sent to the freedomotic internal BehaviorsManager. It accepts a predefined set of properties keys. Any plugin can have is own set of keys, what decides the keys a plugin respond to is just the code you write in the onCommand() method implementation.
 
-####Turn on object named "livingroom light"####
-[code]
-<it.freedomotic.reactions.Command>
+###Turn on object named "livingroom light"
+```xml
+<com.freedomotic.reactions.Command>
   <name>Turn on livingroom light</name>
   <receiver>app.events.sensors.behavior.request.objects</receiver>
   <description>turns on an object called livingroom light</description>
@@ -88,12 +88,12 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
     </properties>
     <tuples/>
   </properties>
-</it.freedomotic.reactions.Command>
-[/code]
+</com.freedomotic.reactions.Command>
+```
 
 ####Switch power of all Light type objects in the environment####
-[code]
-<it.freedomotic.reactions.Command>
+```xml
+<com.freedomotic.reactions.Command>
   <name>switch power for all lights</name>
   <receiver>app.events.sensors.behavior.request.objects</receiver>
   <description>switch power for all lights</description>
@@ -106,12 +106,12 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
     </properties>
     <tuples/>
   </properties>
-</it.freedomotic.reactions.Command>
-[/code]
+</com.freedomotic.reactions.Command>
+```
 
 ####Increase brightness (one step) of all Light type objects in the environment####
-[code]
-<it.freedomotic.reactions.Command>
+```xml
+<com.freedomotic.reactions.Command>
   <name>Increase lights brightness</name>
   <receiver>app.events.sensors.behavior.request.objects</receiver>
   <description>increases light brightness</description>
@@ -124,12 +124,12 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
     </properties>
     <tuples/>
   </properties>
-</it.freedomotic.reactions.Command>
-[/code]
+</com.freedomotic.reactions.Command>
+```
 
 ####Decrease brightness (one step) of all Light type objects in the environment####
-[code]
-<it.freedomotic.reactions.Command>
+```xml
+<com.freedomotic.reactions.Command>
   <name>Decrease lights brightness</name>
   <receiver>app.events.sensors.behavior.request.objects</receiver>
   <description>decreases lights brightness</description>
@@ -142,14 +142,14 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
     </properties>
     <tuples/>
   </properties>
-</it.freedomotic.reactions.Command>
-[/code]
+</com.freedomotic.reactions.Command>
+```
 
 ## Command Scripting ##
 
 Commands parameters can be scripted using javascript syntax like this:
-[code]
-<it.freedomotic.reactions.Command>
+```xml
+<com.freedomotic.reactions.Command>
   <name>Say the current temperature converted in fahrenheit</name>
   <receiver>app.actuators.media.tts.in</receiver>
   <delay>0</delay>
@@ -164,13 +164,14 @@ Commands parameters can be scripted using javascript syntax like this:
     </properties>
     <tuples/>
   </properties>
-</it.freedomotic.reactions.Command>
-[/code]
+</com.freedomotic.reactions.Command>
+```
+
 This command uses text to speech to say the current temperature in a zone and makes a on the fly conversion fron celsius to fahrenheit degrees. The property key of the is a variable in the scripting context that can be evaluated. To make a value scriptable it must start with an "=" just like Excel. Value that not start with "=" are the same as the previous freedom versions.
 
 Here other example of scripting:
-[code]
+```xml
 <property name="myVar" value="= myVar=0; for (i=0; i<10; i++) myVar+=i;"/> //sums the first 10 integer and store the value in myVar property
 <property name="myVar" value="= if (1==1)  myVar=1; else myVar="AREYOUJOKING?";"/> //if one is one myVar property is one
 <property name="myVar" value="= myVar=!@event.object.powered;"/> //negate the powered value of on envobject; if is true becomes false, if is false become true
-[/code]
+```
