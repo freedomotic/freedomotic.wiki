@@ -8,11 +8,11 @@ The commands xml files are messages used to instruct the actuators on which acti
 ## Commands fields ##
 
 ### Properties received by a [driver plugin](/wiki/communicate-hardware-devices-driver-plugin) ###
-* @owner.*: all object properties and behaviors with the value they had before automation execution. If an automation rises the light brightess values, the property @owner.object.behavior.brightness **contains the starting value not the target value**. **This is received only by driver like plugins.**
+* @owner.*: all object properties and behaviors with the value they had before automation execution. If an automation rises the light brightess values, the property @owner.object.behavior.brightness *contains the starting value not the target value*. **This is received only by driver like plugins.**
 * +Any plugin specific property, defined in the xml command in data/cmd folder of the plugin itself.
 
 #### An example (turn on X10 device) ####
-This are the properties received by a driver plugin which implements communicaton with X10 hardware.
+These are the properties received by a driver plugin which implements communicaton with X10 hardware.
 
 * owner.object.protocol=X10
 * owner.object.address=A01
@@ -29,7 +29,7 @@ This are the properties received by a driver plugin which implements communicato
 * +Any plugin specific property, defined in the xml command in data/cmd folder of the plugin itself.
 
 #### An example (say ElectricDevice current state) ####
-This are the command properties received by a text to speech plugin when the automation _IF [a light turns on] THEN [say ElectricDevice current state]_ is performed
+These are the command properties received by a text to speech plugin when the automation _IF [a light turns on] THEN [say ElectricDevice current state]_ is performed
 
 * event.sender=Light
 * event.date.day=4
@@ -65,8 +65,8 @@ receiver     |  The Channel on which the target plugin is listening to
 delay         |  Not Yet Implemented, let this parameter to 0
 properties | A set of properties in form "key = value". Read the section below to know more about properties received by plugins
 
-## Commands for the BahaviorManager ##
-This commands can be used to change objects state in "if this then that" automations, like "if it's dark then turn on garden lights".
+## Commands for the BehaviorManager ##
+These commands can be used to change objects state in "if this then that" automations, like "if it's dark then turn on garden lights".
 Here some example of commands sent to the freedomotic internal BehaviorsManager. It accepts a predefined set of properties keys. Any plugin can have is own set of keys, what decides the keys a plugin respond to is just the code you write in the onCommand() method implementation.
 
 ###Turn on object named "livingroom light"
@@ -183,7 +183,7 @@ Commands parameters can be scripted using javascript syntax like this:
 </com.freedomotic.reactions.Command>
 ```
 
-This command uses text to speech to say the current temperature in a zone and makes a on the fly conversion fron celsius to fahrenheit degrees. The property key of the is a variable in the scripting context that can be evaluated. To make a value scriptable it must start with an "=" just like Excel. Value that not start with "=" are the same as the previous freedom versions.
+This command uses text to speech to say the current temperature in a zone and makes a on the fly conversion fron celsius to fahrenheit degrees. The property key is a variable in the scripting context that can be evaluated. To make a value scriptable it must start with an *"="* just like Excel. Values that not start with *"="* are the same as the previous Freedomotic versions.
 
 Here other example of scripting:
 ```xml
