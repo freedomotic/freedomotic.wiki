@@ -1,13 +1,9 @@
-When you create a new command you can choose two different ways, the first is the creation of an xml file deployed in the FREEDOMOTIC_ROOT/data/cmd folder, the second option is to use the AutomationEditor plugin. The first choice is the better for developers because it guarantees full control of the values.
-
-A Freedomotic command is a container of customizable parameters in the form of [code]parameter = value[/code].
-
 ##Introduction
-When you create a new command you can choose two different ways, the first is the creation of an xml file deployed in the FREEDOMOTIC_ROOT/data/cmd folder, the second option is to use the EventEditor plugin. The first choice is the better for developers because it guarantees full control of the values because the EventEditor is still under development.
+When you create a new command you can choose two different ways, the first is the creation of an xml file deployed in the _FREEDOMOTIC_ROOT/data/cmd_ folder, the second option is to use the EventEditor plugin. The first choice is the better for developers because it guarantees full control of the values because the EventEditor is still under development.
 
-A Freedomotic command is a container of customizable parameters in the form of [code]parameter = value[/code]. Standard parameters are name, description and receiver to guarantee the correct routing of the message to the actuator that can execute the task.
+A Freedomotic command is a container of customizable parameters in the form of `parameter = value`. Standard parameters are name, description and receiver to guarantee the correct routing of the message to the actuator that can execute the task.
 
-The commands xml files are messages used to instruct the actuators on which action must be performed. Some commands are created at runtime, the same way the sensors creates events, however commands can be created at "design" time by the developer, to have this command embedded in the plugin (in PLUGIN_NAME/data/cmd folder), or they can be created at runtime by the user/configurator (and it will be saved in FREEDOMOTIC_ROOT/data/cmd folder).
+The commands xml files are messages used to instruct the actuators on which action must be performed. Some commands are created at runtime, the same way the sensors creates events, however commands can be created at "design" time by the developer, to have this command embedded in the plugin (in _PLUGIN_NAME/data/cmd_ folder), or they can be created at runtime by the user/configurator (and it will be saved in _FREEDOMOTIC_ROOT/data/cmd_ folder).
 
 ## Commands fields ##
 
