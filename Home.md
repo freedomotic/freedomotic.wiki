@@ -46,9 +46,9 @@ If you experience compile or startup errors please refer to http://freedomotic.c
 Git repository is an SDK
 ========================
 
-The GIT repository is a complete SDK with all you need to code and test your Freedomotic plugins. Once compiled for the first time open the *freedomotic-core* project with your favourite IDE and start it to try Freedomotic.
+The GIT repository is a complete SDK with all you need to code and test your Freedomotic plugins. Once compiled for the first time open the **freedomotic-core** project with your favourite IDE and start it to try Freedomotic.
 
-To develop your own plugin you can start from the "hello-world" example project included in _GIT_ROOT/plugins/devices/hello-world_. Open it in your IDE, make some changes and compile. It will be automatically installed into the freedomotic runtime (freedomotic-core project). Just start *freedomotic-core* to try your latest changes.
+To develop your own plugin you can start from the **hello-world** example project included in _GIT_ROOT/plugins/devices/hello-world_. Open it in your IDE, make some changes and compile. It will be automatically installed into the freedomotic runtime (freedomotic-core project). Just start **freedomotic-core** to try your latest changes.
 
 Support
 =======
