@@ -18,7 +18,7 @@ A trigger, which is a sort of event filter, listens to the event subscribing the
 
 The result of the interaction between event, trigger and command is a reaction. In this case the reaction is "if luminosity is less than 50% turn on the light in the kitchen"
 
-Notes: Triggers and commands are defined by the user using the graphical EventEditor?. Triggers, Commands and Reactions are saved as XML files.
+Notes: Triggers and commands are defined by the user using the graphical EventEditor. Triggers, Commands and Reactions are saved as XML files.
 ##A Message Journey##
 
 The communication process of notification of an event to the execution of a command consists of several steps: Event? (notified by plugins or freedomotic itself) -> Trigger (acting as a filter of events to define simple use cases) -> Command (executed by an actuator)
@@ -31,8 +31,8 @@ What happens in the framework
 This is an event which describes a state change of a light which turns from OFF (powered=false) to ON (powered=true). This kind of events is notified on channel app.event.sensor.object.behavior.change by a sensor plugin, for example an X10 sensor.
 
 Events can be notified by hardware protocol plugins, frontends or freedomotic itself as in this case. This event informs all listeners that an object named "Livingroom Light" is changed.
-[code]
-<it.freedomotic.events.ObjectHasChangedBehavior>
+```xml
+<com.freedomotic.events.ObjectHasChangedBehavior>
   <eventName>ObjectHasChangedBehavior</eventName>
   <sender>Light</sender>
   <payload>
@@ -42,73 +42,73 @@ Events can be notified by hardware protocol plugins, frontends or freedomotic it
         <attribute>date.dayname</attribute>
         <operand>EQUALS</operand>
         <value>Sunday</value>
-      </it.freedomotic.reactions.Statement>
-      <it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>date.day</attribute>
         <operand>EQUALS</operand>
         <value>23</value>
-      </it.freedomotic.reactions.Statement>
-      <it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>date.month</attribute>
         <operand>EQUALS</operand>
         <value>September</value>
-      </it.freedomotic.reactions.Statement>
-      <it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>date.year</attribute>
         <operand>EQUALS</operand>
         <value>2012</value>
-      </it.freedomotic.reactions.Statement>
-      <it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>time.hour</attribute>
         <operand>EQUALS</operand>
         <value>9</value>
-      </it.freedomotic.reactions.Statement>
-      <it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>time.minute</attribute>
         <operand>EQUALS</operand>
         <value>45</value>
-      </it.freedomotic.reactions.Statement>
-      <it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>time.second</attribute>
         <operand>EQUALS</operand>
         <value>49</value>
-      </it.freedomotic.reactions.Statement>
-      <it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>sender</attribute>
         <operand>EQUALS</operand>
         <value>Light</value>
-      </it.freedomotic.reactions.Statement>
-      <it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>object.name</attribute>
         <operand>EQUALS</operand>
         <value>Livingroom Light</value>
       </it.freedomotic.reactions.Statement>
-      <it.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>powered</attribute>
         <operand>EQUALS</operand>
         <value>true</value>
-      </it.freedomotic.reactions.Statement>
-      <it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>brightness</attribute>
         <operand>EQUALS</operand>
         <value>0</value>
-      </it.freedomotic.reactions.Statement>
-      <it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>object.currentRepresentation</attribute>
         <operand>EQUALS</operand>
         <value>0</value>
-      </it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
     </payload>
   </payload>
   <isValid>true</isValid>
@@ -117,25 +117,26 @@ Events can be notified by hardware protocol plugins, frontends or freedomotic it
   <isExecutable>true</isExecutable>
   <creation>1348386349837</creation>
   <priority>0</priority>
-</it.freedomotic.events.ObjectHasChangedBehavior>
-[/code]
+</com.freedomotic.events.ObjectHasChangedBehavior>
+```
+
 You can define triggers to narrow any event just by listening on the event channel and setting a list of conditions (the statements) that must be met in order to consider this trigger as fired. This trigger can be used as the "when/if" part of an automation (aka scenary).
 
 Freedomotic starts with a set of predefined triggers which cover the most use cases. At any time you can add new use cases using an existent trigger as a template.
-[code]
+```xml
 <trigger>
   <name>Livingroom Light turns ON or OFF</name>
   <channel>app.event.sensor.object.behavior.change</channel>
   <payload>
     <payload>
-      <it.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>object.name</attribute>
         <!-- allowed operand are EQUALS, REGEX, GREATER_THEN, GREATER_EQUAL_THEN, LESS_THEN, LESS_EQUAL_THEN -->
         <operand>EQUALS</operand>
         <value>Livingroom Light</value>
-      </it.freedomotic.reactions.Statement>
-      <it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>powered</attribute>
         <operand>EQUALS</operand>
@@ -143,16 +144,16 @@ Freedomotic starts with a set of predefined triggers which cover the most use ca
         <!-- here you can write false to select only 'turns off' cases -->
         <!-- ANY is used to match any case -->
         <value>ANY</value>
-      </it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
     </payload>
   </payload>
 </trigger>
-[/code]
-In automation you bound a trigger to one or more commands. In this case the automation is "when Livingroom Light turns on then Say electric device status"
+```
+In automation you bound a trigger to one or more commands. In this case the automation is _"when Livingroom Light turns on then Say electric device status"_
 
 The command "Say electric device status" is shipped with the text to speech plugin (http://freedomotic.com/content/plugins/text-speech) and looks like this:
-[code]
-<it.freedomotic.reactions.Command>
+```xml
+<com.freedomotic.reactions.Command>
   <name>Say electric device status</name>
   <description>say electric device status</description>
   <receiver>app.actuators.media.tts.in</receiver>
@@ -167,13 +168,13 @@ The command "Say electric device status" is shipped with the text to speech plug
     </properties>
     <tuples/>
   </properties>
-</it.freedomotic.reactions.Command>
-[/code]
-When a trigger is fired freedomotic loads all related commands and evaluate them using runtime properties. So the command above will look like this when received by the TTS plugin.
+</com.freedomotic.reactions.Command>
+```
+When a trigger is fired Freedomotic loads all related commands and evaluate them using runtime properties. So the command above will look like this when received by the TTS plugin.
 
 Every plugin have access to time and date info, the set of properties defined in the event and the current object state if the event have have something to do with environment objects (in this case a light). Your plugin can use all this information for tokens substitution and scripting as for the 'say' property in the command above. In the command below you can see how the 'say' property is evaluated by freedomotic before sending it to the text to speech plugin.
-[code]
-<it.freedomotic.reactions.Command>
+```xml
+<com.freedomotic.reactions.Command>
   <name>Say electric device status [EVALUATED]</name>
   <description>say electric device status</description>
   <receiver>app.actuators.media.tts.in</receiver>
@@ -207,5 +208,5 @@ Every plugin have access to time and date info, the set of properties defined in
       <property name="current.object.powered" value="false"/>
     </properties>
   </properties>
-</it.freedomotic.reactions.Command>
-[/code]
+</com.freedomotic.reactions.Command>
+```
