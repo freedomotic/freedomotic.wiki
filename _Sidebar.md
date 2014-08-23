@@ -8,6 +8,7 @@
 * [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
 * [Freedomotic components interaction](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
 * [What is a Plugin](https://github.com/freedomotic/freedomotic/wiki/Plugins-Getting-Started)
+* [Data Structures](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-Data-Structures)
 
 ### Plugins Development
 * [Freedomotic 'Hello World!'](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
