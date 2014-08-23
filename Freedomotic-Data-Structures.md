@@ -91,4 +91,4 @@ String saveItInAVariable = c.getProperty("COMMAND-PARAM-NAME");
 ```
 ## Accessing Data Structures from Crosslanguage Plugins ##
 
-This is done through a REST connection which serves this data. More info at http://freedomotic.com/content/plugins/restapi.
+This is done through a REST connection which serves this data. More info at https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs.
