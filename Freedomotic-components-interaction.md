@@ -6,7 +6,7 @@ Freedomotic is composed by a core (the framework) plus some plugins.
 ## The Framework ##
 * Mantains an internal data structure representing the environment (topology, room connectrions, ...), the objects in it and their state (on, off, open, closed, 50%dimmed,...)
 * Makes this data available to external clients in a language independent way (XML, JSON, RESTlet, ...), so they can use a kind of logic like "turn on kitchen light" instead of "send to COM1 port the string `#*A01AON##"`. Is just like they can see the same environment map the user sees; as a developer you can forget hardware level stuff and related issues. From this follows you can develop in your favourite language and just connect to the framework and exchange text messages.
-* Provides a rules engine coupled with a natural language processing system to let the user writing automations in plain english like "if outside is dark turn on livingroom light". You can add, update and delete this automations at runtime using GUIs, without the need of coding.
+* Provides a rules engine coupled with a natural language processing system to let the user writing automations in plain english like _"if outside is dark turn on livingroom light"_. You can add, update and delete this automations at runtime using GUIs, without the need of coding.
 
 ![Freedomotic architecture](http://freedomotic.com/images/wiki/architecture-layers.png)
 
@@ -17,7 +17,7 @@ Freedomotic plugins can add more features to the framework and can be developed 
 They usually are developed to communicate with automation hardware like X10, KNX and so on, but also graphical frontends and "web service readers" are Freedomotic plugins just as any other source of info, like webcams, text to speech engines and SMS senders.
 
 ### Objects plugins ###
-You can also develop "object plugins" which are pieces of software which models the behavior of objects like lamps, doors, etc... instructing the framework on how they behave. For example a lamp object plugin tells the framework that a lamp has a boolean behavior called powered and a dimmed behavior which is represented by an integer from 0 to 100. A lamp can turn on, turn off and dimm. If dimmed becomes 0% the lamp is powered=false and if dimmed > 0% the lamp is powered=true.
+You can also develop [object plugins](https://github.com/freedomotic/freedomotic/wiki/Create-new-object-types) which are pieces of software which models the behavior of objects like lamps, doors, etc... instructing the framework on how they behave. For example a lamp object plugin tells the framework that a lamp has a boolean behavior called powered and a dimmed behavior which is represented by an integer from 0 to 100. A lamp can turn on, turn off and dimm. If dimmed becomes _0%_ the lamp is _powered=false_ and _if dimmed > 0%_ the lamp is _powered=true_.
 
 ![Plugins Messaging](http://freedomotic.com/images/wiki/objects.png)
 
