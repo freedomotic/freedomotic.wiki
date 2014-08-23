@@ -5,15 +5,8 @@ The concept of channel is central to the operation of the messaging system. On c
 Events can be exchanged in any of the supported format (e.g. POJO, JSON, XML). Events are dispatched to the triggers through a publish-subscribe messaging channel meaning that each trigger has to subscribe to a channel to receive the events traveling trought it.
 ##Wildcard subscription##
 
-It is possible to use wildcards for subscription to automatically include an entire range of events. For example if a sensor generates events on channel
-[code]
-app.events.sensors.moving.person.P003
-[/code]
-a trigger can listen to this particular event to receive details about person P003’s movements. Otherwise if the trigger listens to
-[code]
-app.events.sensors.moving.person.∗
-[/code]
-it will receive information about the movement of all people detected in the environment.
+It is possible to use wildcards for subscription to automatically include an entire range of events. For example if a sensor generates events on channel `app.events.sensors.moving.person.P003`
+a trigger can listen to this particular event to receive details about person P003’s movements. Otherwise if the trigger listens to `app.events.sensors.moving.person.∗` it will receive information about the movement of all people detected in the environment.
 
 The wildcard semantic is as follows:
 
@@ -28,6 +21,7 @@ A reaction allows controlling the processing flow the of commands, capturing the
 A command identifies an outgoing message from the middleware containing the definition of the receiver specified as a Channel address (eg: app.plugins.protocols.modbus.in). A command also contains all parameters needed to perform its execution. Commands are forwarded using request/reply messaging pattern while events use send-and-forget pattern. An actuator is the endpoint of the communication process.
 
 An actuator can physically execute the command in the environment (e.g. turn a light on or open a window). It is also possible to query an actuator as if it were a sensor but only within its domain of control, for example it can reply to a query notifying the state of a light under its control. Trigger, reactions and commands are defined in XML files that compose the model of all the world entities Freedomotic interacts with. Such files are automatically loaded and saved to file by the middleware, ensuring data consistency.
+
 ##Channel Examples##
 
 Trigger subscription (to a Channel)|Description
