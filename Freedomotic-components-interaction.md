@@ -1,11 +1,11 @@
 ## Architecture Components ##
 
-Freedomotic is therefore primarily a programming framework for the automation and control of environments whose purpose is to drastically reduce time-to-market and effort necessary for the development of automation applications. This is possible by noting that every automation system will require common functionalities regardless of the scope (home, business, industrial, hotel, telemedicine, etc. ...).
-Freedomotic is an automation software composed by a core (the framework) plus some plugins.
+Freedomotic is primarily a programming framework for automation and control of environments whose purpose is to reduce drastically time-to-market and effort necessary for the development of automation applications. This is possible by noting that every automation system will require common functionalities regardless of the scope (home, business, industrial, hotel, telemedicine, etc. ...).
+Freedomotic is composed by a core (the framework) plus some plugins.
 
 ## The Framework ##
 * Mantains an internal data structure representing the environment (topology, room connectrions, ...), the objects in it and their state (on, off, open, closed, 50%dimmed,...)
-* Makes this data available to external clients in a language independent way (XML, JSON, RESTlet, ...), so they can use a kind of logic like "turn on kitchen light" instead of "send to COM1 port the string [code]#*A01AON##"[/code]. Is just like they can see the same environment map the user sees; as a developer you can forget hardware level stuff and related issues. From this follows you can develop in your favourite language and just connect to the framework and exchange text messages.
+* Makes this data available to external clients in a language independent way (XML, JSON, RESTlet, ...), so they can use a kind of logic like "turn on kitchen light" instead of "send to COM1 port the string `#*A01AON##"`. Is just like they can see the same environment map the user sees; as a developer you can forget hardware level stuff and related issues. From this follows you can develop in your favourite language and just connect to the framework and exchange text messages.
 * Provides a rules engine coupled with a natural language processing system to let the user writing automations in plain english like "if outside is dark turn on livingroom light". You can add, update and delete this automations at runtime using GUIs, without the need of coding.
 
 ![Freedomotic architecture](http://freedomotic.com/images/wiki/architecture-layers.png)
