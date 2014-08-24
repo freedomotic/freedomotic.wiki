@@ -7,14 +7,14 @@ These types of data are concerned with building automation and Freedomotic archi
 3. People
 4. Loaded plugins and extensions
 
-##Environment topology##
+##Environment topology
 
 Environment data are accessible by the static reference. It returns the Environment object instance which gives you access to all the environment properties
 ```java
     Freedomotic.environment.getPojo();
 ```
 
-### Returns all the zones in the environment ###
+###Returns all the zones in the environment
 ```java
     Freedomotic.environment.getZones()
 ```
@@ -24,22 +24,22 @@ Environment data are accessible by the static reference. It returns the Environm
     Freedomotic.environment.getRooms()
 ```
 
-##Environment objects##
+##Environment objects
 
 The objects (lights, doors, couches, ...) in the environment can be retrived using:
-### Get an object by name (returns null if is not in the list) ###
+###Get an object by name (returns null if is not in the list)
 ```java
     EnvObjectPersistence.getObject(String name)
 ```
-### Get the objects filtering by protocol and address property ###
+###Get the objects filtering by protocol and address property
 ```java
     EnvObjectPersistence.getObject(String protocol, String address)
 ```
-### Get the list of objects that are linked to a protocol ###
+###Get the list of objects that are linked to a protocol
 ```java
     EnvObjectPersistence.getObjectByProtocol(String protocol)
 ```
-### Get the list of all objects in the current environment ###
+###Get the list of all objects in the current environment
 ```java
     EnvObjectPersistence.getObjects()
 ```
@@ -51,19 +51,19 @@ import com.freedomotic.objects.EnvObjectPersistence;
 
 ##Plugins##
 
-### Get the list of loaded plugins ###
+###Get the list of loaded plugins
 ```java
     AddonManager.getLoadedPlugins()
 ```
 it returns an ArrayList of Plugin type.
 
-### Get a plugin by name ###
+###Get a plugin by name
 ```java
     AddonManager.getPluginByName(String name)
 ```
 Remember to import com.freedomotic.plugins.AddonManager;
 
-### Get plugin configuration from manifest ###
+###Get plugin configuration from manifest
 
 You can access configuration file of a plugin in this way:
 ```java
@@ -83,12 +83,12 @@ read tuples properties from config file:
     double myVar = tuple.getDoubleProperty(tupleIndex, "PROPERTY-NAME", 1.5f);
     String myVar = tuple.getStringProperty(tupleIndex, "PROPERTY-NAME", "some text");
 ```
-### Get received Command parameters ###
+###Get received Command parameters
 
 The onMessage method has a _Command c_ parameter. Is possible to access the received parameters this way:
 ```java
 String saveItInAVariable = c.getProperty("COMMAND-PARAM-NAME");
 ```
-## Accessing Data Structures from Crosslanguage Plugins ##
+##Accessing Data Structures from Crosslanguage Plugins
 
 This is done through a REST connection which serves this data. More info at https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs.
