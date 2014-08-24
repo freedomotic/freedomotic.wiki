@@ -6,7 +6,7 @@ Open the _"freedomotic"_ maven project with your favourite IDE and compile it if
 Now open the _"hello-world"_ module in your IDE: when you compile it, it will be automatically installed into the freedomotic-core runtime, so any code change you do can be tested just restarting "freedomotic-core" from your IDE.    
 
 # Get a free IntelliJ IDEA Ultimate license
-JetBrains, developers of IntelliJ IDEA, has kindly provided us with a license for the ULTIMATE edition of their amazing IDE. Freedomotic contributors can get one of this licenses for free, instead of paying 179$+VAT. If you are interested write to info@freedomotic.com.     
+JetBrains, developer of IntelliJ IDEA, has kindly provided us with a license for the ULTIMATE edition of their amazing IDE. Freedomotic contributors can get one of this licenses for free, instead of paying 179$+VAT. If you are interested write to info@freedomotic.com.     
 
 # Get familiar with Freedomotic
 Here are some example changes you can do at the "[hello-world](https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/hello-world)" plugin to get used to freedomotic.     
