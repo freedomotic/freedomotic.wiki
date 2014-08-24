@@ -42,7 +42,7 @@ in onRun() method of your plugin write:
     }
 ```
 
-**this requires the [Mailer plugin](/content/plugins/mailer) to be installed and properly configured.**
+**this requires the [Mailer plugin](http://freedomotic.com/content/plugins/mailer) to be installed and properly configured.**
 
 ##Print the list of objects in the environment
 
