@@ -110,14 +110,14 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
 <com.freedomotic.reactions.Command>
   <name>switch power for all kitchen lights</name>
   <receiver>app.events.sensors.behavior.request.objects</receiver>
-  <description>switch power for all lights</description>
+  <description>switch power for all kitchen lights</description>
   <editable>true</editable>
   <properties>
     <properties>
       <property name="behavior" value="powered"/>
       <property name="value" value="opposite"/>
       <property name="object.class" value="EnvObject.ElectricDevice.Light"/>
-      <property name="object.room" value="Kitchen"/>
+      <property name="object.zone" value="Kitchen"/>
     </properties>
     <tuples/>
   </properties>
