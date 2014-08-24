@@ -1,12 +1,12 @@
 # The 'Hello World!' Plugin
-Here you'll learn how to add features starting from the "hello-world" plugin. This plugin is made of some boilerplate java code that you can use as foundation to create your own plugin.   
+Here you'll learn how to add features starting from the "hello-world" plugin. This plugin is made of some boilerplate java code that you can use as base to create your own plugin.   
 
-Open the "freedomotic" maven project with your favourite IDE and compile it if not already done. This will build a set of modules; remember the "freedomotic-core" module is the freedomotic runtime, start it from your IDE to have freedomotic running.    
+Open the _"freedomotic"_ maven project with your favourite IDE and compile it if not already done. This will build a set of modules; remember the _"freedomotic-core"_ module is the Freedomotic runtime, start it from your IDE to have it running.    
   
-Now open the "hello-world" module in your IDE: when you compile it, it will be automatically installed into the freedomotic-core runtime, so any code change you do can be tested just restarting "freedomotic-core" from your IDE.    
+Now open the _"hello-world"_ module in your IDE: when you compile it, it will be automatically installed into the freedomotic-core runtime, so any code change you do can be tested just restarting "freedomotic-core" from your IDE.    
 
 # Get a free IntelliJ IDEA Ultimate license
-JetBrains, the devevelopers of the great IntelliJ IDEA, has kindly provided us with a license for the ULTIMATE edition of their amazing IDE. Freedomotic contributors can get one of this licenses for free, instead of paying 179$+VAT. If you are interested write to info@freedomotic.com.     
+JetBrains, developers of IntelliJ IDEA, has kindly provided us with a license for the ULTIMATE edition of their amazing IDE. Freedomotic contributors can get one of this licenses for free, instead of paying 179$+VAT. If you are interested write to info@freedomotic.com.     
 
 # Get familiar with Freedomotic
 Here are some example changes you can do at the "[hello-world](https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/hello-world)" plugin to get used to freedomotic.     
@@ -66,7 +66,7 @@ in onRun() method of your plugin write:
 then build your plugin, start Freedomotic, start your plugin, with a right click on "Log Viewer" plugin you will see the list of objects printed. NOTE: change logging level to "INFO" using the combobox of log viewer plugin to filter the less important log records.
 
 ## Change an object location on the map
-This piece of code iterates over all loaded objects and moves objects of type Person to a random location. The randomLocation() function should be implemented and must return an [code]it.freedomotic.model.geometry.FreedomPoint[/code] type (remember to add freedomotic-model.jar to your classpath)
+This piece of code iterates over all loaded objects and moves objects of type Person to a random location. The randomLocation() function should be implemented and must return an `com.freedomotic.model.geometry.FreedomPoint` type (remember to add freedomotic-model.jar to your classpath)
 
 ```java
     protected void onRun() {
@@ -86,7 +86,7 @@ This piece of code iterates over all loaded objects and moves objects of type Pe
 
 ## Change objects state programmatically
 
-If you want to change the object state accodring to a value readed from a web service, like a weather forecast service:
+If you want to change the object state according to a value readed from a web service, like a weather forecast service:
 * https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data
 
 If you want to change the object state according to a value readed from an hardware device, like an Arduino relay board:
