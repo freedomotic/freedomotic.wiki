@@ -1,4 +1,4 @@
-## Autodiscover objects (AKA Join device feature) ##
+## Autodiscover objects
 
 This feature is used to allow hardware plugins to create objects automatically and place them on the environment map, already configured, like an autodiscover feature. The objects will be created and added to the loaded environment the first time their state change.
 
