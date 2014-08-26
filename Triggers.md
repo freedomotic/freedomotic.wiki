@@ -46,12 +46,12 @@ This trigger can filter PersonExitZone events. In that case the trigger fires on
 ##How to filter received event parameters##
 As said before a trigger is a event filter. It can read event parameters and filter they according to the rules defined in the trigger. Every rule is called Statement. A statement is composed by a logical value, an attribute name, an operand and a value.
 
-The action tag can be used to listen on the default channel of a specif event. You have to insert the complete path of the Java class that implements the event. Otherwise you can specify the channel with a custom string inside the [code]<channel> </channel>[/code]  tag.
+The action tag can be used to listen on the default channel of a specif event. You have to insert the complete path of the Java class that implements the event. Otherwise you can specify the channel with a custom string inside the `<channel> </channel>` tag.
 
-*  logical: is used to concatenate a statement with the previous. The default value is AND meaning the following rule is in logical AND with the previous. At this time only the AND logical value is implemented.
-*  attribute: its the name of the event property to filter. The know which properties are carried by an event you have to refer to the event page.
-*  operand: can be EQUAL, REGEX, GREATER_THAN or LESS_THAN. It's used to relate the attribute with the value.
-*  value: can be a string or an integer value. You can use the ANY key to match any value, sometimes can be useful.
+*  **logical**: is used to concatenate a statement with the previous. The default value is AND meaning the following rule is in logical AND with the previous. At this time only the AND logical value is implemented.
+*  **attribute**: its the name of the event property to filter. The know which properties are carried by an event you have to refer to the event page.
+*  **operand**: can be _EQUAL_, _REGEX_, _GREATER_THAN_ or _LESS_THAN_. It's used to relate the attribute with the value.
+*  **value**: can be a string or an integer value. You can use the ANY key to match any value, sometimes can be useful.
 
 ###Max execution limit and flood control###
 Every trigger has a max-executions parameter which defines how many times this trigger can fire. This counter is reset on Freedomotic start up. If the value is -1 this trigger has no max executions limit
@@ -62,13 +62,9 @@ Another property if suspension-time which defines for how many milliseconds this
 This feature is applicable only if you insert the custom channel path as a string in the [code]<channel> </channel>[/code]  tag.
 
 For example if a sensor generates events on channel
-[code]
-app.events.sensors.moving.person.P003
-[/code]
+`app.events.sensors.moving.person.P003`
 a trigger can listen to this particular event to receive details about person P003’s movements. Otherwise if the trigger listens to
-[code]
-app.events.sensors.moving.person.∗
-[/code]
+`app.events.sensors.moving.person.∗`
 it will receive information about the movement of all people detected in the environment.
 
 The wildcard semantic is as follows:
@@ -81,7 +77,7 @@ The wildcard semantic is as follows:
 TODO example at https://code.google.com/p/freedomotic/source/browse/framework/freedomotic-core/src/test/java/it/freedomotic/core/ResolverTest.java
 
 ##Deploy of a trigger##
-Triggers are deployed in the FREEDOMOTIC_ROOT/data/trg folder. They are files with .xtrg extension. Triggers in this folder are loaded at Freedomotic startup. In the console you can have a view of the loaded triggers and the channel on which they are listening.
+Triggers are deployed in the _FREEDOMOTIC_ROOT/data/trg_ folder. They are files with .xtrg extension. Triggers in this folder are loaded at Freedomotic startup. In the console you can have a view of the loaded triggers and the channel on which they are listening.
 
 ##Examples##
 An object of type Electric Device is clicked
