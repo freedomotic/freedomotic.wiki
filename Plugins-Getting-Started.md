@@ -25,30 +25,31 @@ The communication between the plugin and Freedomotic is automatically managed vi
 ## Plugin's folder structure ##
 ```
 frontend-java/
-├── pom.xml                                                                  //THE MAVEN POM FILE
+├── pom.xml                                              //THE MAVEN POM FILE
 └── src
     ├── main
     │   ├── java
     │   │   └── it
     │   │       └── freedomotic
     │   │           └── jfrontend
-    │   │               └── JavaDesktopFrontend.java         //THE PLUGIN SOURCE CODE
+    │   │               └── JavaDesktopFrontend.java     //THE PLUGIN SOURCE CODE
     │   └── resources
     │       ├── data (PLUGIN DATA FOLDER)
     │       │   └── i18n
-    │       │       ├── jfrontend_it_IT.properties                //ITALIAN TRANSLATION
-    │       │       ├── jfrontend.properties                        //DEFAULT LANGUAGE
-    │       │   └── cmd                                                    //PLUGINS COMMANDS XML FILES
-    │       │   └── rea                                                     //PLUGINS REACTIONS XML FILES
-    │       │   └── trg                                                      //PLUGINS TRIGGERS XML FILES
-    │       │   └── resources                                           //PLUGINS IMAGES FILES
-    │       └── desktop-frontend.xml                              //THE PLUGIN MANIFEST
+    │       │       ├── jfrontend_it_IT.properties       //ITALIAN TRANSLATION
+    │       │       ├── jfrontend.properties             //DEFAULT LANGUAGE
+    │       │   └── cmd                                  //PLUGINS COMMANDS XML FILES
+    │       │   └── rea                                  //PLUGINS REACTIONS/AUTOMATIONS XML FILES
+    │       │   └── templates                            //OBJECTS TEMPLATES PROVIDED BY THIS PLUGIN
+    │       │   └── trg                                  //PLUGINS TRIGGERS XML FILES
+    │       │   └── resources                            //PLUGINS MEDIA FILES
+    │       └── desktop-frontend.xml                     //THE PLUGIN MANIFEST
     └── test
         └── java
             └── it
                 └── freedomotic
                     └── jfrontend
-                        └── JavaDesktopFrontendTest.java     //UNIT TEST FILE
+                        └── JavaDesktopFrontendTest.java //UNIT TESTS FILE
 ```
 
 ##How to make a non-Java application communicate with Freedomotic##
