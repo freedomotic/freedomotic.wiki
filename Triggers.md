@@ -1,5 +1,5 @@
 ##What is a Trigger##
-A trigger is a filter that permits to intercept an Event on a Channel. It performs check on the event carried values and tag this particular situation assigning a meaningful and reusable name to this restriction.
+A trigger is a filter that permits to intercept an Event on a Channel. It performs check on the event carried values and tags this particular situation assigning a meaningful and reusable name to this restriction.
 
 For example an event can be the notification that are the 10 o'Clock; a trigger can listen to time events and if the hour is between 7 o'Clock till 13 o'Clock you can name this trigger "it's morning" and reuse it to perform Reactions like if "it's morning" then "turn off outdoor lights".
 
@@ -8,41 +8,41 @@ Therefore a trigger can be used to decide whether a notified event has to be pro
 In this brief tutorial is explained the manual creation of an XML trigger, however the end user can define triggers using the included graphical editor, so there is no need to edit the XML manually. The graphical editor as final result produces an XML like this.
 
 ##How to intercept a notified event##
-Events can be intercepted using triggers. Every event has a default channel on which it is notified. To know which is the default channel of a particular event, see listenable events page. To capture the event you just create a trigger that is listening on the same channel. For example the PersonMoving event is published on channel [code]app.event.sensor.person.movement.moving[/code]
-To intercept a person movement you can define a Trigger listening on channel [code]app.event.sensor.person.movement.moving[/code].
+Events can be intercepted using triggers. Every event has a default channel on which it is notified. To know which is the default channel of a particular event, see listenable events page. To capture the event you just create a trigger that is listening on the same channel. For example the PersonMoving event is published on channel `app.event.sensor.person.movement.moving`
+To intercept a person movement you can define a Trigger listening on channel `app.event.sensor.person.movement.moving`.
 
 ##XML Example##
 This trigger can filter PersonExitZone events. In that case the trigger fires only if the event is related to the kitchen zone and the person ID can be ANY (valid for ANY person). If the trigger is consistent with the event one or more Commands will be executed. The association between trigger and commands to execute is called Reaction
-[code]
-<it.freedomotic.reactions.Trigger>
+```xml
+<com.freedomotic.reactions.Trigger>
     <name>Someone Exits from Kitchen</name>
     <description>When someone exits from kitchen area</description>
     <channel>app.event.person.zone</channel>
     <payload>
         <payload>
-            <it.freedomotic.reactions.Statement>
+            <com.freedomotic.reactions.Statement>
                 <logical>AND</logical>
                 <attribute>zone</attribute>
                 <operand>EQUAL</operand>
                 <value>Kitchen</value>
-            </it.freedomotic.reactions.Statement>
-            <it.freedomotic.reactions.Statement>
+            </com.freedomotic.reactions.Statement>
+            <com.freedomotic.reactions.Statement>
                 <logical>AND</logical>
                 <attribute>person</attribute>
                 <operand>EQUAL</operand>
                 <value>ANY</value>
-            </it.freedomotic.reactions.Statement>
-            <it.freedomotic.reactions.Statement>
+            </com.freedomotic.reactions.Statement>
+            <com.freedomotic.reactions.Statement>
                 <logical>AND</logical>
                 <attribute>action</attribute>
                 <operand>EQUAL</operand>
                 <value>exit</value>
-            </it.freedomotic.reactions.Statement>
+            </com.freedomotic.reactions.Statement>
         </payload>
     </payload>
     <delay>0</delay>
-</it.freedomotic.reactions.Trigger>
-[/code]
+</com.freedomotic.reactions.Trigger>
+```
 ##How to filter received event parameters##
 As said before a trigger is a event filter. It can read event parameters and filter they according to the rules defined in the trigger. Every rule is called Statement. A statement is composed by a logical value, an attribute name, an operand and a value.
 
@@ -85,30 +85,30 @@ Triggers are deployed in the FREEDOMOTIC_ROOT/data/trg folder. They are files wi
 
 ##Examples##
 An object of type Electric Device is clicked
-[code]
+```xml
 <trigger>
   <name>When an electric device is clicked</name>
   <description>When an electric device is clicked</description>
   <channel>app.event.sensor.object.behavior.clicked</channel>
   <payload>
     <payload>
-      <it.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>object.type</attribute>
         <operand>REGEX</operand>
         <value>^EnvObject.ElectricDevice\.(.*)</value>
-      </it.freedomotic.reactions.Statement>
-      <it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>click</attribute>
         <operand>EQUALS</operand>
         <value>SINGLE_CLICK</value>
-      </it.freedomotic.reactions.Statement>
+      </com.freedomotic.reactions.Statement>
     </payload>
   </payload>
   <persistence>true</persistence>
 </trigger>
-[/code]
+```
 
 This trigger will listen (and filter) events of types ObjectReceiveClick because they are sent on channel _app.event.sensor.object.behavior.clicked_
 This are the received parameters that can be used in the trigger above
