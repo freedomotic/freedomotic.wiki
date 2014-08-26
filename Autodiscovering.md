@@ -1,12 +1,12 @@
 ## Autodiscover objects
 
-This feature is used to allow hardware plugins to create objects automatically and place them on the environment map, already configured, like an autodiscover feature. The objects will be created and added to the loaded environment the first time their state change.
+This feature is used to allow hardware plugins to create objects automatically and place them on the environment map, already configured, like an **autodiscovering** system. The objects will be created and added to the loaded environment the first time their state changes.
 
 ### How to make your plugin autodiscover enabled ###
 
-Suppose you have some bulbs connected to a relay board; the first time you turn on one of them, freedomotic generates a new light object and adds it to the map. 
+Suppose you have some bulbs connected to a relay board; the first time you turn on one of them, Freedomotic generates a new light object and adds it to the map. 
 
-To do it you only need to send a state change notification for an object, if this object doesn't exists (check is made on protocol+address values in the event) the object is generated, configured and placed on the frontend map.
+In order to do this you only need to send a state change notification for an object, if this object doesn't exist (checking is made on **protocol+address** values in the event) the object is generated, configured and placed on the frontend map.
 
 All the following examples are related to an X10 plugin and the notification of a change from OFF to ON of the x10 device with address A01. Remember to change the values according to your neeeds.
 
