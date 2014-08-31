@@ -12,12 +12,12 @@ High level communication protocols usually know if the readed value is a tempera
 ```java
 //protocol name= zwave, id= 3
 ProtocolRead event = new ProtocolRead(this, "zwave", "3");
-//specify a freedomotic object type and name for the autodiscovery feature
-event.addProperty("object.class", "Light");
-event.addProperty("object.name", "A Light");
-//set the new object state to powered=true
+//set the object state to powered=true
 event.addProperty("behavior.name", "powered");
 event.addProperty("behaviorValue", "true");
+// (OPTIONAL) specify a freedomotic object type and name for the autodiscovery feature
+event.addProperty("object.class", "Light");
+event.addProperty("object.name", "A Light");
 //send the event to freedomotic
 notifyEvent(event);
 ```
