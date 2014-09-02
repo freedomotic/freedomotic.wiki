@@ -1,16 +1,15 @@
 A normal git development workflow should be used with some considerations:
 
-1. Always, always, always develop on a feature branch. 
-2. Never, never, never commit / rebase / merge changes from a feature branch to the master.
-3. The master must reflect the Freedomotic master, and must be pulled frequently and rebased TO feature branches, never from feature branch to the master.
-4. Failing to do the previous, will probably ends with a pull request rejected.
-5. As a recommendation, use meaningful branches names, they are going to be public
+1. **Always** develop on a feature branch. 
+2. **Never** commit, rebase or merge changes from a feature branch to the master.
+3. The master must reflect the Freedomotic master, and must be pulled frequently and rebased TO feature branches.
 
-Here is a diagram which explains the standard GIT workflow that should be followed:
-
-![Git Worklflow](http://freedomotic.com/sites/default/files/easy_gallery/medium_Freedomotic_Workflow.png)
+Failing to do the previous, will probably ends with a pull request rejected.
+As a recommendation, use meaningful branches names, they are going to be public
 
 ## Contributing to Freedomotic
+
+After you have commited your changes on your github fork you are ready to have them integrated in the freedomotic official code. To do it you have to create a pull request.
 
 Please take a look at this tutorial to know how to create a pull request
 https://help.github.com/articles/using-pull-requests
