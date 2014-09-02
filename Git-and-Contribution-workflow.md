@@ -1,8 +1,8 @@
 A normal git development workflow should be used with some considerations:
 
 1. **Always** develop on a feature branch. 
-2. **Never** commit, rebase or merge changes from a feature branch to the master.
-3. The master must reflect the Freedomotic master, and must be pulled frequently and rebased TO feature branches.
+2. **Never** commit, rebase or merge changes from a feature branch into the master.
+3. The master must reflect the Freedomotic master, and must be pulled frequently.
 
 Failing to do the previous, will probably ends with a pull request rejected.
 As a recommendation, use meaningful branches names, they are going to be public
