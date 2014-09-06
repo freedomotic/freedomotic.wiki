@@ -33,7 +33,7 @@
 * HTTP Service
 * Socket Service
 
-### If This Than That Rules
+### IF this THAN that Rules
 * [Events](https://github.com/freedomotic/freedomotic/wiki/Events)
 * [Triggers](https://github.com/freedomotic/freedomotic/wiki/Triggers)
 * [Commands](https://github.com/freedomotic/freedomotic/wiki/Commands)
