@@ -30,7 +30,7 @@
 
 ### Services
 * [Serial ports Service](https://github.com/freedomotic/freedomotic/wiki/Serial-ports-Service)
-* HTTP Service
+* [HTTP Service](https://github.com/freedomotic/freedomotic/wiki/Http-Helper)
 * Socket Service
 
 ### IF this THAN that (Rules)
