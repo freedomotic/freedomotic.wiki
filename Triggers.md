@@ -51,8 +51,48 @@ The action tag can be used to listen on the default channel of a specif event. Y
 
 *  **logical**: is used to concatenate a statement with the previous. The default value is AND meaning the following rule is in logical AND with the previous. At this time only the AND logical value is implemented.
 *  **attribute**: its the name of the event property to filter. The know which properties are carried by an event you have to refer to the event page.
-*  **operand**: can be _EQUAL_, _REGEX_, _GREATER_THAN_ or _LESS_THAN_. It's used to relate the attribute with the value.
+*  **operand**: can be _EQUALS_, _REGEX_, _GREATER_THAN_, _LESS_THAN_, _GREATER_EQUAL_THAN_, _LESS_EQUAL_THAN_, BETWEEN_TIME. It's used to relate the attribute with the value.
 *  **value**: can be a string or an integer value. You can use the ANY key to match any value, sometimes can be useful.
+
+Check if an the object name in the event is 'Kitchen Light'
+```xml
+<com.freedomotic.reactions.Statement>
+  <logical>AND</logical>
+  <attribute>object.name</attribute>
+  <operand>EQUALS</operand>
+  <value>Kitchen Light</value>
+</com.freedomotic.reactions.Statement>
+```
+Check if the object type in the event is an electric device
+```xml
+<com.freedomotic.reactions.Statement>
+  <logical>AND</logical>
+  <attribute>object.type</attribute>
+  <operand>REGEX</operand>
+  <value>^EnvObject.ElectricDevice\.(.*)</value>
+</com.freedomotic.reactions.Statement>
+```
+
+Check if the temperture in the event is strictly greater than 20°C
+```xml
+<com.freedomotic.reactions.Statement>
+  <logical>AND</logical>
+  <attribute>event.temperature</attribute>
+  <operand>GREATER_THAN</operand>
+  <value>20</value>
+</com.freedomotic.reactions.Statement>
+```
+
+
+Check if the given time (format: HH:mm:ss) is between the specified time interval (format: HH:mm:ss-HH:mm:ss)
+```xml
+<com.freedomotic.reactions.Statement>
+  <logical>AND</logical>
+  <attribute>time.current</attribute>
+  <operand>TIME_BETWEEN</operand>
+  <value>23:00:00-8:30:00</value>
+</com.freedomotic.reactions.Statement>
+```
 
 ###Max execution limit and flood control###
 Every trigger has a max-executions parameter which defines how many times this trigger can fire. This counter is reset on Freedomotic start up. If the value is -1 this trigger has no max executions limit
