@@ -1,9 +1,9 @@
 TODO: elaborate on this examples
 
-```java
 HttpHelper:
 retrieves url content (HTML,JSON,XML) performing http get requests. It can also perform xpath queries on the retrieved content, here below two examples
 
+```java
 try {
   HttpHelper http = new HttpHelper();
   String xml = http.retrieveContent("http://api.openweathermap.org/data/2.5/weather?q=Roma&mode=xml");
