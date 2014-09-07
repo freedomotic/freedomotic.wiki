@@ -1,6 +1,6 @@
 ##How to use the serial helper
 
-TODO: here a raw example 
+TODO: elaborate on this examples
 ```java
 SerialHelper usb = new SerialHelper("/dev/ttyUSB0", 19200, 8, 1, 0, new SerialPortListener() {
   @Override
