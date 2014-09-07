@@ -7,7 +7,7 @@ Therefore a trigger can be used to decide whether a notified event has to be pro
 
 In this brief tutorial is explained the manual creation of an XML trigger, however the end user can define triggers using the included graphical editor, so there is no need to edit the XML manually. The graphical editor as final result produces an XML like this.
 
-##How to intercept a notified event##
+##How to filter events using triggers
 Events can be intercepted using triggers. Every event has a default channel on which it is notified. To know which is the default channel of a particular event, see listenable events page. To capture the event you just create a trigger that is listening to the same channel. For example the **PersonMoving** event is published on channel `app.event.sensor.person.movement.moving`
 
 To intercept a person's movement you can define a trigger listening to channel `app.event.sensor.person.movement.moving`.
