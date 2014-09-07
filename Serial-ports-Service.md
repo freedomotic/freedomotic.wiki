@@ -1,7 +1,7 @@
 ##How to use the serial helper
 
 TODO: here a raw example 
-
+```java
 SerialHelper usb = new SerialHelper("/dev/ttyUSB0", 19200, 8, 1, 0, new SerialPortListener() {
   @Override
   public void onDataAvailable(String data) {
@@ -12,4 +12,5 @@ SerialHelper usb = new SerialHelper("/dev/ttyUSB0", 19200, 8, 1, 0, new SerialPo
 usb.setReadTerminator("\n"); //receive until this terminator char
 //ALTERNATIVE: usb.setChunkSize(5); //receive messages of 5 chars each
 usb.write("ABCD");
+```
 
