@@ -1,6 +1,6 @@
 TODO: elaborate on this examples
 
-
+```java
 HttpHelper:
 retrieves url content (HTML,JSON,XML) performing http get requests. It can also perform xpath queries on the retrieved content, here below two examples
 
@@ -11,8 +11,11 @@ try {
 } catch (IOException ex) {
   //hadle exception here
 }
+```
 
+Perform multiple Xpath queries on the JSON content retrieved from a given URL. Instead of null values you can pass username and password
 
+```java
 try {
   HttpHelper http = new HttpHelper();
   List<String> values = http.queryXml(
@@ -24,3 +27,4 @@ try {
 } catch (IOException ex) {
   //hadle exception here
 }
+```
