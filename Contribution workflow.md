@@ -9,7 +9,7 @@ As a recommendation, use meaningful branches names, they are going to be public.
 
 ## How to contribute
 
-Freedomotic follows the [fork&pull](https://help.github.com/articles/using-pull-requests) process for collecting and quality-checking contributions from the development community.
+Freedomotic follows the [fork & pull](https://help.github.com/articles/using-pull-requests) process for collecting and quality-checking contributions from the development community.
 
 This process works as follows:
 
