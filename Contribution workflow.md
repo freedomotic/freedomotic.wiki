@@ -16,7 +16,7 @@ This process works as follows:
 1. You can start by [forking our main git repository](https://github.com/freedomotic/freedomotic/fork). This will create a Freedomotic fork named _your-user-name/freedomotic_
 2. Checkout your cloned repository by doing _git clone git@github.com:your-user-name/freedomotic.git_
 3. On your cloned repository, create a branch with a meaningful name (e.g. new-feature-name).
-4. In case you are working to solve one of the [known issues](http://freedomotic.myjetbrains.com/youtrack/issues), please include the issue number in the branch name (e.g. fixing-Core-413).
+4. In case you are working to solve one of the [known issues](http://freedomotic.myjetbrains.com/youtrack/issues), please include the issue in the branch name (e.g. fixing-Core-413).
 5. When your proposed modifications are complete, you can generate a pull request, e.g. asking to merge fixing-Core-413 into freedomotic/master.
 6. Your pull request will be reviewed by the Freedomotic Team, which will accept it into the main repository or ask for revisions.
 
