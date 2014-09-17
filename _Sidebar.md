@@ -1,7 +1,7 @@
 ### Getting started
 * [Developers Quick Start](https://github.com/freedomotic/freedomotic/wiki/)
 * [Maven Quick Reference Sheet](https://github.com/freedomotic/freedomotic/wiki/Maven-reference-sheet)
-* [Contributors workflow](https://github.com/freedomotic/freedomotic/wiki/Contribution-workflow)
+* [Contributors workflow](https://github.com/freedomotic/freedomotic/wiki/Contributors-workflow)
 * [Who is using Freedomotic](https://github.com/freedomotic/freedomotic/wiki/Who-is-using-Freedomotic)
 
 ### Architecture
