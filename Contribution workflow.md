@@ -18,7 +18,7 @@ This process works as follows:
 3. On your cloned repository, create a branch with a meaningful name (e.g. new-feature-name).
 4. In case you are working to solve one of the [known issues](http://freedomotic.myjetbrains.com/youtrack/issues), please include the issue in the branch name (e.g. fixing-Core-413).
 5. When your proposed modifications are complete, you can generate a pull request, e.g. asking to merge fixing-Core-413 into freedomotic/master.
-6. Your pull request will be reviewed by the Freedomotic Team, which will accept it into the main repository or ask for revisions.
+6. Your pull request will be reviewed by Freedomotic Development Team, who will merge it into the main repository or ask for revisions.
 
 ##Reference##
 http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project#Public-Small-Project
