@@ -1,6 +1,6 @@
 ##How to use the serial helper
 
-TODO: elaborate on this examples
+It's based on [JSSC library](https://github.com/scream3r/java-simple-serial-connector)
 ```java
 SerialHelper usb = new SerialHelper("/dev/ttyUSB0", 19200, 8, 1, 0, new SerialPortListener() {
   @Override
