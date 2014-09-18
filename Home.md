@@ -41,7 +41,7 @@ Now the repository is ready to work with.
 
 As an alternative you can start **freedomotic-core** project from your favourite IDE. Here an example with NetBeans IDE http://freedomotic.com/content/faq-troubleshooting#Getting_started_with_netbeans
     
-If you experience compile or startup errors please refer to http://freedomotic.com/content/faq-troubleshooting#Developers
+If you experience compile or startup errors please refer to [Faq & Troubleshooting](https://github.com/freedomotic/freedomotic/wiki/Faq-&-Troubleshooting)
 
 Git repository is an SDK
 ========================
@@ -53,4 +53,4 @@ To develop your own plugin you can start from the **hello-world** example projec
 Support
 =======
 
-Please write on the forum http://freedomotic.com/content/forum
+Please write on our [mailing list](https://groups.google.com/forum/#!forum/freedom-domotics)
