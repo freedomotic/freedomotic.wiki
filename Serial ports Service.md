@@ -20,6 +20,7 @@ SerialHelper usb = new SerialHelper("/dev/ttyUSB0", 19200, 8, 1, 0, new SerialPo
     System.out.println("DEBUG: received: " + data);
   }
 });
+```
 
 By default data are read continuously. If you want to read a chunk of data with a specific terminator char you can set it as
 ```java
