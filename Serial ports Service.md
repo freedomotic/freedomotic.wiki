@@ -26,6 +26,14 @@ By default data are read continuously. If you want to read a chunk of data with 
 ```java
 usb.setReadTerminator("\n"); 
 ```
+or if you want to read a chunk with a fixed dimension you can set it as
+```java
+usb.setChunkSize(5); 
+```
+Sending a string to the serial port is very simple
+```java
+usb.write("ABCD");
+```
 
 Here the complete example
 
