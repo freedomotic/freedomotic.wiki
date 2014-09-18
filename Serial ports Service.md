@@ -11,7 +11,7 @@ First of all you must create a new SerialHelper and set your [port parameters](h
 * stop bits
 
 Also you can override _onDataAvailable(String data)_ method to define how to manage read data.
-For example you can only log or send data to another method.
+For example you can send received data to another method.
 
 ```java
 SerialHelper usb = new SerialHelper("/dev/ttyUSB0", 19200, 8, 1, 0, new SerialPortListener() {
