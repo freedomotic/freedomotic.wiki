@@ -13,19 +13,19 @@ Freedomotic adopts open source tecnologies for development and project managemen
 
   
 ###I need help. How?###
-First of all consult our online documentaton. You can post on the groups (http://www.freedomotic.com/og).
+First of all consult this wiki. 
 If you are a developer you can subscribe our technical mailing list (https://groups.google.com/forum/#!forum/freedom-domotics)
 
 ###How can I contribute?###
-We are looking for people to grow the project. You can contribute in many ways:
+We are looking for people interested in our project. You can contribute in many ways:
 
-1. Develop: join the development team. Start a personal project with Freedomotic or integrate one you have already coded. We are interested in remote control, media streaming, mobile develop, fuzzy logic, artificial intelligence, device control (such as X-10, KNX/EIB, OpenWebNet, Arduino, Z-Wave, Zigbee, EnOcean, Insteon PLC) just to name some... Please visit our wish list to apply as developer of one of these projects.
-2. Join the Freedomotic translation team
+1. Develop: join the development team. Start a personal project with Freedomotic or integrate one you have already coded. We are interested in remote control, media streaming, mobile develop, fuzzy logic, artificial intelligence, device control (such as X-10, KNX/EIB, OpenWebNet, Arduino, Z-Wave, Zigbee, EnOcean, Insteon PLC) just to name some... Please visit our [wishlist](https://github.com/freedomotic/freedomotic/wiki/Wishlist) to apply as developer of one of these projects.
+2. Join the Freedomotic [translation team](https://www.transifex.com/projects/p/freedomotic-open-source-buildi/)
 3. Help us to improve our documentation or publish written tutorials/videos about something you can do with Freedomotic
-4. Use and test the software and plugins
+4. Use and test software and plugins
 5. Design user interfaces, icon packs, and anything related to design the project branding
 6. Promote: talk about Freedomotic in your blog or help us to write better documentation.
-7. Give ideas of possible use cases in which freedomotic can be applied
+7. Give ideas of possible use cases in which Freedomotic can be applied
 8. Sponsor your personal project joining as Affiliate Project.
 9. If you are an ITC Company please consider our Partnerships&Supporters program.
 
