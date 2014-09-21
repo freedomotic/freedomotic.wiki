@@ -4,7 +4,7 @@
 * [Contributors workflow](https://github.com/freedomotic/freedomotic/wiki/Contributors-workflow)
 * [Who is using Freedomotic](https://github.com/freedomotic/freedomotic/wiki/Who-is-using-Freedomotic)
 
-### Architecture
+### The Architecture
 * [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
 * [Freedomotic components interaction](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
 * [The Messaging System](https://github.com/freedomotic/freedomotic/wiki/The-Messaging-System)
