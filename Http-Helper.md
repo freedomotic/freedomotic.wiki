@@ -1,6 +1,19 @@
 ##How to use HttpHelper
 
-This helper retrieves url content (HTML,JSON,XML) as string by performing http get requests. It can also perform xpath queries on the retrieved content, here below two examples
+This helper retrieves url content (HTML,JSON,XML) as string by performing http get requests. It can also perform xpath queries on the retrieved content.
+
+Let's start with an example. We want to retrieve the temperature in Rome from an online service.
+First of all create a new helper
+```java
+  HttpHelper http = new HttpHelper();
+```
+Using `retrieveContent(String url)` specify the online service url to retrieve data from and print the string on the console
+
+```java
+  String xml = http.retrieveContent("http://api.openweathermap.org/data/2.5/weather?q=Roma&mode=xml");
+  System.out.println(xml);
+```
+Here the complete code included into a `<try><catch>` block to manage IO exceptions
 
 ```java
 try {
