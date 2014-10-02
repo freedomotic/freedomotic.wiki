@@ -1,6 +1,6 @@
 ##How to use HttpHelper
 
-This helper retrieves url content (HTML,JSON,XML) as string by performing http get requests. It can also perform xpath queries on the retrieved content.
+This helper retrieves url content (HTML,JSON,XML) as string by performing HTTP GET requests. It can also perform xpath queries on the retrieved content.
 
 Let's start with an example. We want to retrieve the temperature in Rome from an online service.
 First of all create a new helper
