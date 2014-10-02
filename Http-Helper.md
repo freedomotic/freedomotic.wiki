@@ -24,6 +24,6 @@ try {
   // Prints 'Temperature in Rome is 234 kelvin'
   System.out.println("Temperature in Rome is " + values.get(0) + " " + values.get(1));
 } catch (IOException ex) {
-  //hadle exception here
+  //handle exception here
 }
 ```
