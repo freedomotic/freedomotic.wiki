@@ -39,7 +39,6 @@ Now the repository is ready to work with.
 
     java -jar framework/freedomotic-core/target/freedomotic-core/freedomotic.jar
 
-As an alternative you can start **freedomotic-core** project from your favourite IDE. Here an example with NetBeans IDE http://freedomotic.com/content/faq-troubleshooting#Getting_started_with_netbeans
     
 If you experience compile or startup errors please refer to [Faq & Troubleshooting](https://github.com/freedomotic/freedomotic/wiki/Faq-&-Troubleshooting)
 
