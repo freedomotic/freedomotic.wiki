@@ -17,6 +17,7 @@
 * [Freedomotic 'Hello World!'](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
 * [Bound objects state to hardware data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-hardware-data)
 * [Bound objects state to web services data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data)
+* [Handle errors](https://github.com/freedomotic/freedomotic/wiki/How-to-manage-plugin-errors)
 * Send a command to another plugin
 * Listen Events programmatically
 * [Autodiscover and autoconfigure objects](https://github.com/freedomotic/freedomotic/wiki/Autodiscovering)
