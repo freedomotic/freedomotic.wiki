@@ -1,0 +1,40 @@
+When a plugin throws an exception, the related end user messaging can be handled automatically, for example setting the plugin description accordingly and stopping the plugin itself. 
+To do this you need to add add a "throws Plugin*Exception" to the methods onStart(), onStop(), onRun(). This way a plugin can 
+1. catch a specific exception (eg: SerialPortException) in its code
+2. throw the most generic Plugin*Exception
+3. print a message on the GUI
+4. change the plugin description
+5. log the message on console.
+
+Here is an example of correct exception handling in onRun():
+```java
+    @Override
+    protected void onRun() throws PluginRuntimeException {
+       try {
+          //here some code that can generate an exception
+       } catch (AnException e)
+        throw new PluginRuntimeException("Hello word plugin failed something; " + e.getMessage());
+       }
+    }
+```
+
+Another example taken from the MySensors plugin (serial port openning error)
+```java
+    @Override
+    public void onStart() throws PluginStartupException {
+        try {
+            serial = new SerialHelper(PORTNAME, BAUDRATE, DATABITS, STOPBITS, PARITY, new SerialPortListener() {
+
+                @Override
+                public void onDataAvailable(String data) {
+                    LOG.info("MySensors received: " + data);
+                    sendChanges(data);
+                }
+            });
+
+            serial.setChunkTerminator("\n");
+        } catch (SerialPortException ex) {
+            throw new PluginStartupException("Error while creating serial connection. " + ex.getMessage(), ex);
+        }
+    }
+```
