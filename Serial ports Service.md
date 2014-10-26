@@ -50,3 +50,5 @@ usb.setReadTerminator("\n"); //receive until this terminator char
 usb.write("ABCD");
 ```
 
+###Source code###
+[SerialHelper.java](https://github.com/freedomotic/freedomotic/blob/master/framework/freedomotic-core/src/main/java/com/freedomotic/helpers/SerialHelper.java)
