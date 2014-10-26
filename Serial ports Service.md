@@ -49,6 +49,7 @@ usb.setReadTerminator("\n"); //receive until this terminator char
 //ALTERNATIVE: usb.setChunkSize(5); //receive messages of 5 chars each
 usb.write("ABCD");
 ```
-
+###Complete examples###
+[Arduino USB plugin](https://github.com/freedomotic/freedomotic/blob/master/plugins/devices/arduinousb/src/main/java/com/freedomotic/plugins/devices/arduinousb/ArduinoUSB.java)
 ###Source code###
 [SerialHelper.java](https://github.com/freedomotic/freedomotic/blob/master/framework/freedomotic-core/src/main/java/com/freedomotic/helpers/SerialHelper.java)
