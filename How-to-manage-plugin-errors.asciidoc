@@ -14,7 +14,7 @@ Here is an example of correct exception handling in onRun():
        try {
           //here some code that can generate an exception
        } catch (AnException e)
-        throw new PluginRuntimeException("Hello word plugin failed something; " + e.getMessage());
+        throw new PluginRuntimeException("Hello word plugin failed something; " + e.getMessage(), e);
        }
     }
 ```
