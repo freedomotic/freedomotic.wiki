@@ -42,6 +42,8 @@ Now the repository is ready to work with.
     
 If you experience compile or startup errors please refer to [Faq & Troubleshooting](https://github.com/freedomotic/freedomotic/wiki/Faq-&-Troubleshooting)
 
+If you want to know more about plugins development, please take a look at this [Hello Word Examples](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
+
 Git repository is an SDK
 ========================
 
