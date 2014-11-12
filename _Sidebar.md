@@ -3,6 +3,7 @@
 * [Maven Quick Reference Sheet](https://github.com/freedomotic/freedomotic/wiki/Maven-reference-sheet)
 * [Contributors workflow](https://github.com/freedomotic/freedomotic/wiki/Contributors-workflow)
 * [Who is using Freedomotic](https://github.com/freedomotic/freedomotic/wiki/Who-is-using-Freedomotic)
+* [Freedomotic 'Hello World' Examples](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
 
 ### The Architecture
 * [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
@@ -14,7 +15,6 @@
 
 
 ### Plugins Development
-* [Freedomotic 'Hello World!'](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
 * [Bound objects state to hardware data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-hardware-data)
 * [Bound objects state to web services data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data)
 * [Handle errors](https://github.com/freedomotic/freedomotic/wiki/How-to-manage-plugin-errors)
