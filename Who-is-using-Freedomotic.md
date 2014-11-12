@@ -28,7 +28,7 @@ TODO
 
 ## Camerino University, Italy
 
-The team, headed by dott. Francesco De Angelis is working together with [INRCA](http://www.inrca.it/) and Regione Marche, on a complete platform that integrates and coordinates home automation, telemedicine solutions and smart objects in the same house.
+The team, headed by [dott. Francesco De Angelis](http://francescodeangelis.org/) is working together with [INRCA](http://www.inrca.it/) and Regione Marche, on a complete platform that integrates and coordinates home automation, telemedicine solutions and smart objects in the same house.
 A "smart house" meta-model was developed as a result of a multidisciplinary collaboration between University of Camerino  (architecture and computer science), Rehabilitation Institute Santo Stefano (http://www.sstefano.it/) and many manufactorers located in Regione Marche that produce hardware, telemedicine devices and also everyday objects that aims to make "smart" with some form of integration of sensors/actuators.
 
 FreeDomotic was chosen as the platform for integration of domestic smart objects (sensors and actuators) in the home environment.
@@ -43,4 +43,3 @@ One of the project aims is about developing a mobile UI to be allocated to healt
 # Individuals using Freedomotic
 
 TODO
-
