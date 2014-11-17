@@ -10,7 +10,7 @@ This APIs are implemented by Restapi-v3 plugin, refer to [http://freedomotic.com
 
 # Rest API endpoints for channel subscriptions
 
-There are a few endpoints in Rest API, that leverage WebSocket technology (with fallback to SSE or Long Polling mechanisms) that let clients receive realtime updates on specific Event Types:
+There are a few endpoints in Rest API, that leverage WebSocket technology (with fallback to SSE or Long Polling mechanisms) and let clients receive realtime updates on specific Event Types:
 - ObjectChange: receives a updated Thing (aka EnvObject) instance every time it is modified
 - ZoneChange:same as above, but concerning Zones
 - PluginChange: same as above, but concerninig Plugins
