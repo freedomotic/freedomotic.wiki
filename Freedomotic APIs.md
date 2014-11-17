@@ -1,6 +1,6 @@
 # Rest API
 
-Freedomotic exposes xml/json Rest API documented with [Swagger](https://helloreverb.com/developers/swagger). Start freedomotic on your localhost and go to [https://localhost:9113/](https://localhost:9113/) to test them live.
+Freedomotic exposes xml/json Rest API documented with [Swagger](https://helloreverb.com/developers/swagger). Start freedomotic on your localhost and go to [https://localhost:9113/](https://localhost:9113/) or [https://localhost:9111/](https://localhost:9111/) to test them live.
 
 **We have also a public [demo API](http://fritz.bestmazzo.it:9111/)**
 
@@ -8,11 +8,21 @@ Freedomotic exposes xml/json Rest API documented with [Swagger](https://hellorev
 
 This APIs are implemented by Restapi-v3 plugin, refer to [http://freedomotic.com/content/plugins/restapi-v3](http://freedomotic.com/content/plugins/restapi-v3) for further information.
 
-# Stomp
+# Rest API endpoints for channel subscriptions
+
+There are a few endpoints in Rest API, that leverage WebSocket technology (with fallback to SSE or Long Polling mechanisms) that let clients receive realtime updates on specific Event Types:
+- ObjectChange: receives a updated Thing (aka EnvObject) instance every time it is modified
+- ZoneChange:same as above, but concerning Zones
+- PluginChange: same as above, but concerninig Plugins
+
+# Advanced topics
+When developers need to interface directly to the message broker (NOT NECESSARY FOR EVERYDAY OPERATIONS), the following methods are available
+
+##Stomp - message broker connector
 
 STOMP (Streaming Text Oriented Messaging Protocol): Download from here the STOMP client for your preferred language http://stomp.github.com//implementations.html. Freedomotic has a STOMP endpoint active on IP: 0.0.0.0 PORT:61666
 
-# Websockets
+##Websockets - message broker connector
 
-Freedomotic has a websocket endpoint active on IP:0.0.0.0 PORT:61614
+Freedomotic has a websocket endpoint - covering the active on IP:0.0.0.0 PORT:61614
 TODO: add further info
