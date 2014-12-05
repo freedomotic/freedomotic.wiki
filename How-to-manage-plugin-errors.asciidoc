@@ -14,7 +14,6 @@ Here is an example of correct exception handling in onRun():
         try {
             // This code may generate a SerialPortException if there are connection problems
             serial = new SerialHelper(PORTNAME, BAUDRATE, DATABITS, STOPBITS, PARITY, new SerialPortListener() {
-
                 @Override
                 public void onDataAvailable(String data) {
                     LOG.info("MySensors received: " + data);
