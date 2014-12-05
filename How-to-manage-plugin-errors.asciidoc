@@ -20,9 +20,9 @@ Here is an example of correct exception handling in onRun():
         }
     }
 ```
-onStart() throws PluginStartupException
-onRun() throws PluginRuntimeException
-onStop() throws PluginShutdownException
+* onStart() throws PluginStartupException
+* onRun() throws PluginRuntimeException
+* onStop() throws PluginShutdownException
 
 After catching the exception freedomotic will:
 
