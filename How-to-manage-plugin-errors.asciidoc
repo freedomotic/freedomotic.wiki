@@ -1,11 +1,4 @@
 When a plugin throws an exception, the related end user messaging can be handled automatically, for example setting the plugin description accordingly and stopping the plugin itself. 
-To do this you need to add add a "throws Plugin*Exception" to the methods onStart(), onStop(), onRun(). This way a plugin can 
-
-1.  catch a specific exception (eg: SerialPortException) in its code
-2.  throw the most generic Plugin*Exception (PluginRuntimeException, PluginStartupException, PluginShutdownException)
-3.  print a message on the GUI
-4.  change the plugin description
-5.  log the message on console.
 
 Here is an example of correct exception handling in onRun():
 ```java
@@ -27,3 +20,12 @@ Here is an example of correct exception handling in onRun():
         }
     }
 ```
+onStart() throws PluginStartupException
+onRun() throws PluginRuntimeException
+onStop() throws PluginShutdownException
+
+After catching the exception freedomotic will:
+1.  print the error message on the GUI
+2.  change the plugin description using the exception message
+3.  log the exception
+4.  stop the plugin if it is a PluginRuntimeException
