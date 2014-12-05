@@ -25,6 +25,7 @@ onRun() throws PluginRuntimeException
 onStop() throws PluginShutdownException
 
 After catching the exception freedomotic will:
+
 1.  print the error message on the GUI
 2.  change the plugin description using the exception message
 3.  log the exception
