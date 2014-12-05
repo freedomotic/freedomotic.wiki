@@ -6,7 +6,6 @@
 * [Freedomotic 'Hello World' Examples](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
 
 ### The Architecture
-* [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
 * [Freedomotic components interaction](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
 * [The Messaging System](https://github.com/freedomotic/freedomotic/wiki/The-Messaging-System)
 * [The Channels Concept](https://github.com/freedomotic/freedomotic/wiki/The-Channels-Concept) 
@@ -15,6 +14,7 @@
 
 
 ### Plugins Development
+* [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
 * [Bound objects state to hardware data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-hardware-data)
 * [Bound objects state to web services data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data)
 * [Handle errors](https://github.com/freedomotic/freedomotic/wiki/How-to-manage-plugin-errors)
