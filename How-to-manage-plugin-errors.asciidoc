@@ -23,7 +23,7 @@ Here is an example of correct exception handling in onRun():
 
             serial.setChunkTerminator("\n");
         } catch (SerialPortException ex) {
-            throw new PluginStartupException("Error while creating serial connection. " + ex.getMessage(), ex);
+            throw new PluginStartupException("Error while connecting to serial device", ex);
         }
     }
 ```
