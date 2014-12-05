@@ -2,7 +2,7 @@ When a plugin throws an exception, the related end user messaging can be handled
 To do this you need to add add a "throws Plugin*Exception" to the methods onStart(), onStop(), onRun(). This way a plugin can 
 
 1.  catch a specific exception (eg: SerialPortException) in its code
-2.  throw the most generic Plugin*Exception
+2.  throw the most generic Plugin*Exception (PluginRuntimeException, PluginStartupException, PluginShutdownException)
 3.  print a message on the GUI
 4.  change the plugin description
 5.  log the message on console.
