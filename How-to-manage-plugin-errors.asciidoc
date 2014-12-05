@@ -10,20 +10,9 @@ To do this you need to add add a "throws Plugin*Exception" to the methods onStar
 Here is an example of correct exception handling in onRun():
 ```java
     @Override
-    protected void onRun() throws PluginRuntimeException {
-       try {
-          //here some code that can generate an exception
-       } catch (AnException e)
-        throw new PluginRuntimeException("Hello word plugin failed something; " + e.getMessage(), e);
-       }
-    }
-```
-
-Another example taken from the MySensors plugin (serial port openning error)
-```java
-    @Override
     public void onStart() throws PluginStartupException {
         try {
+            // This code may generate a SerialPortException if there are connection problems
             serial = new SerialHelper(PORTNAME, BAUDRATE, DATABITS, STOPBITS, PARITY, new SerialPortListener() {
 
                 @Override
