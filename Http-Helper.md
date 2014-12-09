@@ -7,6 +7,7 @@ First of all create a new helper
 ```java
   HttpHelper http = new HttpHelper();
 ```
+Remember that is a best practice to reuse this object if you have to do multiple requests
 
 ### Retrieve text content ###
 Using `retrieveContent(String url)` specify the online service url to retrieve data from and print the string on the console
