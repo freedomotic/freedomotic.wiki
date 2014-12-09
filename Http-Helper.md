@@ -29,6 +29,7 @@ try {
 ### Perform XPath queries on a URL content ###
 In this example we are quering an XML Rest API to retrieve the current temperature in Rome and the related unit in which the temperature value is expressed.
 Note: Instead of null values you can pass username and password to access the service.
+**Note: XPath queries works on XML content only**
 
 ```java
 try {
