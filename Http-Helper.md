@@ -20,7 +20,6 @@ Here the complete code included into a `<try><catch>` block to manage IO excepti
 
 ```java
 try {
-  HttpHelper http = new HttpHelper();
   String xml = http.retrieveContent("http://api.openweathermap.org/data/2.5/weather?q=Roma&mode=xml");
   System.out.println(xml);
 } catch (IOException ex) {
@@ -34,7 +33,6 @@ Note: Instead of null values you can pass username and password to access the se
 
 ```java
 try {
-  HttpHelper http = new HttpHelper();
   List<String> values = http.queryXml(
       "http://api.openweathermap.org/data/2.5/weather?q=Roma&mode=xml", null, null, 
       "//current/temperature/@value",
