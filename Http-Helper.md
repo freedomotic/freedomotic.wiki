@@ -7,6 +7,8 @@ First of all create a new helper
 ```java
   HttpHelper http = new HttpHelper();
 ```
+
+### Retrieve text content ###
 Using `retrieveContent(String url)` specify the online service url to retrieve data from and print the string on the console
 
 ```java
@@ -24,8 +26,9 @@ try {
   //handle exception here
 }
 ```
-
-Perform multiple Xpath queries on the JSON content retrieved from a given URL. Instead of null values you can pass username and password
+### Perform XPath queries on a URL content ###
+In this example we are quering an XML Rest API to retrieve the current temperature in Rome and the related unit in which the temperature value is expressed.
+Note: Instead of null values you can pass username and password to access the service.
 
 ```java
 try {
