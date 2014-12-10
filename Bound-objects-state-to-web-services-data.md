@@ -28,7 +28,7 @@ ProtocolRead event = new ProtocolRead(this, "weather-underground", "london");
 //specify a freedomotic object type and name for the autodiscovery feature
 event.addProperty("object.class", "Thermometer");
 event.addProperty("object.name", "London Thermometer");
-//set the new object state to powered=true
+//set the 'temperature' behavior of 'LondonThermometer' object to 21
 event.addProperty("behavior.name", "temperature");
 event.addProperty("behaviorValue", londonTemperature);
 //send the event to freedomotic
