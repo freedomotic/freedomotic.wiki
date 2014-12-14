@@ -37,7 +37,7 @@ Events can be notified by hardware protocol plugins, frontends or freedomotic it
   <sender>Light</sender>
   <payload>
     <payload>
-      <it.freedomotic.reactions.Statement>
+      <com.freedomotic.reactions.Statement>
         <logical>AND</logical>
         <attribute>date.dayname</attribute>
         <operand>EQUALS</operand>
