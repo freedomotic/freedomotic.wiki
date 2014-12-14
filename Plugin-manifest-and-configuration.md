@@ -27,7 +27,7 @@ This is an example of the most simple manifest file you can have:
 Every plugin has a unique input ''Messaging Channel'' used for message exchange; it is addressed using the info you put in the manifest file.
 For plugins the Channel name is: `app.actuators.CATEGORY.SHORT-NAME.in`
 
-The plugin manifest is the ONLY place in which you have to add configuration parameter for your plugin. Don't use external files, the manifest as all you need to include complex configuration options that can be changed at runtime using a freedomotic frontend.
+The plugin manifest is the ONLY place you should add configuration parameter for your plugin. You should not use external files; the manifest is all you need to include complex configuration options that can be changed at runtime using a freedomotic frontend.
 
 **You can add custom properties to this list. The properties can be retrieved programmatically this way:**
 
@@ -69,7 +69,7 @@ You can add as many <tuple></tuple> blocks as you need. The <tuples></tuples> bl
   </tuples>
 ```
 
-This data are automatically available to you plugin. You can use free custom strings for the attribute name and the value. To read this tuples variables programmatically read the [Data Access Freedomotic Data page]
+This data is automatically available to your plugin. You can use free custom strings for the attribute name and the value. To read these tuples variables programmatically see the [Data Access Freedomotic Data page]
 
 ## Freedomotic reserved properties for special case configurations (DEPRECATED) ##
 The following are optional properties used to manage special use cases. They are not needed in standard plugins development so add them only if you know what you are doing.
