@@ -1,6 +1,6 @@
 Every Java plugin needs an XML manifest file to describe the plugin to Freedomotic. As multiple plugins can be in the same plugin package (the one you download from the marketplace) then more than one manifest file can be in the root folder of a plugin package.
 
-In Java you bound your plugin to its manifest in the class Constructor this way
+In Java you bind your plugin to its manifest in the class Constructor this way:
 ```java
 public MyPlugin() {
   super("Hello World Sensor" ,"/firstsensor/first-sensor-manifest.xml");
