@@ -30,7 +30,7 @@ What happens in the framework
 
 This is an event which describes a state change of a light which turns from OFF (powered=false) to ON (powered=true). This kind of events is notified on channel app.event.sensor.object.behavior.change by a sensor plugin, for example an X10 sensor.
 
-Events can be notified by hardware protocol plugins, frontends or freedomotic itself as in this case. This event informs all listeners that an object named "Livingroom Light" is changed.
+Events can be notified by hardware protocol plugins, frontends or freedomotic itself as in this case. Here is an example event which informs all listeners that an object named "Livingroom Light" has changed:
 ```xml
 <com.freedomotic.events.ObjectHasChangedBehavior>
   <eventName>ObjectHasChangedBehavior</eventName>
@@ -120,9 +120,9 @@ Events can be notified by hardware protocol plugins, frontends or freedomotic it
 </com.freedomotic.events.ObjectHasChangedBehavior>
 ```
 
-You can define triggers to narrow any event just by listening on the event channel and setting a list of conditions (the statements) that must be met in order to consider this trigger as fired. This trigger can be used as the "when/if" part of an automation (aka scenary).
+You can define triggers to narrow any event just by listening on the event channel and setting a list of conditions (the statements) that must be met in order to consider this trigger as fired. The trigger can then be used as the "when/if" part of an automation (aka scenery).
 
-Freedomotic starts with a set of predefined triggers which cover the most use cases. At any time you can add new use cases using an existent trigger as a template.
+Freedomotic starts with a set of predefined triggers which cover most use cases. At any time you can add new use cases using an existing trigger as a template.
 ```xml
 <trigger>
   <name>Livingroom Light turns ON or OFF</name>
@@ -149,7 +149,7 @@ Freedomotic starts with a set of predefined triggers which cover the most use ca
   </payload>
 </trigger>
 ```
-In automation you bound a trigger to one or more commands. In this case the automation is _"when Livingroom Light turns on then Say electric device status"_
+In automation you binnd a trigger to one or more commands. In this case the automation is _"when Livingroom Light turns on then Say electric device status"_
 
 The command "Say electric device status" is shipped with the text to speech plugin (http://freedomotic.com/content/plugins/text-speech) and looks like this:
 ```xml
@@ -170,9 +170,9 @@ The command "Say electric device status" is shipped with the text to speech plug
   </properties>
 </com.freedomotic.reactions.Command>
 ```
-When a trigger is fired Freedomotic loads all related commands and evaluate them using runtime properties. So the command above will look like this when received by the TTS plugin.
+When a trigger is fired Freedomotic loads all related commands and evaluates them using runtime properties. So the command above will look like this when received by the TTS plugin.
 
-Every plugin have access to time and date info, the set of properties defined in the event and the current object state if the event have have something to do with environment objects (in this case a light). Your plugin can use all this information for tokens substitution and scripting as for the 'say' property in the command above. In the command below you can see how the 'say' property is evaluated by freedomotic before sending it to the text to speech plugin.
+Every plugin has access to time and date information, the set of properties defined in the event and the current object state if the event has something to do with environment objects (in this case a light). Your plugin can use all this information for token substitution and scripting as for the 'say' property in the command above. In the command below you can see how the 'say' property is evaluated by freedomotic before sending it to the text to speech plugin:
 ```xml
 <com.freedomotic.reactions.Command>
   <name>Say electric device status [EVALUATED]</name>
