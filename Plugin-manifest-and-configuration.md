@@ -27,7 +27,7 @@ This is an example of the most simple manifest file you can have:
 Every plugin has a unique input ''Messaging Channel'' used for message exchange; it is addressed using the info you put in the manifest file.
 For plugins the Channel name is: `app.actuators.CATEGORY.SHORT-NAME.in`
 
-The plugin manifest is the ONLY place you should add configuration parameter for your plugin. You should not use external files; the manifest is all you need to include complex configuration options that can be changed at runtime using a freedomotic frontend.
+The plugin manifest is the ONLY place you should add configuration parameters for your plugin. You should not use external files; the manifest is all you need to include complex configuration options that can be changed at runtime using a freedomotic frontend.
 
 **You can add custom properties to this list. The properties can be retrieved programmatically this way:**
 
