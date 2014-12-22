@@ -13,7 +13,7 @@ Freedomotic follows the [fork & pull](https://help.github.com/articles/using-pul
 
 This process works as follows:
 
-1. You can start by [forking our main git repository](https://github.com/freedomotic/freedomotic/fork). This will create a Freedomotic fork named _your-user-name/freedomotic_
+1. You can start by [forking our main git repository](https://github.com/freedomotic/freedomotic/fork). This will create a Freedomotic fork named _YOUR-GITHUB-USERNAME/freedomotic.git_
 2. Checkout your cloned repository by doing 
 
 ```
