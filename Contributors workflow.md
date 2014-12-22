@@ -17,7 +17,7 @@ This process works as follows:
 2. Checkout your cloned repository by doing 
 
 ```
-git clone git@github.com:your-user-name/freedomotic.git
+git clone https://github.com/YOUR-GITHUB-USERNAME/freedomotic.git
 ```
 
 3. On your local repository clone, create a branch with a meaningful name (e.g. new-feature-name).
