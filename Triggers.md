@@ -115,7 +115,7 @@ The wildcard semantic is as follows:
 *  greater than sign (>) is used to recursively match any destination starting from this name
 
 ##Trigger scripting##
-TODO example at https://code.google.com/p/freedomotic/source/browse/framework/freedomotic-core/src/test/java/it/freedomotic/core/ResolverTest.java
+TODO example at https://github.com/freedomotic/freedomotic/blob/master/framework/freedomotic-core/src/test/java/com/freedomotic/core/ResolverTest.java
 
 ##Deploy of a trigger##
 Triggers are deployed in the _FREEDOMOTIC_ROOT/data/trg_ folder. They are files with .xtrg extension. Triggers in this folder are loaded at Freedomotic startup. In the console you can have a view of the loaded triggers and the channel on which they are listening.
