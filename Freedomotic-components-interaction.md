@@ -5,7 +5,7 @@ Freedomotic is composed by a core (the framework) plus some plugins.
 
 ## The Framework ##
 * Mantains an internal data structure representing the environment (topology, room connectrions, ...), the objects in it and their state (on, off, open, closed, 50%dimmed,...)
-* Makes this data available to external clients in a language independent way (XML, JSON, RESTlet, ...), so they can use a kind of logic like _"turn on kitchen light"_ instead of _"send to COM1 port the string #*A01AON##"_. Is just like they can see the same environment map the user sees; as a developer you can forget hardware level stuff and related issues. From this follows you can develop in your favourite language and just connect to the framework and exchange text messages.
+* Makes this data available to external clients in a language independent way (XML, JSON, POJOs, ...), so they can use a kind of logic like _"turn on kitchen light"_ instead of _"send to COM1 port the string #*A01AON##"_. Is just like they can see the same environment map the user sees; as a developer you can forget hardware level stuff and related issues. From this follows you can develop in your favourite language and just connect to the framework and exchange text messages.
 * Provides a rules engine coupled with a natural language processing system to let the user writing automations in plain english like _"if outside is dark turn on livingroom light"_. You can add, update and delete this automations at runtime using GUIs, without the need of coding.
 
 ![Freedomotic architecture](http://freedomotic.com/images/wiki/architecture-layers.png)
