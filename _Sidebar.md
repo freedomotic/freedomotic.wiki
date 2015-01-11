@@ -6,7 +6,7 @@
 * [Freedomotic 'Hello World' Examples](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
 
 ### The Architecture
-* [Freedomotic components interaction](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
+* [Freedomotic architecture](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
 * [The Messaging System](https://github.com/freedomotic/freedomotic/wiki/The-Messaging-System)
 * [The Channels Concept](https://github.com/freedomotic/freedomotic/wiki/The-Channels-Concept) 
 * [What is a Plugin](https://github.com/freedomotic/freedomotic/wiki/Plugins-Getting-Started)
