@@ -27,9 +27,9 @@
 * [Security: Authentication and Authorization](https://github.com/freedomotic/freedomotic/wiki/Security:-Autherntication-and-Authorization)
 * [Internationalization: Translate your plugin](https://github.com/freedomotic/freedomotic/wiki/Internationalization)
 
-### Objects Development
-* [Create new objects types (eg: RGB Light, Fridge, ...)](https://github.com/freedomotic/freedomotic/wiki/Create-new-object-types)
-* Create new objects templates
+### Things Development
+* [Create new Things types (eg: RGB Light, Fridge, ...)](https://github.com/freedomotic/freedomotic/wiki/Create-new-object-types)
+* Create new Things templates
 
 ### Services
 * [Serial ports Service](https://github.com/freedomotic/freedomotic/wiki/Serial-ports-Service)
