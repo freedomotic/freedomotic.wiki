@@ -1,8 +1,8 @@
 ##Freedomotic Messaging System##
 
-Freedomotic messaging system consists in a MOM (Message Oriented Middleware) that uses an Advanced Message Queuing Protocol (AMQP) for management of incoming events from environmental sensors and the routing of commands to the actuators, forwarding them to the hardware component which can execute them.
+Freedomotic uses simple structured messages (XML, JSON) to comunicate with its components. This is done through a Messaging Middleware (Apache ActiveMQ).
 
-Freedomotic is based entirely on events, and any changes in the environment and every interaction with the software by the user (eg clicks on the GUI) generate events. Events are published on Channels and can be intercepted by Triggers. Each trigger may be associated with one or more Commands, defining a Reaction.
+Freedomotic is based entirely on events, and any changes in the environment and any user interaction (eg: a click on the GUI) generate events. Events are published on Channels and can be intercepted by Triggers. Each trigger may be associated with one or more Commands, defining an Automation.
 
 From this architecture it follows that the program behavior is not predetermined but is fully modificable at runtime, making it extremely flexible and adaptable to any possible use in building automation.
 
@@ -16,14 +16,14 @@ A trigger, which is a sort of event filter, listens to the event subscribing the
 *  A command can be something like "turn on the light in the kitchen"
 *  An actuator can be an X10 Lamp module 
 
-The result of the interaction between event, trigger and command is a reaction. In this case the reaction is "if luminosity is less than 50% turn on the light in the kitchen"
+The result of the interaction between event, trigger and command is an automation. In this case the automation is "if luminosity is less than 50% turn on the light in the kitchen"
 
-Notes: Triggers and commands are defined by the user using the graphical EventEditor. Triggers, Commands and Reactions are saved as XML files.
+Notes: Triggers and commands are defined by the user using the graphical EventEditor. Triggers, Commands and Automations are saved as XML files.
 ##A Message Journey##
 
 The communication process of notification of an event to the execution of a command consists of several steps: Event? (notified by plugins or freedomotic itself) -> Trigger (acting as a filter of events to define simple use cases) -> Command (executed by an actuator)
 
-In this example we will analyze an automation Reaction composed of a single command:
+In this example we will analyze an automation Automation composed of a single command:
 
 If 'Livingroom light turns on or off' then 'say its status using text to speech'
 What happens in the framework
