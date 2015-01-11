@@ -28,10 +28,10 @@ Here is a diagram which explains the interaction between plugins, events+trigger
 ![Plugins and automations](http://freedomotic.com/images/wiki/object-plugin-interaction.png)
 
 ### Explanation ###
-Final goal is defining and automation to turn automatically on the livingroom light when it's tea time (17 o'Clock).
+Final goal is to define define an automation which can turn on the livingroom light when it's tea time (17 o'Clock).
 
-The scheduler plugin notifies to freedomotic that current time is 17 o'Clock. A trigger named _it's tea time_ is configured to listen for time based events.
+The scheduler plugin notifies to freedomotic the current time (17:00 PM). A trigger named _it's tea time_ is configured to listen for all time based events.
 
 The _it's tea time trigger_ carries a rule inside which is _"event.time.hour == 17 AND event.time.minute == 0"_. When the event is received by this trigger, the rule is evaluated. If the evaluation succeed then *the trigger fires, indicating that now it's actually the time to take the tea*.
 
-At this point all the corresponding automation *IF (trigger: it's tea time) THEN (command: turn on livingroom light)* is loaded and the command is executed forwarding the generic request _"turn on livingroom light"_ to the plugin which can transform this generic request to a protocol dependent command (eg: a KNX plugin if the light is a KNX Light).
+At this point all the corresponding automation *IF (trigger: it's tea time) THEN (command: turn on livingroom light)* is loaded by the system, and the command is executed forwarding the generic request _"turn on livingroom light"_ to the plugin which can transform it to a protocol dependent command (eg: send string 'A01AON' on serial port /dev/ttyUSB0).
