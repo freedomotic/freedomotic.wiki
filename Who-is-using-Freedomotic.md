@@ -11,6 +11,8 @@ Complete paper is available at <http://www.w3.org/2014/02/wot/papers/goix.pdf>
 
 Freedomotic team is proud its open source software is considered as part of such a visionary project and hope that Social Web Of Things project could give back to Open Source community its great work.
 
+Telecom Italia Jol S-Cube project about Smart Home (http://jol.telecomitalia.com/jolscube/lattivita-del-jol-s-cube-in-ambito-smart-home/?lang=en)
+
 ## SED Ltd
 <http://freedomotic.sednet.it/>
 
