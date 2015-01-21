@@ -11,6 +11,7 @@
 * [The Channels Concept](https://github.com/freedomotic/freedomotic/wiki/The-Channels-Concept) 
 * [What is a Plugin](https://github.com/freedomotic/freedomotic/wiki/Plugins-Getting-Started)
 * [Data Structures](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-Data-Structures)
+* [Logging](https://github.com/freedomotic/freedomotic/wiki/Logging)
 
 
 ### Plugins Development
