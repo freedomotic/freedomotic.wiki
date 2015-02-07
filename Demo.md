@@ -1,8 +1,8 @@
 # Web interface demo 
 
-This interface it's a work in progress. Feel free to post comments on the community google group [http://freedomotic.com/content/forum](http://freedomotic.com/content/forum)
+This interface is a work in progress. Feel free to post comments on the community google group [http://freedomotic.com/content/forum](http://freedomotic.com/content/forum) or submit an issue on our [Youtrack](http://freedomotic.myjetbrains.com/youtrack/issues?q=project%3A+WW) site.
 
-**Demo parameters (YOU HAVE TO SET THEM AT LOGIN)** 
+**Demo parameters (TO SET AT LOGIN)** 
 * _address:_ demo.freedomotic.com
 * _username:_ admin
 * _password:_ admin
