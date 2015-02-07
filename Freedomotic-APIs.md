@@ -1,8 +1,9 @@
 # Rest API
 
-Freedomotic exposes xml/json Rest API documented with [Swagger](https://helloreverb.com/developers/swagger). Start freedomotic on your localhost and go to [https://localhost:9113/](https://localhost:9113/) or [http://localhost:9111/](http://localhost:9111/) to test them live.
+Freedomotic exposes xml/json Rest API documented with [Swagger](https://helloreverb.com/developers/swagger). 
+Start freedomotic on your localhost and go to [https://localhost:9113/](https://localhost:9113/) or [http://localhost:9111/](http://localhost:9111/) to test them live.
  
-**Or you can try our public [demo API](http://api.freedomotic.com:9111)** (username: admin; passowrd: admin)
+**Or you can try our public [demo API](http://api.freedomotic.com:9111)** (username: admin; passoword: admin)
 
 ![Swagger UI Example](https://helloreverb.com/img/xswagger-hero.png.pagespeed.ic.RM2hi3MU7Z.png)
 
