@@ -11,3 +11,9 @@ This interface is a work in progress. Feel free to post comments on the communit
 **<a href="http://demo.freedomotic.com:9000" target="_blank">Go to the Demo</a>**
 
 ![Web UI Demo](http://freedomotic.com/sites/default/files/easy_gallery/medium_demo1.png)
+
+![Web UI Demo](http://freedomotic.com/sites/default/files/easy_gallery/medium_demo2.png)
+
+![Web UI Demo](http://freedomotic.com/sites/default/files/easy_gallery/medium_demo3.png)
+
+![Web UI Demo](http://freedomotic.com/sites/default/files/easy_gallery/medium_demo4.png)
