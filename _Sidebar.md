@@ -5,6 +5,10 @@
 * [Who is using Freedomotic](https://github.com/freedomotic/freedomotic/wiki/Who-is-using-Freedomotic)
 * [Freedomotic 'Hello World' Examples](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
 
+### Online Demos
+* [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
+* [Web UI](https://github.com/freedomotic/freedomotic/wiki/Demo)
+
 ### The Architecture
 * [Freedomotic architecture](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
 * [The Messaging System](https://github.com/freedomotic/freedomotic/wiki/The-Messaging-System)
