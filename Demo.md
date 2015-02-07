@@ -9,3 +9,5 @@ This interface is a work in progress. Feel free to post comments on the communit
 * _SSL:_ no
 
 **<a href="http://demo.freedomotic.com:9000" target="_blank">Go to the Demo</a>**
+
+![Web UI Demo](http://freedomotic.com/sites/default/files/easy_gallery/medium_demo1.png)
