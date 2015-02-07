@@ -6,8 +6,8 @@
 * [Freedomotic 'Hello World' Examples](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-%22Hello-World!%22)
 
 ### Online Demos
-* [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
 * [Web UI](https://github.com/freedomotic/freedomotic/wiki/Demo)
+* [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
 
 ### The Architecture
 * [Freedomotic architecture](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
