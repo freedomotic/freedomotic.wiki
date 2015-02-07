@@ -8,4 +8,4 @@ This interface it's a work in progress. Feel free to post comments on the commun
 * _password:_ admin
 * _SSL:_ no
 
-[**Go to the Demo**](http://demo.freedomotic.com:9000)
+**<a href="http://demo.freedomotic.com:9000" target="_blank">Go to the Demo</a>**
