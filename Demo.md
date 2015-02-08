@@ -18,6 +18,6 @@ This interface is a work in progress. Feel free to post comments on the communit
 
 ![Web UI Demo](http://freedomotic.com/sites/default/files/easy_gallery/medium_demo4.png)
 
-# Changelog
+## Changelog
 
 [Beta releases](https://github.com/freedomotic/fd-polymer-webapp/releases)
