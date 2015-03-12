@@ -41,6 +41,8 @@ For example, one of the partners is developing an app that uses Bayesian network
 One of the project aims is about developing a mobile UI to be allocated to health care professionals and patients themselves. This should simplify as much as possible the daily operations inside the house. It is not intended, at the time, to let users configure the in house environment and it devices.
 
 [DEMO VIDEO](https://www.youtube.com/watch?v=Pgzpgh2dlo0)
+[PAss Private Assisted House Project](http://www.projectpass.eu)
+[PAss Forum Pa Challenge Slideshare](http://www.slideshare.net/barbaraunicam/p-ass-forum-pa-challenge)
 
 # Individuals using Freedomotic
 
