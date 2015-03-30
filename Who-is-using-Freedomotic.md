@@ -1,4 +1,4 @@
-**THIS PAGE IS IN PROGRESS: To be added here please write to info@freedomotic.com**
+**PAGE IN PROGRESS: to be added here please write to info@freedomotic.com**
 
 # Companies using Freedomotic
 
