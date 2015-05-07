@@ -5,8 +5,7 @@
 
 1. Download Ubuntu 15.04
 2. Install snappy cli with `sudo apt-get install ubuntu-snappy-cli`
-3. Snappy checks your app configuration so you need to install **review tools**
-For 15.04:
+3. Snappy checks your app configuration so you need to install **review tools**. For 15.04:
 https://launchpad.net/~snappy-dev/+archive/ubuntu/tools/+files/click-reviewers-tools_0.26_all.deb
 
 
