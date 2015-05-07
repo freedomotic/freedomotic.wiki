@@ -24,4 +24,5 @@ You have two options:
 
 ###from local###
 Upload the app to your snappy device by ssh (using SCP) then digit in console
+
 `sudo snappy install --allow-unauthenticated <freedomotic-snappy-name>.snap `
