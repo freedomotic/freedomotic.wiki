@@ -13,7 +13,7 @@ To build the snap move to the root folder and execute
 `sudo snappy build .`
 
 
-##Install freedomotic-snappy on your snappy device##
+##Prepare your snap package##
 
 1. Download Oracle Java 7 for ARM from http://archive.raspberrypi.org/debian/pool/main/o/oracle-java7-jdk/oracle-java7-jdk_1.7.0+update40_armhf.deb
 2. Extract the archive and copy the content of **jre** folder (**bin** & **lib**) into **jre** folder under freedomotic-snappy.
