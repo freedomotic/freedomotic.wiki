@@ -1,7 +1,7 @@
 # Freedomotic on Ubuntu Snappy #
 
 
-#Setting a Snappy Development System
+##Setting a Snappy Development System##
 
 Download Ubuntu 15.04.
 Install snappy cli with sudo apt-get install ubuntu-snappy-cli
@@ -14,9 +14,12 @@ To build the snap move to the root folder and execute
 sudo snappy build .
 
 
-#Install freedomotic-snappy on your snappy device
+##Install freedomotic-snappy on your snappy device##
 
-##From remote
+Download Oracle Java 7 for ARM from http://archive.raspberrypi.org/debian/pool/main/o/oracle-java7-jdk/oracle-java7-jdk_1.7.0+update40_armhf.deb
+Extract the archive and copy the content of **jre** folder (**bin** & **lib**) in **jre** folder under freedomotic-snappy.
+
+##From remote##
 You can install the app from your development system (connected to your snappy device by ssh) with
 snappy-remote --url=ssh://<ip-of-your-snappy-core-device> install ./<freedomotic-snappy-name>.snap
 
