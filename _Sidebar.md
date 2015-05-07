@@ -9,6 +9,9 @@
 * [Web UI](https://github.com/freedomotic/freedomotic/wiki/Demo)
 * [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
 
+### Use Cases
+* [Ubuntu Snappy](https://github.com/freedomotic/freedomotic/wiki/Ubuntu-Snappy)
+
 ### The Architecture
 * [Freedomotic architecture](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
 * [The Messaging System](https://github.com/freedomotic/freedomotic/wiki/The-Messaging-System)
