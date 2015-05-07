@@ -16,10 +16,12 @@ https://launchpad.net/~snappy-dev/+archive/ubuntu/tools/+files/click-reviewers-t
 4. Extract the archive and copy the content of **jre** folder (**bin** & **lib**) into fd-snappy/jre folder 5. Download the last available Freedomotic build from [here](http://teamcity.codebetter.com/guestAuth/repository/download/bt1177/.lastSuccessful/freedomotic-5.6.0-%7Bbuild.number%7D.zip) and extract it into fd-snappy/freedomotic
 6.`sudo snappy build .`
 
-##From remote##
-You can install the app from your development system (connected to your snappy device by ssh) with
-snappy-remote --url=ssh://<ip-of-your-snappy-core-device> install ./<freedomotic-snappy-name>.snap
+##Upload & install the snap to your snappy device##
+You have two options:
 
-##From local##
+###from your development system###
+`snappy-remote --url=ssh://<ip-of-your-snappy-core-device> install ./<freedomotic-snappy-name>.snap`
+
+###from local###
 Upload the app to your snappy device by ssh (using SCP) then digit in console
 `sudo snappy install --allow-unauthenticated <freedomotic-snappy-name>.snap `
