@@ -10,6 +10,8 @@
 * [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
 
 ### Use Cases
+
+* [PAss Private Assisted House](http://www.slideshare.net/freedomotic/tesi-camerino)
 * [Ubuntu Snappy](https://github.com/freedomotic/freedomotic/wiki/Ubuntu-Snappy)
 
 ### The Architecture
