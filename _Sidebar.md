@@ -65,6 +65,7 @@
 * [YouTube](https://www.youtube.com/c/freedomotic)
 * [Linkedin](https://www.linkedin.com/groups/Freedomotic-Open-Building-Automation-5099925)
 * [Google+](https://plus.google.com/+freedomotic)
+* [Slideshare](http://www.slideshare.net/freedomotic/)
 
 ### Releases
 * [5.5.1 Bender](http://sourceforge.net/projects/freedomotic/files/freedomotic-bender-5.5.1.zip/download)
