@@ -69,6 +69,8 @@
 * [Google+](https://plus.google.com/+freedomotic)
 * [Slideshare](http://www.slideshare.net/freedomotic/)
 
-### Releases
+### Official Releases
 * [5.5.1 Bender](http://sourceforge.net/projects/freedomotic/files/freedomotic-bender-5.5.1.zip/download)
 
+### Development Release
+* [5.6.0 Commander](http://teamcity.codebetter.com/guestAuth/repository/download/bt1177/.lastSuccessful/freedomotic-5.6.0-%7Bbuild.number%7D.zip)
