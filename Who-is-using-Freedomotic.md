@@ -22,13 +22,13 @@ TODO
 
 ## Nanyang Technological University, Singapore
 
-A Freedomotic based project presented at SinBerBEST Annual Symposium 2014. A freedomotic peers network composed of one smartphone, two RaspBerry Pi a desktop PC and a laptop was used as RTU (Remote Terminal Unit) to collecting data and signal control.
+A Freedomotic based project presented at SinBerBEST Annual Symposium 2014. A Freedomotic peers network composed of one smartphone, two RaspBerry Pi a desktop PC and a laptop was used as RTU (Remote Terminal Unit) to collecting data and signal control.
 
 ## Politecnico di Milano, Italy
 
 TODO
 
-## Camerino University, Italy
+## University of Camerino, Italy
 
 The team, headed by [dott. Francesco De Angelis](http://francescodeangelis.org/) is working together with [INRCA](http://www.inrca.it/) and Regione Marche, on a complete platform that integrates and coordinates home automation, telemedicine solutions and smart objects in the same house.
 A "smart house" meta-model was developed as a result of a multidisciplinary collaboration between University of Camerino  (architecture and computer science), Rehabilitation Institute Santo Stefano (http://www.sstefano.it/) and many manufactorers located in Regione Marche that produce hardware, telemedicine devices and also everyday objects that aims to make "smart" with some form of integration of sensors/actuators.
