@@ -44,6 +44,8 @@ From command line digit
 
 ![](http://freedomotic.com/sites/default/files/easy_gallery/medium_freedomotic-snappy4.JPG)
 
+Point your browser to http://<ip-of-your-snappy-core-device>:9111 and play with our [API](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
+
 ##Tested Boards##
 
 [Raspberry Pi2](http://people.canonical.com/~ogra/snappy/raspberrypi2/)
