@@ -1,5 +1,4 @@
 # Freedomotic on Ubuntu Snappy #
-### UNDER CONSTRUCTION ###
 
 ##Setting a Snappy Development System##
 
@@ -17,6 +16,8 @@ https://launchpad.net/~snappy-dev/+archive/ubuntu/tools/+files/click-reviewers-t
 5. Download the last available Freedomotic build from [here](http://teamcity.codebetter.com/guestAuth/repository/download/bt1177/.lastSuccessful/freedomotic-5.6.0-%7Bbuild.number%7D.zip) and extract it into _fd-snappy/freedomotic_ 
 6. `sudo snappy build .`
 
+![](http://freedomotic.com/sites/default/files/easy_gallery/medium_snappy-freedomotic8.jpg)
+
 ##Upload & install the snap to your snappy device##
 You have two options:
 
@@ -24,8 +25,6 @@ You have two options:
 Determine the ip address of your snappy device with `ifconfig` then digit
 
 `snappy-remote --url=ssh://<ip-of-your-snappy-core-device> install ./<freedomotic-snappy-name>.snap`
-
-![](http://freedomotic.com/sites/default/files/easy_gallery/medium_snappy-freedomotic8.jpg)
 
 ###from local###
 Upload the app to your snappy device by ssh (using SCP)
