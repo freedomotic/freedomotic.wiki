@@ -1,5 +1,5 @@
 # Freedomotic on Ubuntu Snappy #
-### UNDER CONSTRACTION ###
+### UNDER CONSTRUCTION ###
 
 ##Setting a Snappy Development System##
 
