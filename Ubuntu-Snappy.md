@@ -25,15 +25,20 @@ You have two options:
 
 ###from local###
 Upload the app to your snappy device by ssh (using SCP)
+
 ![](http://freedomotic.com/sites/default/files/easy_gallery/medium_freedomotic-snappy2.JPG)
+
 then digit in console
+
 `sudo snappy install --allow-unauthenticated <freedomotic-snappy-name>.snap `
 
 ![](http://freedomotic.com/sites/default/files/easy_gallery/medium_freedomotic-snappy3.JPG)
 
 ##Run Freedomotic##
 From command line digit
+
 `freedomotic.start`
+
 ![](http://freedomotic.com/sites/default/files/easy_gallery/medium_freedomotic-snappy4.JPG)
 
 ##Tested Boards##
