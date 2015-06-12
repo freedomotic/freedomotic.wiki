@@ -24,8 +24,9 @@ You have two options:
 `snappy-remote --url=ssh://<ip-of-your-snappy-core-device> install ./<freedomotic-snappy-name>.snap`
 
 ###from local###
-Upload the app to your snappy device by ssh (using SCP) then digit in console
-
+Upload the app to your snappy device by ssh (using SCP)
+![](http://freedomotic.com/sites/default/files/easy_gallery/medium_freedomotic-snappy2.JPG)
+then digit in console
 `sudo snappy install --allow-unauthenticated <freedomotic-snappy-name>.snap `
 
 ![](http://freedomotic.com/sites/default/files/easy_gallery/medium_freedomotic-snappy3.JPG)
@@ -33,6 +34,8 @@ Upload the app to your snappy device by ssh (using SCP) then digit in console
 ##Run Freedomotic##
 From command line digit
 `freedomotic.start`
+![](http://freedomotic.com/sites/default/files/easy_gallery/medium_freedomotic-snappy4.JPG)
+
 ##Tested Boards##
 
 [Raspberry Pi2](http://people.canonical.com/~ogra/snappy/raspberrypi2/)
