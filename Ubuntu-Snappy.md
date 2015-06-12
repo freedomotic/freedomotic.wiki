@@ -24,7 +24,7 @@ You have two options:
 ###from your development system###
 Determine the ip address of your snappy device with `ifconfig` then digit
 
-`snappy-remote --url=ssh://<ip-of-your-snappy-core-device> install ./<freedomotic-snappy-name>.snap`
+`snappy-remote --url=ssh://<ip-of-your-snappy-core-device> install ./freedomotic_5.6.0_armhf.snap`
 
 ###from local###
 Upload the app to your snappy device by ssh (using SCP)
@@ -33,7 +33,7 @@ Upload the app to your snappy device by ssh (using SCP)
 
 then digit in console
 
-`sudo snappy install --allow-unauthenticated <freedomotic-snappy-name>.snap `
+`sudo snappy install --allow-unauthenticated freedomotic_5.6.0_armhf.snap `
 
 ![](http://freedomotic.com/sites/default/files/easy_gallery/medium_freedomotic-snappy3.JPG)
 
