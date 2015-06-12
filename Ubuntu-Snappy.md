@@ -21,7 +21,11 @@ https://launchpad.net/~snappy-dev/+archive/ubuntu/tools/+files/click-reviewers-t
 You have two options:
 
 ###from your development system###
+Determine the ip address of your snappy device with `ifconfig` then digit
+
 `snappy-remote --url=ssh://<ip-of-your-snappy-core-device> install ./<freedomotic-snappy-name>.snap`
+
+![](http://freedomotic.com/sites/default/files/easy_gallery/medium_snappy-freedomotic8.jpg)
 
 ###from local###
 Upload the app to your snappy device by ssh (using SCP)
