@@ -28,6 +28,11 @@ Upload the app to your snappy device by ssh (using SCP) then digit in console
 
 `sudo snappy install --allow-unauthenticated <freedomotic-snappy-name>.snap `
 
+![](http://freedomotic.com/sites/default/files/easy_gallery/medium_freedomotic-snappy3.JPG)
+
+##Run Freedomotic##
+From command line digit
+`freedomotic.start`
 ##Tested Boards##
 
 [Raspberry Pi2](http://people.canonical.com/~ogra/snappy/raspberrypi2/)
