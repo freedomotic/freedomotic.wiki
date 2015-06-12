@@ -27,3 +27,7 @@ You have two options:
 Upload the app to your snappy device by ssh (using SCP) then digit in console
 
 `sudo snappy install --allow-unauthenticated <freedomotic-snappy-name>.snap `
+
+##Tested Boardsm##
+
+[Raspberry Pi2](http://people.canonical.com/~ogra/snappy/raspberrypi2/)
