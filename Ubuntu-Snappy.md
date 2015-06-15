@@ -1,4 +1,5 @@
 # Freedomotic on Ubuntu Snappy #
+Freedomotic porting on Ubuntu Snappy. Repository on [GitHub](https://github.com/freedomotic/fd-snappy)
 
 ##Setting a Snappy Development System##
 
