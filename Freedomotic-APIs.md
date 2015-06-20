@@ -8,7 +8,7 @@ Start Freedomotic on your localhost and go to [https://localhost:9113/](https://
 
 ![Swagger UI Example](https://helloreverb.com/img/xswagger-hero.png.pagespeed.ic.RM2hi3MU7Z.png)
 
-This APIs are implemented by Restapi-v3 plugin, refer to [http://freedomotic.com/content/plugins/restapi-v3](http://freedomotic.com/content/plugins/restapi-v3) for further information.
+**This APIs are implemented by Restapi-v3 plugin, refer to [http://freedomotic.com/content/plugins/restapi-v3](http://freedomotic.com/content/plugins/restapi-v3) for further information.**
 
 # Advanced topics
 When developers need to interface directly to the message broker (NOT NECESSARY FOR EVERYDAY OPERATIONS), the following methods are available
