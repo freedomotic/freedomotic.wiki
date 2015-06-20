@@ -10,13 +10,6 @@ Start Freedomotic on your localhost and go to [https://localhost:9113/](https://
 
 This APIs are implemented by Restapi-v3 plugin, refer to [http://freedomotic.com/content/plugins/restapi-v3](http://freedomotic.com/content/plugins/restapi-v3) for further information.
 
-# Rest API endpoints for channel subscriptions
-
-There are a few endpoints in Rest API, that leverage WebSocket technology (with fallback to SSE or Long Polling mechanisms) and let clients receive realtime updates on specific Event Types:
-- ObjectChange: receives a updated Thing (aka EnvObject) instance every time it is modified
-- ZoneChange:same as above, but concerning Zones
-- PluginChange: same as above, but concerninig Plugins
-
 # Advanced topics
 When developers need to interface directly to the message broker (NOT NECESSARY FOR EVERYDAY OPERATIONS), the following methods are available
 
