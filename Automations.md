@@ -15,7 +15,7 @@ When is monday evening and the TV turns ON the lights in the livingroom are swit
 XML Representation
 Reaction are deployed on FREEDOMOTIC_ROOT/data/rea folder. This is the XML describing the previous scenary.
 ```xml
-<com.freedomotic.reactions.Reaction>
+<reaction>
   <trigger>TV turns ON</trigger>
   <sequences>
     <sequence>
@@ -25,8 +25,8 @@ Reaction are deployed on FREEDOMOTIC_ROOT/data/rea folder. This is the XML descr
       <command>Close Livingroom windows</command>
       <command>Close Livingroom blinds</command>
     </sequence>
-  </reaction>
-</com.freedomotic.reactions.Reaction>
+  </sequences>
+</reaction>
 ```
 
 ## Composing triggers in automations (extra-conditions)##
@@ -37,31 +37,31 @@ The "extra conditions" feature is in the "AND [livingroom light is on]" which al
 Here an example "WHEN a door is clicked AND livingroom light is on OR kitchen light is on THEN switch the open state of the clicked door":
 
 ```xml
-    <com.freedomotic.reactions.Reaction>
+    <reaction>
       <trigger>When a door is clicked</trigger>
       <conditions>
         <condition>
             <target>Livingroom Light</target>
-            <com.freedomotic.reactions.Statement>
+            <statement>
                 <logical>AND</logical>
                 <attribute>powered</attribute>
                 <operand>EQUALS</operand>
                 <value>true</value>
-            </com.freedomotic.reactions.Statement>
+            </statement>
         </condition>
         <condition>
             <target>Kitchen Light</target>
-            <com.freedomotic.reactions.Statement>
+            <statement>
                 <logical>OR</logical>
                 <attribute>powered</attribute>
                 <operand>EQUALS</operand>
                 <value>true</value>
-            </com.freedomotic.reactions.Statement>
+            </statement>
         </condition>
       </conditions>
       <sequence>
         <command>Switch its open state</command>
         <command>test</command>
       </sequence>
-    </com.freedomotic.reactions.Reaction>
+    </reaction>
 ```
