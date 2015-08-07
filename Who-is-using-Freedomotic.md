@@ -13,6 +13,8 @@ Freedomotic team is proud its open source software is considered as part of such
 
 Telecom Italia Jol S-Cube project about Smart Home (http://jol.telecomitalia.com/jolscube/lattivita-del-jol-s-cube-in-ambito-smart-home/?lang=en)
 
+Plugin for Energy@Home (https://github.com/ShanksSGV/freedomotic/tree/energy-at-home/plugins/devices/energyathome)
+
 ## SED Ltd
 <http://freedomotic.sednet.it/>
 
