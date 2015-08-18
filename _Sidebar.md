@@ -45,6 +45,7 @@
 * [Serial ports Service](https://github.com/freedomotic/freedomotic/wiki/Serial-ports-Service)
 * [HTTP Service](https://github.com/freedomotic/freedomotic/wiki/Http-Helper)
 * Socket Service
+* [Natural language processing](https://github.com/freedomotic/freedomotic/wiki/Natural-language-processing)
 
 ### IF this THAN that (Rules)
 * [Events](https://github.com/freedomotic/freedomotic/wiki/Events)
