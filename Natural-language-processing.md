@@ -2,16 +2,16 @@
 
 It takes in input some text, analyzes it to compute a similarity value related to a set of predefined objects avaliable to the system (eg: automation commands)
 
-# How to work #
+## How to work ##
 
 It makes a text analysis and ranks objects according to their similarity value. These objects are typically Commands, for example a speech recognition algorithm returns a text and you want to identify the most similar predefined command to execute it. 
-Beware that computing similarity may be CPU intensive. Similarity may be computed with different algorithms. Our solution is bsed on [Damerau-Levenshtein distance](https://en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein_distance).
+Beware that computing similarity may be CPU intensive. Similarity may be computed with different algorithms. Our solution is based on [Damerau-Levenshtein distance](https://en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein_distance). View our [implemented class](https://github.com/freedomotic/freedomotic/blob/master/framework/freedomotic-core/src/main/java/com/freedomotic/nlp/NlpCommandStringDistanceImpl.java).
 
-# How to use it #
+## How to use it ##
 
 The software listens to free-form (natural language) text commands on channel "app.commands.interpreter.nlp" and using NLP tools execute most similar command that the framework has in memory. For example a speech recognition utility may return a free-form text that can be interpreted by this module as an executable command. Another example is a chat bot that executes text commands.
 
-# Code sample #
+## Code sample ##
 
 ```java
 Command nlpCommand = new Command();
