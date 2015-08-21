@@ -1,6 +1,6 @@
 # Overview #
 
-It takes in input some text, analyzes it to compute a similarity value related to a set of predefined objects avaliable to the system (eg: automation commands)
+It takes in input some text, analyzes it to compute a similarity value related to a set of predefined objects available to the system (eg: automation commands)
 
 ## How to work ##
 
