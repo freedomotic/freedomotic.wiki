@@ -9,7 +9,7 @@ Beware that computing similarity may be CPU intensive. Similarity may be compute
 
 ## How to use it ##
 
-The software listens to free-form (natural language) text commands on channel `app.commands.interpreter.nlp` and using NLP tools execute most similar command that the framework has in memory. For example a speech recognition utility may return a free-form text that can be interpreted by this module as an executable command. Another example is a chat bot that executes text commands.
+The software listens to free-form (natural language) text commands on channel `app.commands.interpreter.nlp` and execute most similar command that the framework has in memory. For example a speech recognition utility may return a free-form text that can be interpreted by this module as an executable command. Another example is a chat bot that executes text commands.
 
 ## Code sample ##
 
