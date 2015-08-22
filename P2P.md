@@ -15,7 +15,7 @@ This means the port for ws and stomp endpoint will change at each run.
 * add a SynchManager component (already developed in its first raw version)
 * get startup data from another already running Freedmotic instance
 
-How to use
+## How to use ##
 Workaround for now is sharing the "data" folder on Dropbox and make both instances to read from the same folder to start. If you run both instances from the same PC this is not a problem, they
 already share a common data folder.
 NOTE: The restapi3 port is still static (9111) so the second Freedomotic instance will not be able to start this plugin. 
