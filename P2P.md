@@ -17,4 +17,5 @@ This means the port for ws and stomp endpoint will change at each run.
 
 ## How to use ##
 Workaround for now is sharing the **data** folder on Dropbox and make both instances to read from the same folder to start. No problem if you run both instances from the same PC because they already share a common **data** folder.
-NOTE: The restapi3 port is still static (9111) so the second Freedomotic instance will not be able to start this plugin. 
+
+**NOTE:** The restapi3 port is still static (9111) so the second Freedomotic instance will not be able to start this plugin. 
