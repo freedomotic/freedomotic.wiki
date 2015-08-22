@@ -1,8 +1,8 @@
-Overview
+# Overview #
 Implementation of p2p synchronization of different Freedomotic instances.
 If you turn on a light in instanceA the change is reflected in instanceB. Also moving an object changes its location in both instances. 
 
-Roadmap
+## Roadmap ##
 To reach this goal we made some changes
 * identified a single Freedomotic instance using an unique id and appended this id to each generated message 
 * changed the messaging broker url to peer://freedomotic/INSTANCE_UUID 
@@ -10,7 +10,7 @@ To reach this goal we made some changes
 
 This means the port for ws and stomp endpoint will change at each run.
 
-Todo
+## Todo ##
 * implement a "fix port number" in the config.xml file to make it static when needed
 * add a SynchManager component (already developed in its first raw version)
 * get startup data from another already running Freedmotic instance
