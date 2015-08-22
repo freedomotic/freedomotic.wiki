@@ -2,6 +2,14 @@
 Implementation of p2p synchronization of different Freedomotic instances.
 If you turn on a light in instanceA the change is reflected in instanceB. Also moving an object changes its location in both instances. 
 
+In details
+* there is no need to duplicate a plugin installing it on many instances, expecially for hardware related plugins where there should be only one. The system is really distributed (despite the
+current data synch mechanism which is not perfect). If a plugin is duplicated you get load balance between the instances. As the coreis always duplicated the core tasks are always load balanced between
+instances
+* messaging pattern: the first command will be executed by instanceA, the second by instanceB and so on in a round robin way splitting the load.
+
+Each instance has a complete copy of the data so you can turn off the other instances when you want. For sure you'll loose the "local not replicated plugins" but the system will be online and you will not notice any "recovery delay" because each instance always uses its local data, which are silently synchronized with the others. Now we have a "state synchronization" when we'll refine the mechanism we will have a "completely replicated cache" which is far better than the current system.
+
 ## Roadmap ##
 To reach this goal we made some changes
 * identified a single Freedomotic instance using an unique id and appended this id to each generated message 
