@@ -5,7 +5,7 @@ If you turn on a light in instanceA the change is reflected in instanceB. Also m
 ## Roadmap ##
 To reach this goal we made some changes
 * identified a single Freedomotic instance using an unique id and appended this id to each generated message 
-* changed the messaging broker url to _peer://freedomotic/INSTANCE_UUID _
+* changed the messaging broker url to **peer://freedomotic/INSTANCE_UUID**
 * changed broker websocket and stomp endpoint to run on the first available port, otherwise it couldn't start two different Freedomotic instances on the same machine as the port would be already in use
 
 This means the port for ws and stomp endpoint will change at each run.
