@@ -54,4 +54,4 @@ To develop your own plugin you can start from the **hello-world** example projec
 Support
 =======
 
-Please write on our [mailing list](https://groups.google.com/forum/#!forum/freedom-domotics)
+Please write on our [mailing list](https://groups.google.com/forum/#!forum/freedom-domotics) and [share your experience](https://goo.gl/Iq8C6e) 
