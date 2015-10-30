@@ -15,34 +15,34 @@ To intercept a person's movement you can define a trigger listening to channel `
 ##XML Example##
 This trigger can filter PersonExitZone events. In that case the trigger fires only if the event is related to the kitchen zone and the person ID can be ANY (valid for ANY person). If the trigger is consistent with the event one or more Commands will be executed. The association between trigger and commands to execute is called Reaction
 ```xml
-<com.freedomotic.reactions.Trigger>
+<trigger>
     <name>Someone Exits from Kitchen</name>
     <description>When someone exits from kitchen area</description>
     <channel>app.event.person.zone</channel>
     <payload>
         <payload>
-            <com.freedomotic.reactions.Statement>
+            <statement>
                 <logical>AND</logical>
                 <attribute>zone</attribute>
                 <operand>EQUAL</operand>
                 <value>Kitchen</value>
-            </com.freedomotic.reactions.Statement>
-            <com.freedomotic.reactions.Statement>
+            </statement>
+            <statement>
                 <logical>AND</logical>
                 <attribute>person</attribute>
                 <operand>EQUAL</operand>
                 <value>ANY</value>
-            </com.freedomotic.reactions.Statement>
-            <com.freedomotic.reactions.Statement>
+            </statement>
+            <statement>
                 <logical>AND</logical>
                 <attribute>action</attribute>
                 <operand>EQUAL</operand>
                 <value>exit</value>
-            </com.freedomotic.reactions.Statement>
+            </statement>
         </payload>
     </payload>
     <delay>0</delay>
-</com.freedomotic.reactions.Trigger>
+</trigger>
 ```
 ##How to filter received event parameters##
 As said before a trigger is a event filter. It can read event parameters and filter they according to the rules defined in the trigger. Every rule is called Statement. A statement is composed by a logical value, an attribute name, an operand and a value.
@@ -56,42 +56,42 @@ The action tag can be used to listen on the default channel of a specif event. Y
 
 Check if an the object name in the event is 'Kitchen Light'
 ```xml
-<com.freedomotic.reactions.Statement>
+<statement>
   <logical>AND</logical>
   <attribute>object.name</attribute>
   <operand>EQUALS</operand>
   <value>Kitchen Light</value>
-</com.freedomotic.reactions.Statement>
+</statement>
 ```
 Check if the object type in the event is an electric device
 ```xml
-<com.freedomotic.reactions.Statement>
+<statement>
   <logical>AND</logical>
   <attribute>object.type</attribute>
   <operand>REGEX</operand>
   <value>^EnvObject.ElectricDevice\.(.*)</value>
-</com.freedomotic.reactions.Statement>
+</statement>
 ```
 
 Check if the temperture in the event is strictly greater than 20°C
 ```xml
-<com.freedomotic.reactions.Statement>
+<statement>
   <logical>AND</logical>
   <attribute>event.temperature</attribute>
   <operand>GREATER_THAN</operand>
   <value>20</value>
-</com.freedomotic.reactions.Statement>
+</statement>
 ```
 
 
 Check if the given time (format: HH:mm:ss) is between the specified time interval (format: HH:mm:ss-HH:mm:ss)
 ```xml
-<com.freedomotic.reactions.Statement>
+<statement>
   <logical>AND</logical>
   <attribute>time.current</attribute>
   <operand>TIME_BETWEEN</operand>
   <value>23:00:00-8:30:00</value>
-</com.freedomotic.reactions.Statement>
+</statement>
 ```
 
 ###Max execution limit and flood control###
@@ -129,18 +129,18 @@ An object of type Electric Device is clicked
   <channel>app.event.sensor.object.behavior.clicked</channel>
   <payload>
     <payload>
-      <com.freedomotic.reactions.Statement>
+      <statement>
         <logical>AND</logical>
         <attribute>object.type</attribute>
         <operand>REGEX</operand>
         <value>^EnvObject.ElectricDevice\.(.*)</value>
-      </com.freedomotic.reactions.Statement>
-      <com.freedomotic.reactions.Statement>
+      </statement>
+      <statement>
         <logical>AND</logical>
         <attribute>click</attribute>
         <operand>EQUALS</operand>
         <value>SINGLE_CLICK</value>
-      </com.freedomotic.reactions.Statement>
+      </statement>
     </payload>
   </payload>
   <persistence>true</persistence>
