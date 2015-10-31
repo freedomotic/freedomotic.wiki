@@ -72,6 +72,7 @@
 
 ### Official Releases
 * [5.5.1 Bender](http://sourceforge.net/projects/freedomotic/files/freedomotic-bender-5.5.1.zip/download)
+* [5.6 RC1 Commander](http://sourceforge.net/projects/freedomotic/files/freedomotic-commander-5.6.0-rc1.zip/download) 
 
 ### In progress Release
 * [5.6.0 Commander](http://teamcity.codebetter.com/guestAuth/repository/download/bt1177/.lastSuccessful/freedomotic-5.6.0-%7Bbuild.number%7D.zip)
