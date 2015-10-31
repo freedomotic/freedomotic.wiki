@@ -5,7 +5,7 @@ Requirements check
 - **Any OS** with java support (Linux, Windows, Mac, Solaris ...)
 
 Development status:
-- **Current released version**: 5.5.0 'Bender' (released on 24 Jan 2014)
+- **Current released version**: 5.6 RC1 'Commander' (released on 17 Oct 2015)
 - **Version in development (HEAD of this repository)**: 5.6.0 'Commander'.
 
 Developers Quick Start
