@@ -31,9 +31,11 @@ We are looking for people interested in our project. You can contribute in many 
 
 ###Can I use Freedomotic in commercial projects?###
 Yes you can, and we encourage it!
+
 Freedomotic is released under GNU GPL 2 license, both for core and for java plugins so any right/restriction of this license is applied. You can even sell Freeedomotic copies or get paid to develop plugins for third parties.
-You can also fork Freedomotic, modify it and sell it. About this last case if you have some use cases that are not currently covered, before forking the project we suggest to start a discussion and let us know your needs, this way we can plan the implementation of new features into freedomotic-core and maintain the development effort on a single direction. You can partecipate in first person to change the freedomotic-core if you want it, we are glad to have new core developers. However the plugins system allows you to extend Freedomotic in a very flexible/powerful way, also using not Java languages, so rerely core changes are needed, even for complex extensions.
-Here the GNU GPL2 FAQ http://www.gnu.org/licenses/old-licenses/gpl-2.0-faq.html#GPLCommercially
+You can also fork Freedomotic, modify it and sell it. About this last case if you have some use cases that are not currently covered, before forking the project we suggest to start a discussion and let us know your needs, this way we can plan the implementation of new features into freedomotic-core and maintain the development effort on a single direction. You can partecipate in first person to change the freedomotic-core if you want it, we are glad to have new core developers. However the plugins system allows you to extend Freedomotic in a very flexible/powerful way, also using not Java languages, so rarely core changes are needed, even for complex extensions.
+
+[Here](http://www.gnu.org/licenses/old-licenses/gpl-2.0-faq.html#GPLCommercially) the GNU GPL2 FAQ 
 
 ##Users##
 
