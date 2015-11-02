@@ -52,7 +52,7 @@ In Netbeans, after cloning the GIT repository, do this:
 *  File -> Open project and search for the folder in which you cloned Freedomotic. It should appear with a red and gray "ma" icon, meaning it is a maven project. Open this one.
 *  Then right click on the Freedomotic project and do "clean and build"
 *  Click on the triangle near to Freedomotic project to see what's inside. You should now see a **"framework"** folder, open it and start the **"freedomotic-core"** project with the big green play button on the Netbeans toolbar. If asked the main class is **"com.freedomotic.app.Freedomotic.java"** but should be detected automatically.
-![Netbeans IDE](http://freedomotic.com/easy-gallery/21/228)
+![Netbeans IDE](http://freedomotic.com/sites/default/files/easy_gallery/medium_netbeans.png)
 
 
 ###I need a lib for my plugin. How to add it?###
