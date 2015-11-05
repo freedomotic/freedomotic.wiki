@@ -13,6 +13,7 @@
 
 * [PAss Private Assisted House](http://www.slideshare.net/freedomotic/tesi-camerino)
 * [Ubuntu Snappy](https://github.com/freedomotic/freedomotic/wiki/Ubuntu-Snappy)
+* [Docker container](https://hub.docker.com/r/freedomotic/freedomotic/)
 
 ### The Architecture
 * [Freedomotic architecture](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-components-interaction)
