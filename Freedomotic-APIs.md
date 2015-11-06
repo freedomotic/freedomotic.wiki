@@ -2,7 +2,7 @@
 
 Freedomotic exposes xml/json Rest API documented with [Swagger](https://helloreverb.com/developers/swagger). 
 
-**This APIs are implemented by Restapi-v3 plugin, refer to [http://freedomotic.com/content/plugins/restapi-v3](http://freedomotic.com/content/plugins/restapi-v3) for further information.**
+**These APIs are implemented by Restapi-v3 plugin, refer to [http://freedomotic.com/content/plugins/restapi-v3](http://freedomotic.com/content/plugins/restapi-v3) for further information.**
 
 Start Freedomotic on your localhost and go to [https://localhost:9113/](https://localhost:9113/) or [http://localhost:9111/](http://localhost:9111/) to test them live.
  
