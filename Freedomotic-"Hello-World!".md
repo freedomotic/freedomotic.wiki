@@ -27,7 +27,6 @@ in onRun() method of your plugin write:
 ```
 
 then build your plugin, start Freedomotic, start your plugin, you will see a blue bubble with the current date and time in the upper left side of the environment map.
-IMPORTANT: MessageEvent was introduced in current development version (v5.5 Bender) which is available only on GIT repository, it's not yet released
 
 ##Make your plugin send emails
 
@@ -58,12 +57,14 @@ in onRun() method of your plugin write:
                 }
             }
 
-            //print the string in the freedomotic log using INFO level
-            Freedomotic.logger.info(buffer.toString());
+            //print the string in the Freedomotic log using INFO level
+            LOG.info(buffer.toString());
     }
 ```
 
-then build your plugin, start Freedomotic, start your plugin, with a right click on "Log Viewer" plugin you will see the list of objects printed. NOTE: change logging level to "INFO" using the combobox of log viewer plugin to filter the less important log records.
+then build your plugin, start Freedomotic, start your plugin, with a right click on "Log Viewer" plugin you will see the list of objects printed. 
+
+NOTE: change logging level to "INFO" using the combobox of log viewer plugin to filter the less important log records.
 
 ## Change an object location on the map
 This piece of code iterates over all loaded objects and moves objects of type Person to a random location. The randomLocation() function should be implemented and must return an `com.freedomotic.model.geometry.FreedomPoint` type (remember to add freedomotic-model.jar to your classpath)
@@ -92,7 +93,7 @@ If you want to change the object state according to a value readed from a web se
 If you want to change the object state according to a value readed from an hardware device, like an Arduino relay board:
 * https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-hardware-data
 
-##Interact with users using a dialog box with multiple answers## 
+##Interact with users using a dialog box with multiple answers
 You can take full advantages of other installed modules from your plugin. For example you can use a third party text to speech plugin to make it say something programmatically from your plugin.
 You haven't to worry about how the external plugins works, you simply send to it a generic command. The example below uses java frontend plugin to prompt a dialog with three choices.
 
@@ -125,6 +126,7 @@ You haven't to worry about how the external plugins works, you simply send to it
 
 ## Add a GUI to the plugin
 To add a graphical interface you must create a Jframe and link it to the plugin in onStart() with the following code
+
 ```java
     gui = new PluginJFrame();
 ```
