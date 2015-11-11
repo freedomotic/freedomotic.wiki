@@ -14,12 +14,14 @@ and added to the local list of archetypes with
 Now localhost is ready to create projects using this archetype
 
 `cd freedomotic/plugins/devices `
+
 `mvn archetype:generate -Dfilter=com.freedomotic:device -DgroupId=com.freedomotic -Dversion=1.0-SNAPSHOT -Dpackage=com.freedomotic `
 
 Add your plugin name when asked and confirm.
 The plugin skeleton is now created, compile it with:
 
 `cd PLUGIN_NAME `
+
 `mvn clean install `
 
 At this point the new plugin is installed in Freedomotic as usual, the developer can start to code it. 
