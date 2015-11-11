@@ -1,4 +1,5 @@
-In progress
+IN PROGRESS
+
 # From an archetype #
 Archetypes can help you to make the development of new plugins easier starting from a well-defined template.
 More info on http://maven.apache.org/guides/introduction/introduction-to-archetypes.html
@@ -25,4 +26,5 @@ The plugin skeleton is now created, compile it with:
 `mvn clean install `
 
 At this point the new plugin is installed in Freedomotic as usual, the developer can start to code it. 
+
 Please remember to rename the default Java class 'HelloWorld' as your plugin name.
