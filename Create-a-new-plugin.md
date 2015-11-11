@@ -29,5 +29,8 @@ At this point the new plugin is installed in Freedomotic as usual, the developer
 
 Please remember to rename the default Java class 'HelloWorld' as your plugin name.
 
+# Behind the scene #
+
+If you want to understand how the archetype works take a look [here](https://github.com/freedomotic/freedomotic/tree/master/tools/freedomotic-device-maven-archetype)
 # TO DO #
 [Update maven archetype code to match latest freedomotic version and best practices](http://freedomotic.myjetbrains.com/youtrack/issue/Core-511)
