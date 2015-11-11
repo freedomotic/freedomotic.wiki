@@ -28,3 +28,6 @@ The plugin skeleton is now created, compile it with:
 At this point the new plugin is installed in Freedomotic as usual, the developer can start to code it. 
 
 Please remember to rename the default Java class 'HelloWorld' as your plugin name.
+
+# TO DO #
+[Update maven archetype code to match latest freedomotic version and best practices](http://freedomotic.myjetbrains.com/youtrack/issue/Core-511)
