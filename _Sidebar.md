@@ -25,6 +25,7 @@
 
 
 ### Plugins Development
+* [Create a new plugin](https://github.com/freedomotic/freedomotic/wiki/Create-a-new-plugin)
 * [Freedomotic APIs](https://github.com/freedomotic/freedomotic/wiki/Freedomotic-APIs)
 * [Bound objects state to hardware data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-hardware-data)
 * [Bound objects state to web services data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data)
