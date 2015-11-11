@@ -1,6 +1,6 @@
 In progress
 # From an archetype #
-Archetypes can help you to make development of new plugins easier starting from a well defined template.
+Archetypes can help you to make the development of new plugins easier starting from a well-defined template.
 More info on http://maven.apache.org/guides/introduction/introduction-to-archetypes.html
 
 The archetype should be compiled with
