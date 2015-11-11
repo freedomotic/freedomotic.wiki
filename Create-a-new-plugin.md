@@ -1,1 +1,26 @@
 In progress
+# From an archetype #
+Archetypes can help you to make development of new plugins easier starting from a well defined template.
+More info on http://maven.apache.org/guides/introduction/introduction-to-archetypes.html
+
+The archetype should be compiled with
+
+`mvn clean install `
+
+and added to the local list of archetypes with
+
+`mvn archetype:crawl `
+
+Now localhost is ready to create projects using this archetype
+
+`cd freedomotic/plugins/devices `
+`mvn archetype:generate -Dfilter=com.freedomotic:device -DgroupId=com.freedomotic -Dversion=1.0-SNAPSHOT -Dpackage=com.freedomotic `
+
+Add your plugin name when asked and confirm.
+The plugin skeleton is now created, compile it with:
+
+`cd PLUGIN_NAME `
+`mvn clean install `
+
+At this point the new plugin is installed in Freedomotic as usual, the developer can start to code it. 
+Please remember to rename the default Java class 'HelloWorld' as your plugin name.
