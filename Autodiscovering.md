@@ -1,8 +1,8 @@
-## Autodiscover objects
+## Autodiscover things
 
-This feature is used to allow hardware plugins to create objects automatically and place them on the environment map, already configured, like an **autodiscovering** system. The objects will be created and added to the loaded environment the first time their state changes.
+This feature is used to allow hardware plugins to create things automatically and place them on the environment map, already configured, like an **autodiscovering** system. The things will be created and added to the loaded environment the first time their state changes.
 
-### How to make your plugin autodiscover enabled ###
+### How to enable your plugin autodiscovering ###
 
 Suppose you have some bulbs connected to a relay board; the first time you turn on one of them, Freedomotic generates a new light object and adds it to the map. 
 
@@ -23,9 +23,9 @@ More info about this properties:
 
 **Property** | **Example Value** | **Description**
 -------------|-------------------|-----------------
-object.class | Light | The type of the object that will be created. It must be a string containing an object type as you see in the objects list menu of java frontend (when you press F6)
-object.name | My Light | The name of the new object. If already exist a numeric ID will be added at the end like My Light 1
-object.protocol | ProtocolName | (OPTIONAL) The name of the protocol this object is linked (eg: ZWave)
-object.address | 1234 | (OPTIONAL) The address string (it is protocol dependent)
+object.class | Light | The type of the thing that will be created. It must be a string containing a thing type as you see in the things list menu of java frontend (when you press F6)
+object.name | My Light | The name of the new thing. If already exist a numeric ID will be added at the end like My Light 1
+object.protocol | ProtocolName | (OPTIONAL) The name of the protocol used to manage this thing (eg: ZWave)
+object.address | 1234 | (OPTIONAL) The address string (it's protocol dependent)
 
-**NOTE: omitting object.class and object.name propeties makes the ProtocolRead event to be discarded if no such object exists. If the object exists the state change described in the event is applied.**
+**NOTE: omitting object.class and object.name properties makes the ProtocolRead event to be discarded if no such thing exists. If the thing exists the state change described in the event is applied.**
