@@ -11,7 +11,7 @@ Development status:
 Developers Quick Start
 ======================
 
-**1) Fork freedomotic on GitHub**
+**1) Fork Freedomotic on GitHub**
 
 * Create an account on https://github.com if you don't have one.
 * **Fork Freedomotic** [_(What does it mean?)_](https://help.github.com/articles/fork-a-repo) following this link: <https://github.com/freedomotic/freedomotic/fork>. 
@@ -27,7 +27,7 @@ Now the repository is ready to work with.
 
     cd freedomotic
     
-**3) Compile freedomotic with maven**
+**3) Compile Freedomotic with maven**
 
     mvn clean install
     
