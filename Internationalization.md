@@ -1,5 +1,3 @@
-###NOTE: THIS FEATURE WILL BE AVAILABLE WITH 5.5 VERSION###
-
 ##Introduction##
 Plugins usually let the user interact with Freedomotic, e.g. by showing dialog boxes, logging messages and so on. I'd be advisable to let plugin use the user's language in order to make them much usable and understendable. If you're a developer and want to add your plugin the capability to 'speak' different languages, just follow this simple guide to adapt your code.
 
