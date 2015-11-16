@@ -48,6 +48,7 @@
 * [HTTP Service](https://github.com/freedomotic/freedomotic/wiki/Http-Helper)
 * Socket Service
 * [Natural language processing](https://github.com/freedomotic/freedomotic/wiki/Natural-language-processing)
+* [P2P](https://github.com/freedomotic/freedomotic/wiki/P2P)
 
 ### IF this THAN that (Rules)
 * [Events](https://github.com/freedomotic/freedomotic/wiki/Events)
