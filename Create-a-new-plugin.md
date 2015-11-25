@@ -1,9 +1,9 @@
 ## From template ##
 
-1. **Copy and paste the hello-world example you can find in GIT_ROOT/plugins/devices/hello-world**. Open this project along with freedomotic-core in your favourite IDE and start to do the changes. Any time you compile, the plugin will be installed into freedomotic-core, so you can simply start freedomotic-core to see your plugin running.
-1. Implement the HelloWorld.java class methods and rename the class and the [path to manifest](/content/plugins-manifest) in the class Constructor according to the new name of your plugin. Soon this step will be substituted with a Maven Archetype.
-1. Compile the plugin and start freedomotic to testi it.
-1. Add commands, triggers and resources in the _src/main/resources/data/_ folder of this plugin (take a look at the folder diagram above)
+1. **Copy and paste the hello-world example you can find in GIT_ROOT/plugins/devices/hello-world**. Open this project along with freedomotic-core in your favourite IDE and make your changes. Any time you compile, the plugin will be installed into freedomotic-core, so you can simply start freedomotic-core to see your plugin running.
+2. Implement the HelloWorld.java class methods and rename the class and the [path to manifest](/content/plugins-manifest) in the class Constructor according to the new name of your plugin.
+3. Compile the plugin and start freedomotic to testi it.
+4. Add commands, triggers and resources in the _src/main/resources/data/_ folder of this plugin (take a look at the folder diagram above)
 
 # From an archetype #
 Archetypes can help you to make the development of new plugins easier starting from a well-defined template.
