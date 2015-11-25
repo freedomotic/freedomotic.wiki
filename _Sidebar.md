@@ -31,7 +31,7 @@
 * [Bound objects state to web services data](https://github.com/freedomotic/freedomotic/wiki/Bound-objects-state-to-web-services-data)
 * [Handle errors](https://github.com/freedomotic/freedomotic/wiki/How-to-manage-plugin-errors)
 * Send a command to another plugin
-* Listen Events programmatically
+* Listen to Events programmatically
 * [Autodiscover and autoconfigure objects](https://github.com/freedomotic/freedomotic/wiki/Autodiscovering)
 * [Plugin manifest and configuration](https://github.com/freedomotic/freedomotic/wiki/Plugin-manifest-and-configuration)
 * [Add object templates](https://github.com/freedomotic/freedomotic/wiki/Add-object-templates)
