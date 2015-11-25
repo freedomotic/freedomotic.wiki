@@ -40,7 +40,7 @@ If you want to understand how the archetype works take a look [here](https://git
 # TO DO #
 [Update maven archetype code to match latest freedomotic version and best practices](http://freedomotic.myjetbrains.com/youtrack/issue/Core-511)
 
-## Plugin's folder structure ##
+## Plugin folder structure ##
 ```
 frontend-java/
 ├── pom.xml                                              //THE MAVEN POM FILE
