@@ -36,7 +36,7 @@
 * [Plugin manifest and configuration](https://github.com/freedomotic/freedomotic/wiki/Plugin-manifest-and-configuration)
 * [Add object templates](https://github.com/freedomotic/freedomotic/wiki/Add-object-templates)
 * Plugin resources: Triggers, Commands, Automations
-* [Security: Authentication and Authorization](https://github.com/freedomotic/freedomotic/wiki/Security:-Autherntication-and-Authorization)
+* [Security: Authentication and Authorization](https://github.com/freedomotic/freedomotic/wiki/Security:-Authentication-and-Authorization)
 * [Internationalization: Translate your plugin](https://github.com/freedomotic/freedomotic/wiki/Internationalization)
 
 ### Things Development
