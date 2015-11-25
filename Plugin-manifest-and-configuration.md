@@ -16,10 +16,10 @@ This is an example of the most simple manifest file you can have:
 ```xml
 <config>
     <properties>
-        <property name="name"           value="Hello World"/>
-        <property name="description"   value="A basic plugin that prints 'Hello World' on standard output"/>
-        <property name="category"      value="examples"/>
-        <property name="short-name"  value="hello-world"/>
+        <property name="name" value="Hello World"/>
+        <property name="description" value="A basic plugin that prints 'Hello World' on standard output"/>
+        <property name="category" value="examples"/>
+        <property name="short-name" value="hello-world"/>
     </properties>
 </config>
 ```
@@ -27,7 +27,7 @@ This is an example of the most simple manifest file you can have:
 Every plugin has a unique input ''Messaging Channel'' used for message exchange; it is addressed using the info you put in the manifest file.
 For plugins the Channel name is: `app.actuators.CATEGORY.SHORT-NAME.in`
 
-The plugin manifest is the ONLY place you should add configuration parameters for your plugin. You should not use external files; the manifest is all you need to include complex configuration options that can be changed at runtime using a freedomotic frontend.
+The plugin manifest is the ONLY place you should add configuration parameters for your plugin. You should not use external files; the manifest is all you need to include complex configuration options that can be changed at runtime using a Freedomotic frontend.
 
 **You can add custom properties to this list. The properties can be retrieved programmatically this way:**
 
@@ -41,7 +41,7 @@ String Delimiter = configuration.getStringProperty("delimiter", ":"); //defaults
 
 **If you have to configure multiple the same set of properties for different objects (eg: URL and port of a set of hardware boards) you can use tuples.**
 
-You can add as many <tuple></tuple> blocks as you need. The <tuples></tuples> block may be added after <properties></properties> on the same hierarchical level. Tuples are useful to have configuration data specific for you plugin to be loaded in freedomotic at startup. Related configuration data can be stored in blocks called tuple.
+You can add as many <tuple></tuple> blocks as you need. The <tuples></tuples> block may be added after <properties></properties> on the same hierarchical level. Tuples are useful to have configuration data specific for you plugin to be loaded in Freedomotic at startup. Related configuration data can be stored in blocks called tuple.
 ```xml
   <tuples>
         <tuple>
