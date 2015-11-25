@@ -1,5 +1,5 @@
 ##What is a plugin##
-Freedomotic is an application extensible through plugins. Plugins are simple classes within a .jar java package. Each plugin is deployed in the /FREEDOMOTIC_ROOT/plugins/ folder and loaded and initialized automatically at Freedomotic startup.
+Freedomotic is an application extensible through plugins. Plugins are simple classes within a .jar java package. Each plugin is deployed in the _FREEDOMOTIC_ROOT/plugins/_ folder and loaded and initialized automatically at Freedomotic startup.
 
 The communication between the plugin and Freedomotic is automatically managed via a Message Oriented Middleware. Plugins in addition to the 'Manager of the messages' have direct access to Freedomotic data structures. In a plugin, you can create, read, update, or delete data and use them to accomplish your goals.
 
@@ -15,35 +15,6 @@ The communication between the plugin and Freedomotic is automatically managed vi
 * installation and upgrade of plugins from a marketplace
 * simplified programming implementing events (onCommand(), onRun(), onStart, onStop(), ...). 
 
-## Plugin's folder structure ##
-```
-frontend-java/
-├── pom.xml                                              //THE MAVEN POM FILE
-└── src
-    ├── main
-    │   ├── java
-    │   │   └── it
-    │   │       └── freedomotic
-    │   │           └── jfrontend
-    │   │               └── JavaDesktopFrontend.java     //THE PLUGIN SOURCE CODE
-    │   └── resources
-    │       ├── data (PLUGIN DATA FOLDER)
-    │       │   └── i18n
-    │       │       ├── jfrontend_it_IT.properties       //ITALIAN TRANSLATION
-    │       │       ├── jfrontend.properties             //DEFAULT LANGUAGE
-    │       │   └── cmd                                  //PLUGINS COMMANDS XML FILES
-    │       │   └── rea                                  //PLUGINS REACTIONS/AUTOMATIONS XML FILES
-    │       │   └── templates                            //OBJECTS TEMPLATES PROVIDED BY THIS PLUGIN
-    │       │   └── trg                                  //PLUGINS TRIGGERS XML FILES
-    │       │   └── resources                            //PLUGINS MEDIA FILES
-    │       └── desktop-frontend.xml                     //THE PLUGIN MANIFEST
-    └── test
-        └── java
-            └── it
-                └── freedomotic
-                    └── jfrontend
-                        └── JavaDesktopFrontendTest.java //UNIT TESTS FILE
-```
 
 ##How to make a non-Java application communicate with Freedomotic##
 
