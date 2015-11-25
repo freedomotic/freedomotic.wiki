@@ -39,3 +39,33 @@ Please remember to rename the default Java class 'HelloWorld' as your plugin nam
 If you want to understand how the archetype works take a look [here](https://github.com/freedomotic/freedomotic/tree/master/tools/freedomotic-device-maven-archetype)
 # TO DO #
 [Update maven archetype code to match latest freedomotic version and best practices](http://freedomotic.myjetbrains.com/youtrack/issue/Core-511)
+
+## Plugin's folder structure ##
+```
+frontend-java/
+├── pom.xml                                              //THE MAVEN POM FILE
+└── src
+    ├── main
+    │   ├── java
+    │   │   └── it
+    │   │       └── freedomotic
+    │   │           └── jfrontend
+    │   │               └── JavaDesktopFrontend.java     //THE PLUGIN SOURCE CODE
+    │   └── resources
+    │       ├── data (PLUGIN DATA FOLDER)
+    │       │   └── i18n
+    │       │       ├── jfrontend_it_IT.properties       //ITALIAN TRANSLATION
+    │       │       ├── jfrontend.properties             //DEFAULT LANGUAGE
+    │       │   └── cmd                                  //PLUGINS COMMANDS XML FILES
+    │       │   └── rea                                  //PLUGINS REACTIONS/AUTOMATIONS XML FILES
+    │       │   └── templates                            //OBJECTS TEMPLATES PROVIDED BY THIS PLUGIN
+    │       │   └── trg                                  //PLUGINS TRIGGERS XML FILES
+    │       │   └── resources                            //PLUGINS MEDIA FILES
+    │       └── desktop-frontend.xml                     //THE PLUGIN MANIFEST
+    └── test
+        └── java
+            └── it
+                └── freedomotic
+                    └── jfrontend
+                        └── JavaDesktopFrontendTest.java //UNIT TESTS FILE
+```
