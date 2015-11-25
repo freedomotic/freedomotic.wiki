@@ -50,7 +50,7 @@ To know which variables are available to you plugin to perform it's tasks take a
 
 ##Plugin Samples##
 
-Take a look at the source code of this plugins to get inspiration
+Take a look at the source code of these plugins to get inspiration
 
 ###SNMP Communication###
 
