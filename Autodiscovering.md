@@ -6,7 +6,7 @@ This feature is used to allow hardware plugins to create things automatically an
 
 Suppose you have some bulbs connected to a relay board; the first time you turn on one of them, Freedomotic generates a new light object and adds it to the map. 
 
-In order to do this you only need to send a state change notification for an object, if this object doesn't exist (checking is made on **protocol+address** values in the event) the object is generated, configured and placed on the frontend map.
+In order to do this you only need to send a state change notification for a thing, if this thing doesn't exist (checking is made on **protocol+address** values in the event) it is generated, configured and placed on the frontend map.
 
 All the following examples are related to an X10 plugin and the notification of a change from OFF to ON of the x10 device with address A01. Remember to change the values according to your neeeds.
 
