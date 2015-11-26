@@ -1,9 +1,10 @@
 This feature is useful to allow device plugins to create fully customized objects using autodiscovery feature. The object can come with the right mapping in Data sources/Actions or you can even change its representation (eg: a light with a custom icon).
 
 To test it 
+
 1. create a _src/main/resources/data/templates_ folder inside a device plugin (eg: essential)
 
-2. copy the light.xobj object from base-object plugin in this new folder
+2. copy the light.xobj object from base-things plugin in this new folder
 
 3. change the name of this file to mytemplate.xobj and change xml name tag to `<name>My Test Template</name>`
 
