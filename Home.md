@@ -55,4 +55,4 @@ Open it in your IDE, make some changes and compile. It will be automatically ins
 Support
 =======
 
-Please write on our [mailing list](https://groups.google.com/forum/#!forum/freedom-domotics) and [share your experience](https://goo.gl/Iq8C6e) 
+Please join our [mailing list](https://groups.google.com/forum/#!forum/freedom-domotics) and [share your experience](https://goo.gl/Iq8C6e) 
