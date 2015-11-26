@@ -12,4 +12,4 @@ To test it
 
 5. run freedomotic-core. 
 
-Now enter objects Edit mode, you should see a new template in the list called "My Test Template" which is provided by a device type plugin instead of by an object type plugin. Try to add it to the map as usual, and check if this new light turns on when clicked.
+Now enter objects Edit mode, you should see a new template in the list called "My Test Template" which is provided by a device plugin instead of an object plugin. Try to add it to the map as usual, and check if this new light turns on when clicked.
