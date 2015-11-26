@@ -70,7 +70,7 @@ Now Freedomotic knows how this type of object behaviors on particular inputs. Th
 This is done through xobj definition. 
 TODO: explain how to create an xobj object
 
-* [Here](https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/base-things/src/main/java/com/freedomotic/things/impl/Light.java) an example of definition of a java light object  
+* [Here](https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/base-things/src/main/java/com/freedomotic/things/impl/Light.java) an example of Java class for a light object  
 * and [here](https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/base-things/src/main/resources/data/templates/light.xobj) an xobj instance 
 * for a more challenging object take a look at [TV object](https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/tv/src/main/java/com/freedomotic/objects/impl/TV.java)
 * and [its *xobj* instance]( https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/tv/src/main/resources/data/templates/Tv.xobj)
@@ -94,7 +94,7 @@ In this section, the objects behaviors are configured. Each behavior name must m
 
 ###Boolean Behavior###
 
-It is used to describe a property of the object that can have only two values: true or false, for example the property "powered" of an electric device such Light.
+It is used to describe a property that can have only two values: true or false, for example the property **powered ** of an electric device such a Light.
 
 Field | Values | Description | Required
 ------|--------|-------------|---------|
