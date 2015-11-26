@@ -70,10 +70,10 @@ Now Freedomotic knows how this type of object behaviors on particular inputs. Th
 This is done through xobj definition. 
 TODO: explain how to create an xobj object
 
-* Here is an example of definition of a java light object  https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/base-objects/src/main/java/com/freedomotic/objects/impl/Light.java
-* and here it's an xobj instance https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/base-objects/src/main/resources/data/templates/light.xobj
-* for a more challenging object take a look at TV https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/tv/src/main/java/com/freedomotic/objects/impl/TV.java
-* and it's *xobj* instance https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/tv/src/main/resources/data/templates/Tv.xobj
+* [Here](https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/base-objects/src/main/java/com/freedomotic/objects/impl/Light.java) is an example of definition of a java light object  
+* and [here](https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/base-objects/src/main/resources/data/templates/light.xobj) an xobj instance 
+* for a more challenging object take a look at [TV object](https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/tv/src/main/java/com/freedomotic/objects/impl/TV.java)
+* and [its *xobj* instance]( https://github.com/freedomotic/freedomotic/blob/master/plugins/objects/tv/src/main/resources/data/templates/Tv.xobj)
 
 ## How to create the XML object ##
 TODO: add a general description
@@ -98,7 +98,7 @@ It is used to describe a property of the object that can have only two values: t
 
 Field | Values | Description | Required
 ------|--------|-------------|---------|
-name|eg: powered, muted, ...|the bane of the boolean behavior|YES
+name|eg: powered, muted, ...|the name of the boolean behavior|YES
 description|	String|	A string to describe the behavior purpose|	NO
 value|	Boolean|	The startup value of the behavior|	YES
 active|	Boolean	|This behavior is valid on startup? If in doubt use "true"|	YES
@@ -110,7 +110,7 @@ A behavior used to model a property that can assume a ranged set of integer valu
 
 Field | Values | Description | Required
 ------|--------|-------------|---------|
-name|	eg: powered, muted, ...|	The bane of the boolean behavior|	YES
+name|	eg: powered, muted, ...|	The name of the boolean behavior|	YES
 description|	String|	A string to describe the behavior purpose|	NO
 value|	Boolean	|The startup value of the behavior|	YES
 max	|Integer|	The upper value that can be assumed. Eg: 100|	YES
@@ -125,7 +125,7 @@ This behavior represents an object feature that only takes values from a predefi
 
 Field | Values | Description | Required
 ------|--------|-------------|---------|
-name|	eg: powered, muted, ...|	The bane of the boolean behavior|	YES
+name|	eg: powered, muted, ...|	The name of the boolean behavior|	YES
 description|	String|	A string to describe the behavior purpose|	NO
 active|	Boolean	|This behavior is valid on startup? If in doubt use "true"|	YES
 priority|	|	NOT YET IMPLEMENTED	|NO
