@@ -19,7 +19,7 @@ event.addProperty("object.protocol", "X10");
 event.addProperty("object.address", "A01");
 notifyEvent(event);
 ```
-More info about this properties:
+More info about these properties:
 
 **Property** | **Example Value** | **Description**
 -------------|-------------------|-----------------
