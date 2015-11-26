@@ -20,4 +20,5 @@ STOMP (Streaming Text Oriented Messaging Protocol): Download from here the STOMP
 ##Websockets - message broker connector
 
 Freedomotic has a websocket endpoint - covering the active on IP:0.0.0.0 PORT:61614
+
 TODO: add further info
