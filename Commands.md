@@ -71,7 +71,7 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
 
 ###Turn on object named "livingroom light"
 ```xml
-<com.freedomotic.reactions.Command>
+<command>
   <name>Turn on livingroom light</name>
   <receiver>app.events.sensors.behavior.request.objects</receiver>
   <description>turns on an object called livingroom light</description>
@@ -84,12 +84,12 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
     </properties>
     <tuples/>
   </properties>
-</com.freedomotic.reactions.Command>
+</command>
 ```
 
 ####Switch power of all Light type objects in all environments####
 ```xml
-<com.freedomotic.reactions.Command>
+<command>
   <name>switch power for all lights</name>
   <receiver>app.events.sensors.behavior.request.objects</receiver>
   <description>switch power for all lights</description>
@@ -102,12 +102,12 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
     </properties>
     <tuples/>
   </properties>
-</com.freedomotic.reactions.Command>
+</command>
 ```
 
 ####Switch power of all Light type objects in room named 'Kitchen'####
 ```xml
-<com.freedomotic.reactions.Command>
+<command>
   <name>switch power for all kitchen lights</name>
   <receiver>app.events.sensors.behavior.request.objects</receiver>
   <description>switch power for all kitchen lights</description>
@@ -121,13 +121,13 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
     </properties>
     <tuples/>
   </properties>
-</com.freedomotic.reactions.Command>
+</command>
 ```
 
 
 ####Increase brightness (one step) of all Light type objects in the environment####
 ```xml
-<com.freedomotic.reactions.Command>
+<command>
   <name>Increase lights brightness</name>
   <receiver>app.events.sensors.behavior.request.objects</receiver>
   <description>increases light brightness</description>
@@ -140,12 +140,12 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
     </properties>
     <tuples/>
   </properties>
-</com.freedomotic.reactions.Command>
+</command>
 ```
 
 ####Decrease brightness (one step) of all Light type objects in the environment####
 ```xml
-<com.freedomotic.reactions.Command>
+<command>
   <name>Decrease lights brightness</name>
   <receiver>app.events.sensors.behavior.request.objects</receiver>
   <description>decreases lights brightness</description>
@@ -158,14 +158,14 @@ Here some example of commands sent to the freedomotic internal BehaviorsManager.
     </properties>
     <tuples/>
   </properties>
-</com.freedomotic.reactions.Command>
+</command>
 ```
 
 ## Command Scripting ##
 
 Commands parameters can be scripted using javascript syntax like this:
 ```xml
-<com.freedomotic.reactions.Command>
+<command>
   <name>Say the current temperature converted in fahrenheit</name>
   <receiver>app.actuators.media.tts.in</receiver>
   <delay>0</delay>
@@ -180,7 +180,7 @@ Commands parameters can be scripted using javascript syntax like this:
     </properties>
     <tuples/>
   </properties>
-</com.freedomotic.reactions.Command>
+</command>
 ```
 
 This command uses text to speech to say the current temperature in a zone and makes a on the fly conversion fron celsius to fahrenheit degrees. The property key is a variable in the scripting context that can be evaluated. To make a value scriptable it must start with an *"="* just like Excel. Values that not start with *"="* are the same as the previous Freedomotic versions.
