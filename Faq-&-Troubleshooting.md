@@ -6,7 +6,7 @@ Freedomotic can run on any OS with Java support (Linux, Windows, Mac, …).
 Sure, follow this instructions http://www.freedomotic.com/content/install-freedomotic-raspberry-pi
 
 ###What version of Java do I need to run Freedomotic?###
-Freedomotic can run on JDK version 6 or higher (from 5.6 Commander). 
+Freedomotic can run on JDK version 7+. 
 
 ###What tecnologies / tools are used?###
 Freedomotic adopts open source tecnologies for development and project management.
