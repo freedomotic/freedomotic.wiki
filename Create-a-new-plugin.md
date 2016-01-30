@@ -47,7 +47,7 @@ frontend-java/
 └── src
     ├── main
     │   ├── java
-    │   │   └── it
+    │   │   └── com
     │   │       └── freedomotic
     │   │           └── jfrontend
     │   │               └── JavaDesktopFrontend.java     //THE PLUGIN SOURCE CODE
@@ -64,7 +64,7 @@ frontend-java/
     │       └── desktop-frontend.xml                     //THE PLUGIN MANIFEST
     └── test
         └── java
-            └── it
+            └── com
                 └── freedomotic
                     └── jfrontend
                         └── JavaDesktopFrontendTest.java //UNIT TESTS FILE
