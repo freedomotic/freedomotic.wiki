@@ -1,6 +1,6 @@
 # Web interface demo 
 
-This interface is a work in progress. Feel free to post comments on the community google group [http://freedomotic.com/content/forum](http://freedomotic.com/content/forum) or submit an issue on our [Youtrack](http://freedomotic.myjetbrains.com/youtrack/issues?q=project%3A+WW) site.
+This interface is a work in progress. Feel free to post comments on the community google group [http://freedomotic.com/content/forum](http://freedomotic.com/content/forum) or submit an [issue](https://github.com/freedomotic/fd-polymer-webapp/issues).
 
 **Demo parameters (TO SET AT LOGIN)** 
 * _address:_ demo.freedomotic.com (NO REQUIRED)
