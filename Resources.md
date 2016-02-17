@@ -5,8 +5,8 @@ Contains the Java code documentation. Here some useful section:
 * Freedomotic Objects tree
 * Implemented behaviors for Objects
 * Freedomotic Events list
-* freedomotic-core 
-* freedomotic-model
+* [freedomotic-core]( http://www.emmecilab.net/freedomotic/core/site/apidocs/)
+* [freedomotic-model](http://www.emmecilab.net/freedomotic/model/site/apidocs/)
 
 ## Listenable Events ##
 
@@ -25,9 +25,9 @@ Freedomotic uses Github for issue tracking:
 Freedomotic logger is mainly useful for developers. We are currently in beta testing so it is enabled by default.
 Scroll this page till the end to read the latest log records. Information records have green background, warnings and exceptions are highlighted with red background.
 
-If the pop-up of this logger annoys you you can disable setting the parameter 'KEY_LOGGER_POPUP = false' in _FREEDOMOTIC_ROOT_FOLDER/config/config.xml_
+If the pop-up of this logger annoys you you can disable setting the parameter **KEY_LOGGER_POPUP = false** in _FREEDOMOTIC_ROOT_FOLDER/config/config.xml_
 This file can still be opened from _FREEDOMOTIC_ROOT_FOLDER/log/freedomoticlog.html_
-To disable recording set the parameter 'KEY_SAVE_LOG_TO_FILE = false'
+To disable recording set the parameter **KEY_SAVE_LOG_TO_FILE = false**
 
 == TODO ==
 For developers mini tutorial for adding new log records from source code
