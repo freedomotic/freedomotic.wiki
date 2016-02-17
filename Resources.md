@@ -13,11 +13,10 @@ Contains the Java code documentation. Here some useful section:
 ## Mailing list ##
 We suggest to subscribe [our developers mailing list](https://groups.google.com/forum/#!forum/freedom-domotics), which is full of kind people ready to help you. 
 
-## How to report bugs using Youtrack ##
-Freedomotic uses Youtrack by Jetbrains for issue tracking:
+## How to report bugs ##
+Freedomotic uses Github for issue tracking:
 
-* [Project Issue Tracker](http://freedomotic.myjetbrains.com/youtrack/rest/agile/Join+development-0/sprint/Release5.6)
-* [How to use the issue tracker](http://confluence.jetbrains.com/display/YTHB/YouTrack+InCloud;jsessionid=DDDCB2E50ED55B4A6CE4C24591F7A0A8)
+* [Project Issue Tracker](https://github.com/freedomotic/freedomotic/issues)
 
 ## Translations ##
 [Join our translation team](https://www.transifex.com/projects/p/freedomotic-open-source-buildi/)
@@ -26,8 +25,8 @@ Freedomotic uses Youtrack by Jetbrains for issue tracking:
 Freedomotic logger is mainly useful for developers. We are currently in beta testing so it is enabled by default.
 Scroll this page till the end to read the latest log records. Information records have green background, warnings and exceptions are highlighted with red background.
 
-If the pop-up of this logger annoys you you can disable setting the parameter 'KEY_LOGGER_POPUP = false' in FREEDOMOTIC_ROOT_FOLDER/config/config.xml
-This file can still be opened from FREEDOMOTIC_ROOT_FOLDER/log/freedomoticlog.html
+If the pop-up of this logger annoys you you can disable setting the parameter 'KEY_LOGGER_POPUP = false' in _FREEDOMOTIC_ROOT_FOLDER/config/config.xml_
+This file can still be opened from _FREEDOMOTIC_ROOT_FOLDER/log/freedomoticlog.html_
 To disable recording set the parameter 'KEY_SAVE_LOG_TO_FILE = false'
 
 == TODO ==
