@@ -1,6 +1,6 @@
 Reactions are based on the concept of [Channel](https://github.com/freedomotic/freedomotic/wiki/The-Channels-Concept), so be sure to have understood this concept before continue reading.
 
-Introduction
+# Introduction
 A reaction consists of a trigger and one or more commands. The commands in a list are executed sequentially. The reactions run in parallel within a dedicated thread for each of them. The triggers and the commands are defined in files independent from the same reaction, which represents only a link. So it is possible to reuse commands and triggers in different reactions.
 
 Example:
