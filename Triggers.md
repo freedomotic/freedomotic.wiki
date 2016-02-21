@@ -1,7 +1,7 @@
 ##What is a Trigger##
 A trigger is a filter that permits to intercept an Event on a Channel. It performs check on the event carried values and tags this particular situation assigning a meaningful and reusable name to this restriction.
 
-For example an event can be the notification that are the 10 o'Clock; a trigger can listen to time events and if the hour is between 7 o'Clock till 13 o'Clock you can name this trigger "it's morning" and reuse it to perform Reactions like if "it's morning" then "turn off outdoor lights".
+For example an event can be the notification that are the 10 o'Clock; a trigger can listen to time events and if the hour is between 7 o'Clock till 13 o'Clock you can name this trigger **"it's morning"** and reuse it to perform Reactions like if "it's morning" then "turn off outdoor lights".
 
 Therefore a trigger can be used to decide whether a notified event has to be processed or not. Whenever an event is processed by a trigger, if the trigger is consistent with it's definition the associated commands are executed. A reaction represents a link between a trigger and one or more commands list executed by an actuator.
 
@@ -77,7 +77,7 @@ Check if the temperture in the event is strictly greater than 20°C
 ```xml
 <statement>
   <logical>AND</logical>
-  <attribute>event.temperature</attribute>
+  <attribute>@event.temperature</attribute>
   <operand>GREATER_THAN</operand>
   <value>20</value>
 </statement>
