@@ -1,5 +1,5 @@
 ##Introduction
-When you create a new command you can choose two different ways, the first is the creation of an xml file deployed in the _FREEDOMOTIC_ROOT/data/cmd_ folder, the second option is to use the EventEditor plugin. The first choice is the better for developers because it guarantees full control of the values because the EventEditor is still under development.
+When you create a new command you can choose two different ways, the first is the creation of an xml file deployed in the _FREEDOMOTIC_ROOT/data/cmd_ folder, the second option is to use the **EventEditor** plugin. The first choice is the better for developers because it guarantees full control of the values because the EventEditor is still under development.
 
 A Freedomotic command is a container of customizable parameters in the form of `parameter = value`. Standard parameters are name, description and receiver to guarantee the correct routing of the message to the actuator that can execute the task.
 
@@ -25,7 +25,7 @@ These are the properties received by a driver plugin which implements communicat
 
 ### Properties received by a [service plugin](/wiki/communicate-web-services-service-plugins) ###
 * @event.*: contains all events properties
-* @current.*: contains the properties of the event after the evaluation of the previous commands of this automation. If an automation rises the light brightess values, the property @current.object.behavior.brightness **contains the target value not the starting value**.
+* @current.*: contains the properties of the event after the evaluation of the previous commands of this automation. If an automation rises the light brightess value, the property @current.object.behavior.brightness **contains the target value not the starting value**.
 * +Any plugin specific property, defined in the xml command in data/cmd folder of the plugin itself.
 
 #### An example (say ElectricDevice current state) ####
@@ -60,14 +60,14 @@ These are the command properties received by a text to speech plugin when the au
 Field|	Description
 -------|-------------------
 name         |  A short string that identifies the effect of the command execution (eg: turn on light in the kitcken)
-description |  An extended description of the effect of the command execution. Write it in form "IF anEvent OCCURS THEN THE SYSYEM ... yourDescription
+description |  An extended description of the effect of the command execution. Write it in form "IF an event occurs THEN the system ... yourDescription
 receiver     |  The Channel on which the target plugin is listening to
 delay         |  Not Yet Implemented, let this parameter to 0
 properties | A set of properties in form "key = value". Read the section below to know more about properties received by plugins
 
 ## Commands for the BehaviorManager ##
 These commands can be used to change objects state in "if this then that" automations, like "if it's dark then turn on garden lights".
-Here some example of commands sent to the freedomotic internal BehaviorsManager. It accepts a predefined set of properties keys. Any plugin can have is own set of keys, what decides the keys a plugin respond to is just the code you write in the onCommand() method implementation.
+Here some example of commands sent to the Freedomotic internal BehaviorsManager. It accepts a predefined set of properties keys. Any plugin can have is own set of keys, what decides the keys a plugin respond to is just the code you write in the onCommand() method implementation.
 
 ###Turn on object named "livingroom light"
 ```xml
