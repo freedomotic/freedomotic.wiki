@@ -63,8 +63,8 @@ name         |  A short string that identifies the effect of the command executi
 description |  An extended description of the effect of the command execution. Write it in form "IF an event occurs THEN the system ... yourDescription
 receiver     |  The Channel on which the target plugin is listening to
 delay         |  Not Yet Implemented, let this parameter to 0
+timeout         |  waiting time for the plugin reply, if 0 it's set to 10 seconds by default
 properties | A set of properties in form "key = value". Read the section below to know more about properties received by plugins
-
 ## Commands for the BehaviorManager ##
 These commands can be used to change objects state in "if this then that" automations, like "if it's dark then turn on garden lights".
 Here some example of commands sent to the Freedomotic internal BehaviorsManager. It accepts a predefined set of properties keys. Any plugin can have is own set of keys, what decides the keys a plugin respond to is just the code you write in the onCommand() method implementation.
