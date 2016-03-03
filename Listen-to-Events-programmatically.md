@@ -1,0 +1,1 @@
+[Here](https://github.com/freedomotic/freedomotic/blob/master/plugins/devices/restapi-v3/src/main/java/com/freedomotic/plugins/devices/restapiv3/RestAPIv3.java) a complete example.
