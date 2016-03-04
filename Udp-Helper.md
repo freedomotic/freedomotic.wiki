@@ -16,3 +16,12 @@ First of all create a new helper and start the server specifying ip address, por
             });
 ```
 
+### How to send a packet
+
+To send a packet you need only the ip and port number of the remote host and a string representing the payload.
+
+For example:
+
+```java
+udpServer.send("192.168.0.120", 8899, "payload to send");
+```
