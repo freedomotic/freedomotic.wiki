@@ -46,7 +46,7 @@
 ### Services
 * [Serial ports Service](https://github.com/freedomotic/freedomotic/wiki/Serial-ports-Service)
 * [HTTP Service](https://github.com/freedomotic/freedomotic/wiki/Http-Helper)
-* UDP Service
+* [UDP Service](https://github.com/freedomotic/freedomotic/wiki/Udp-Helper)
 * [Natural language processing](https://github.com/freedomotic/freedomotic/wiki/Natural-language-processing)
 * [P2P](https://github.com/freedomotic/freedomotic/wiki/P2P)
 
