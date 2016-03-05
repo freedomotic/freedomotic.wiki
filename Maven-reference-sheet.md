@@ -1,4 +1,4 @@
-Starting from version 5.5 freedomotic build cycle is managed with Apache Maven. This quick reference explains how maven phases are bound to specific tasks:
+Starting from version 5.5 Freedomotic build cycle is managed with Apache Maven. This quick reference explains how maven phases are bound to specific tasks:
 
 ###  Priming build 
 _first time compile or to refresh the entire project and submodules_
@@ -15,7 +15,7 @@ You can do it from command line using
     cd FREEDOMOTIC_ROOT
     java -jar framework/freedomotic-core/target/freedomotic-core/freedomotic.jar
 
-As alternative you can start freedomotic-core project from your favourite IDE. Here an example with NetBeans IDE
+As alternative you can start freedomotic-core project from your favourite IDE.
 
 ### Compile and test your own plugin 
 _after doing changes to the plugin code..._
@@ -36,4 +36,5 @@ This will compile your own plugin, deploy it on online maven repository and publ
 more details at how to publish a plugin
 
 To know more about maven phases refer to article [Maven: introduction to the lifecycle](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html) 
-That's all. Open your favourite IDE and start the freedomotic-core project to run Freedomotic on your PC.  
+That's all. 
+Open your favourite IDE and start the freedomotic-core project to run Freedomotic on your PC.  
