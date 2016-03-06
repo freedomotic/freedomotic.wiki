@@ -22,13 +22,13 @@ This is a simple frontend web application that interacts with a Freedomotic 5.6.
 
 Feel free to post comments on the community google group [https://groups.google.com/forum/#!forum/freedom-domotics](https://groups.google.com/forum/#!forum/freedom-domotics) or submit/fix an issue on the specific repository.
  
-[Polymer Webapp](https://github.com/freedomotic/fd-polymer-webapp/issues)
+[Polymer Webapp Issues](https://github.com/freedomotic/fd-polymer-webapp/issues)
 
-[Polymer Environments](https://github.com/freedomotic/fd-polymer-environments/issues)
+[Polymer Environments Issues](https://github.com/freedomotic/fd-polymer-environments/issues)
 
-[Polymer Elements](https://github.com/freedomotic/fd-polymer-elements/issues)
+[Polymer Elements Issues](https://github.com/freedomotic/fd-polymer-elements/issues)
 
-[Polymer Websocket](https://github.com/freedomotic/fd-polymer-ws-service/issues)
+[Polymer Websocket Issues](https://github.com/freedomotic/fd-polymer-ws-service/issues)
 
 
 ## Changelog
