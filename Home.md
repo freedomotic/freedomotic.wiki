@@ -62,6 +62,7 @@ Contains the Java code documentation. Here some useful section:
 * Freedomotic Events list
 * [freedomotic-core]( http://www.emmecilab.net/freedomotic/core/site/apidocs/)
 * [freedomotic-model](http://www.emmecilab.net/freedomotic/model/site/apidocs/)
+
 Support
 =======
 
