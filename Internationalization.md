@@ -9,9 +9,9 @@ The static function to use, in place of your 'unlocalized' string is:
 
 ###A quick example###
      // old code (non localized)
-     Freedomotic.logger.info("Hello");
+     LOG.info("Hello");
      // new code
-     Freedomotic.logger.info(i18n.msg("greeting"));
+     LOG.info(i18n.msg("greeting"));
 
 ###Behind the scenes - what happens when calling i18n.msg() ?###
 Freedomotic reads some system config to automatically guess user locale
@@ -21,9 +21,9 @@ if the current locale is not defined (translation doesn't exist) en_UK is used a
 
 ##Advanced usages##
 ###Making custom plugin translations###
-If global translation strings aren't enough, plugin's developer could write custom strings and save them using the following path, starting from plugin's base folder:
+If global translation strings aren't enough, plugin developer could write custom strings and save them using the following path, starting from plugin base folder:
 
-`/<plugin_package_name>/i18n/<package_last_part>.properties` for en_UK
+/<plugin_package_name>/i18n/<package_last_part>.properties` for en_UK
 
 or
 
@@ -31,15 +31,15 @@ or
 
 e.g.
 
-`/it.freedomotic.jfrontend/i18n/jfrontend.properties`
+`/jfrontend/i18n/jfrontend.properties`
 
-`/it.freedomotic.jfrontend/i18n/jfrontend-es_ES.properties`
+`/jfrontend/i18n/jfrontend-es_ES.properties`
 
 
 ###Accessing custom plugin translations###
 Just pass the current object as a parameter to i18n.msg()
 
-`Freedomotic.logger.info("Plugin " + i18n.msg(this,"plug_name"));`
+`LOG.info("Plugin " + i18n.msg(this,"plug_name"));`
 
 ###Composing strings###
 Consider the following example: we want to translate "save environment as", "save object as", "save room as" and so on. he translation files looks like this
