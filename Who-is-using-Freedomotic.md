@@ -3,7 +3,7 @@
 # Companies using Freedomotic
 
 ## Telecom Italia
-Freedomotic was introduced at Berlin 214 W3C's "Web of Things" workshop (<http://www.w3.org/2014/02/wot/submissions.html>) by Ing. Laurent-Walter Goix, S-cube Joint Open Lab, a research lab promoted by TelecomItalia and Politecnico di Milano. 
+Freedomotic was introduced at Berlin 2014 W3C's "Web of Things" workshop (<http://www.w3.org/2014/02/wot/submissions.html>) by Ing. Laurent-Walter Goix, S-cube Joint Open Lab, a research lab promoted by TelecomItalia and Politecnico di Milano. 
 
 Ing. Goix proposed their vision of **Social Web of Things**, in a project whose smart system is organized around Freedomotic. Remarkable Freedomotic features are: being it a middleware (a framework, we'd say), its extensible plug-in architecture, its automations capabilities.
 Specifically, they said they're working on a OpenSocial plug-in.
@@ -26,9 +26,6 @@ TODO
 
 A Freedomotic based project presented at SinBerBEST Annual Symposium 2014. A Freedomotic peers network composed of one smartphone, two RaspBerry Pi a desktop PC and a laptop was used as RTU (Remote Terminal Unit) to collecting data and signal control.
 
-## Politecnico di Milano, Italy
-
-TODO
 
 ## University of Camerino, Italy
 
@@ -51,6 +48,3 @@ One of the project aims is about developing a mobile UI to be allocated to healt
 [PAss Forum Pa Challenge Slideshare](http://www.slideshare.net/barbaraunicam/p-ass-forum-pa-challenge)
 
 
-# Individuals using Freedomotic
-
-TODO
