@@ -6,7 +6,7 @@ Freedomotic exposes xml/json Restful API documented with [Swagger](https://hello
 
 Start Freedomotic on your localhost and go to [https://localhost:9113/](https://localhost:9113/) or [http://localhost:9111/](http://localhost:9111/) to test them live.
  
-**Or you can try our public [demo API](http://freedomotic.bestmazzo.it:9111)** (username: _admin_; password: _admin_)
+**Or you can try our public [demo API](http://api.freedomotic.com:9111/)** (username: _admin_; password: _admin_)
 
 ![Swagger UI Example](https://helloreverb.com/img/xswagger-hero.png.pagespeed.ic.RM2hi3MU7Z.png)
 
