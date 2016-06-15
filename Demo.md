@@ -8,7 +8,7 @@ This is a simple frontend web application that interacts with a Freedomotic 5.6.
 * _password:_ admin
 * _SSL:_ no
 
-**<a href="http://freedomotic.bestmazzo.it:8090" target="_blank">Go to the Demo</a>**
+**<a href="http://demo.freedomotic.com:8090/" target="_blank">Go to the Demo</a>**
 
 ![Web UI Demo](http://freedomotic.com/sites/default/files/easy_gallery/medium_demo1.png)
 
