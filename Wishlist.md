@@ -16,7 +16,7 @@ Description: integrate this API for controlling zwave devices with raspberry pi
 * Note: we need testers for other zwave devices
 * Contacts: mauro@freedomotic.com
 
-### KNX/EIB ### 
+###KNX/EIB### 
 
 Description: integrate Knx/EIB tecnology
 * OS: Windows / Linux / Mac
@@ -31,7 +31,7 @@ Description: integrate Knx/EIB tecnology
 * Note: we need developers and users who can make available a knx system to complete the development
 * Contacts: mauro@freedomotic.com
 
-### coAP ### 
+###coAP### 
 
 Description: integrate CoAP protocol
 * OS: Windows / Linux / Mac
@@ -57,19 +57,19 @@ Description: Use XBMC as a freedomotic frontend to control your home
   1. [XBMC Website](http://xbmc.org/)
 * Contacts: info@freedomotic.com
 
-### Enocean ### 
+###Enocean### 
 
 Description: integrate Enocean technology
 * OS: Windows / Linux / Mac
 * Technologies involved: Java, Openocean Library
 * Status: proof of concept
-* Source code: on development branch https://github.com/mcicolella/freedomotic/tree/enocean/plugins/devices/enocean
+* Source code: N/A
 * Estimated time: ?
 * Estimated effort: ?
 * Useful resources:
   1. [Openocean Library](https://github.com/thomasletsch/opencean)
 * Note: we need developers and users who can make available enocenan devices to complete the development
-* Contacts: mauro@freedomotic.com
+* Contacts: -
 
 ###BS-500 Wireless Temperature Logger###
 
@@ -87,26 +87,15 @@ Description: BS-500 is a system to recollect data from several temperature / hum
 Description: integrate this domotic framework
 * OS: Windows / Linux / Mac
 * Technologies involved: Java
-* Status: first prototype
-* Source code: on official repo https://github.com/freedomotic/freedomotic/tree/master/plugins/devices/souliss
+* Status: N/A
+* Source code: N/A
 * Estimated time: ?
 * Estimated effort: high
 * Useful resources:
   1.[Freedomotic forum topic](http://www.freedomotic.com/forum/6/811)
   2.[Souliss official site](http://www.souliss.net)
-* Contacts: mauro@freedomotic.com
+* Contacts: -
 
-###Isy99i Insteon###
-
-Description: integration of this domotic gateway
-* OS: Windows / Linux / Mac
-* Technologies involved: Java
-* Estimated time: ?
-* Estimated effort: medium
-* Useful resources:
-  1. [Freedomotic forum topic](http://www.freedomotic.com/forum/6/855)
-  2. [Universal Devices official site](http://www.universal-devices.com/)
-* Contacts: mauro@freedomotic.com
 
 ###Flyport Openpicus / Grove System###
 
