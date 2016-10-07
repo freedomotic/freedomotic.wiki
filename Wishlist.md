@@ -1,7 +1,7 @@
 Here is a list of "wished" projects discussed on the forum by the community seeking developers.
 To applicate for a project write on the [forum](http://www.freedomotic.com/content/forum) or send a mail to info@freedomotic.com
 
-### Razberry Z-Way API ###
+###Razberry Z-Way API###
 
 Description: integrate this API for controlling zwave devices with raspberry pi
 * OS: Windows / Linux / Mac
@@ -31,7 +31,7 @@ Description: integrate Knx/EIB tecnology
 * Note: we need developers and users who can make available a knx system to complete the development
 * Contacts: mauro@freedomotic.com
 
-###coAP### 
+###coAP###
 
 Description: integrate CoAP protocol
 * OS: Windows / Linux / Mac
@@ -57,7 +57,7 @@ Description: Use XBMC as a freedomotic frontend to control your home
   1. [XBMC Website](http://xbmc.org/)
 * Contacts: info@freedomotic.com
 
-###Enocean### 
+###Enocean###
 
 Description: integrate Enocean technology
 * OS: Windows / Linux / Mac
