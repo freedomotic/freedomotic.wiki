@@ -16,7 +16,7 @@ Description: integrate this API for controlling zwave devices with raspberry pi
 * Note: we need testers for other zwave devices
 * Contacts: mauro@freedomotic.com
 
-###KNX/EIB### 
+###KNX/EIB###
 
 Description: integrate Knx/EIB tecnology
 * OS: Windows / Linux / Mac
