@@ -21,7 +21,7 @@ git clone https://github.com/YOUR-GITHUB-USERNAME/freedomotic.git
 ```
 
 3. On your local repository clone, create a branch with a meaningful name (e.g. new-feature-name).
-In case you are working to solve one of the [known issues](http://freedomotic.myjetbrains.com/youtrack/issues), please include the issue in the branch name (e.g. _fixing-Core-413_). **Again, always develop on a branch.**
+In case you are working to solve one of the [known issues](https://github.com/freedomotic/freedomotic/issues), please include the issue in the branch name (e.g. _fixing-Core-413_). **Again, always develop on a branch.**
 5. When your proposed modifications are complete, you can generate a pull request, e.g. asking to merge _fixing-Core-413_ into freedomotic/master. This can be done by publishing your new local branch online in your repository fork 
 
 ```
@@ -29,6 +29,7 @@ _git push origin BRANCHNAME_
 ```
 
 To generate a pull-request just click the '_Create pull request_' button on GitHub
+
 6. Your pull request will be reviewed by Freedomotic Development Team, who will merge it into the main repository or ask for revisions.
 
 ##More Info##
