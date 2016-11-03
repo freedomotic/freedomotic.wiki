@@ -4,7 +4,7 @@ Freedomotic exposes xml/json Restful API documented with [Swagger](https://hello
 
 **These APIs are implemented by Restapi-v3 plugin, refer to [http://freedomotic.com/content/plugins/restapi-v3](http://freedomotic.com/content/plugins/restapi-v3) for further information.**
 
-Start Freedomotic on your localhost and go to [https://localhost:9113/](https://localhost:9113/) or [http://localhost:9111/](http://localhost:9111/) to test them live.
+Start Freedomotic on your localhost and go to [http://localhost:9111/](http://localhost:9111/) to test them live.
  
 **Or you can try our public [demo API](http://api.freedomotic.com:9111/)** (username: _admin_; password: _admin_)
 
