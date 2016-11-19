@@ -5,7 +5,7 @@ Requirements check
 - **Any OS** with java support (Linux, Windows, Mac, Solaris ...)
 
 Development status:
-- **Current released version**: [5.6.0 RC2 'Commander'](http://sourceforge.net/projects/freedomotic/files/freedomotic-commander-5.6.0-rc2.zip/download) (released on 16 Nov 2015)
+- **Current released version**: [5.6.0 RC3 'Commander'](https://sourceforge.net/projects/freedomotic/files/freedomotic-commander-5.6.0-rc3.zip/download) (released on 1 Jul 2015)
 - **Version in development (HEAD of this repository)**: 5.6.0 'Commander'.
 
 Developers Quick Start
