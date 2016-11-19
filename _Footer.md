@@ -1,1 +1,0 @@
-<http://freedomotic.com> | info@freedomotic.com | [Support Forum](https://groups.google.com/forum/#!forum/freedom-domotics) | [Marketplace](http://freedomotic.com/plugins)
